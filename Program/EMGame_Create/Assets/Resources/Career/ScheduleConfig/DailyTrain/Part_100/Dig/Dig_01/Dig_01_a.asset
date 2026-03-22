@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: Dig_01_a
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-3163.0,"y":-748.0},"nodes":[{"statement":{"_npc":18,"_text":"STRINGS.CAREER.DAILY_STORY.DAILY_TARIN_100.DIG_01.DAY_TRAIN_WORD_1004"},"_position":{"x":3576.0,"y":910.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_npc":18,"_text":"STRINGS.CAREER.DAILY_STORY.DAILY_TARIN_100.DIG_01.DAY_TRAIN_WORD_1005"},"_position":{"x":3604.0,"y":996.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"statement":{"_npc":18,"_text":"STRINGS.CAREER.DAILY_STORY.DAILY_TARIN_100.DIG_01.DAY_TRAIN_WORD_1006"},"_position":{"x":3518.0,"y":1079.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"6"},{"statement":{"_npc":18,"_text":"STRINGS.CAREER.DAILY_STORY.DAILY_TARIN_100.DIG_01.DAY_TRAIN_WORD_1007"},"_position":{"x":3518.0,"y":1186.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"8"},{"statement":{"_npc":18,"_text":"STRINGS.CAREER.DAILY_STORY.DAILY_TARIN_100.DIG_01.DAY_TRAIN_WORD_1008"},"_position":{"x":3518.0,"y":1292.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"10"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences: []
+  _deserializationFailed: 0
+  _actorParameters: []

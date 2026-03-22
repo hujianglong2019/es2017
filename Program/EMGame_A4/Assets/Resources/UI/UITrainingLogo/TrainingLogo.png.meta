@@ -1,0 +1,526 @@
+fileFormatVersion: 2
+guid: faf56200d3004844a901dfd0105f8288
+timeCreated: 1489496128
+licenseType: Pro
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: icon_trainruning1
+    21300002: icon_trainruning2
+    21300004: icon_trainruning3
+    21300006: icon_trainruning4
+    21300008: icon_trainruning5
+    21300010: icon_trainruning6
+    21300012: icon_trainruning7
+    21300014: icon_trainruning8
+    21300016: icon_trainruning9
+    21300018: icon_trainruning10
+    21300020: icon_trainruning11
+    21300022: icon_trainruning12
+    21300024: icon_trainruning13
+    21300026: icon_trainruning14
+    21300028: icon_trainruning15
+    21300030: icon_trainruning16
+    21300032: icon_trainruning17
+    21300034: icon_trainruning18
+    21300036: icon_trainruning19
+    21300038: icon_trainruning20
+    21300040: icon_trainruning21
+    21300042: icon_trainruning22
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: icon_trainruning1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 897
+        width: 108
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23, y: 63}
+        - {x: -54, y: 53}
+        - {x: -54, y: -63}
+        - {x: 50, y: -63}
+        - {x: 53, y: -55}
+        - {x: 53, y: 61}
+        - {x: 39, y: 63}
+    - name: icon_trainruning2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 769
+        width: 108
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5092593, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -39, y: 63}
+        - {x: -54, y: 49}
+        - {x: -54, y: 30}
+        - {x: -40, y: 17}
+        - {x: -24, y: 15}
+        - {x: -5, y: 27}
+        - {x: 14, y: -14}
+        - {x: 21, y: -19}
+        - {x: 30, y: -23}
+        - {x: 30, y: -27}
+        - {x: 31, y: -30}
+        - {x: 29, y: -25}
+        - {x: 26, y: -22}
+        - {x: 16, y: -19}
+        - {x: 14, y: -27}
+        - {x: -28, y: 11}
+        - {x: -42, y: 16}
+        - {x: -51, y: 26}
+        - {x: -54, y: 25}
+        - {x: -54, y: -41}
+        - {x: -17, y: -63}
+        - {x: 14, y: -63}
+        - {x: 45, y: -51}
+        - {x: 53, y: -37}
+        - {x: 53, y: 53}
+        - {x: 23, y: 63}
+    - name: icon_trainruning3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 245
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -64, y: -24}
+        - {x: -39, y: -60}
+        - {x: -34, y: -64}
+        - {x: 24, y: -64}
+        - {x: 64, y: -30}
+        - {x: 64, y: 29}
+        - {x: 44, y: 64}
+        - {x: -29, y: 64}
+        - {x: -64, y: 31}
+    - name: icon_trainruning4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 115
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning5
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 375
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning6
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 375
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning7
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 245
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning8
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 115
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning9
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 245
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning10
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 895
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+      - - {x: 4, y: 19}
+        - {x: -15, y: 6}
+        - {x: -15, y: -19}
+        - {x: -14, y: -23}
+        - {x: -2, y: -23}
+        - {x: 15, y: -3}
+        - {x: 15, y: 7}
+        - {x: 8, y: 19}
+    - name: icon_trainruning11
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 895
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 64}
+        - {x: -64, y: 29}
+        - {x: -64, y: -30}
+        - {x: -29, y: -64}
+        - {x: 47, y: -64}
+        - {x: 64, y: -18}
+        - {x: 64, y: 15}
+        - {x: 49, y: 64}
+    - name: icon_trainruning12
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 895
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+      - - {x: -24, y: 16}
+        - {x: -30, y: 7}
+        - {x: -30, y: 0}
+        - {x: -22, y: -5}
+        - {x: -19, y: -5}
+        - {x: -11, y: -2}
+        - {x: -9, y: 3}
+        - {x: -9, y: 10}
+        - {x: -18, y: 16}
+    - name: icon_trainruning13
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 765
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning14
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 765
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning15
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 765
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning16
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 635
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+      - - {x: -28, y: 28}
+        - {x: -28, y: -19}
+        - {x: -19, y: -29}
+        - {x: 19, y: -29}
+        - {x: 29, y: -21}
+        - {x: 29, y: 25}
+        - {x: 27, y: 28}
+    - name: icon_trainruning17
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 635
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning18
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 635
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+      - - {x: -24, y: -5}
+        - {x: -24, y: -29}
+        - {x: -2, y: -29}
+        - {x: -2, y: -5}
+      - - {x: 4, y: 28}
+        - {x: 4, y: 4}
+        - {x: 24, y: 4}
+        - {x: 26, y: 5}
+        - {x: 26, y: 28}
+    - name: icon_trainruning19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 505
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning20
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 505
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning21
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 505
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    - name: icon_trainruning22
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 375
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -61, y: 64}
+        - {x: -64, y: 23}
+        - {x: -64, y: -31}
+        - {x: -62, y: -64}
+        - {x: 64, y: -64}
+        - {x: 64, y: 64}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

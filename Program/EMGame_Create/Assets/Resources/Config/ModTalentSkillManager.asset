@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d5a8118ad9d18ef409612603e5228a73, type: 3}
+  m_Name: ModTalentSkillManager
+  m_EditorClassIdentifier: 
+  _currentID: 0
+  _values:
+  - _type: 5
+    _talnet: {fileID: 11400000, guid: cd61a71f2d2e0414cb6642d1e6e79c41, type: 2}
+  - _type: 2
+    _talnet: {fileID: 11400000, guid: 5eabb2bc2bc3d1a478a6ff78f66af48e, type: 2}
+  - _type: 2
+    _talnet: {fileID: 11400000, guid: 9b1a384a00b11434f9988417063ea026, type: 2}
+  - _type: 1
+    _talnet: {fileID: 11400000, guid: 8141fa37b226d8b4f91e1bde918a087b, type: 2}
+  - _type: 1
+    _talnet: {fileID: 11400000, guid: ac7cc4319c1b75641907c8eaace41ae9, type: 2}
+  - _type: 4
+    _talnet: {fileID: 11400000, guid: 4987f0b436d89784e961b12c12b7182e, type: 2}
+  - _type: 4
+    _talnet: {fileID: 11400000, guid: 52556a20cc80f1043bd8a74e2e3b43f0, type: 2}
+  - _type: 3
+    _talnet: {fileID: 11400000, guid: 0b9c195e61cbc8a4eb525fa4b725d1a8, type: 2}
+  - _type: 3
+    _talnet: {fileID: 11400000, guid: a6939297b9b549547b538e6cb5f1eb38, type: 2}

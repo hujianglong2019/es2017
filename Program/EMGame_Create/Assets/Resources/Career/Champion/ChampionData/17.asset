@@ -1,0 +1,472 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 698ad9d469c7eeb4a9ebe44a5662ab08, type: 3}
+  m_Name: 17
+  m_EditorClassIdentifier: 
+  ID: 17
+  _name: "\u7490\u7490"
+  _image: {fileID: 21300000, guid: 075506b8d1f60404eaccb9602eb8f202, type: 3}
+  _simImage: {fileID: 21300000, guid: 5091e7b111aa56d48ab4c3f2a7cfbbcf, type: 3}
+  _bgImage: {fileID: 21300000, guid: 09c788c6f1b2ea749b385b23f26e3bec, type: 3}
+  _tag: 2
+  _hp:
+    _base: 430
+    _add: 77
+  _ad:
+    _base: 0
+    _add: 0
+  _ap:
+    _base: 49
+    _add: 2.3
+  _def:
+    _base: 8
+    _add: 1
+  _res:
+    _base: 8
+    _add: 1
+  _adPenetration:
+    _base: 0
+    _add: 0
+  _apPenetration:
+    _base: 0
+    _add: 0
+  _moveRange: 2
+  _attackRange: 2
+  _defenseAbility: 3
+  _offenseAbility: 7
+  _role:
+  - _role: 2
+    _roleAbility: 3
+  - _role: 6
+    _roleAbility: 7
+  _strongPeriod: 1
+  _keyLevel:
+  - _key: 6
+    _buff:
+      _summary: + ap 10
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 2
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 10
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 6
+    _buff:
+      _summary: + hp 294
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 0
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 294
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 12
+    _buff:
+      _summary: + def 30
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 3
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 30
+          _percent: 8
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 12
+    _buff:
+      _summary: + hp 567
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 0
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 567
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 15
+    _buff:
+      _summary: + def 9
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 3
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 9
+          _percent: 8
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 15
+    _buff:
+      _summary: + hp 177
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 0
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 177
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  _keyECO:
+  - _key: 1000
+    _buff:
+      _summary: + hp 150
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 0
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 150
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 2000
+    _buff:
+      _summary: + def 37
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 3
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 37
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 4000
+    _buff:
+      _summary: + hp 555
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 0
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 555
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  - _key: 8000
+    _buff:
+      _summary: + def 61
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 3
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 61
+          _percent: 13
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  _relationTeam:
+  - _champion: 8
+    _valueDesc: 
+    _conditions:
+    - _type: 0
+      _compare: 4
+      _value: 6
+    _buff:
+      _summary: + ap 26
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 2
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: 26
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0
+  _relationFight:
+  - _champion: 27
+    _valueDesc: 
+    _conditions:
+    - _type: 1
+      _compare: 4
+      _value: 6
+    _buff:
+      _summary: '- def 40'
+      _effect:
+        _type: 10
+        _damageType: 0
+        _championAbility: 3
+        _targetChampionAbility: 0
+        _championAbilityTemp: 0
+        _targetChampionAbilityTemp: 0
+        _championAbilityPercent: 0
+        _championAbilityAfterAction: 0
+        _burstCD: 3
+        _inBurstCoef: 3
+        _outBurstCoef: 0.3
+        _transferAbility: 0
+        _targetAbility: 0
+        _targetAbilityPercent: 0
+        _selfChampionAbilityPercentTemp: 0
+        _targetChampionAbilityPercentTemp: 0
+        _entry: 0
+        _entryTime: []
+        _valueDesc: 
+        _value:
+        - _type: 0
+          _opposite: 0
+          _value: -40
+          _percent: 0.1
+          _ability: 5
+          _character: 1
+          _targetAbility: 5
+          _targetCharacter: 1
+          _championAbility: 0
+          _targetChampionAbility: 0

@@ -1,0 +1,56 @@
+--[[
+	fps.moba 的选手位置
+	
+	
+]]
+
+
+
+
+
+CfgGamePosition={
+	["EntryFragger"]={
+		id="EntryFragger",
+		name="EntryFragger",
+		abbreviation="EntryFragger"
+
+	},
+	["Support"]={
+		id="Support",
+		name="Support",
+		abbreviation="Support"
+
+	},
+	["Lurker"]={
+		id="Lurker",
+		name="Lurker",
+		abbreviation="Lurker"
+
+	},
+	["Top"]={
+		id="Top",
+		name="Top",
+		abbreviation="Top"
+
+	},
+	["Mid"]={
+		id="Mid",
+		name="Mid",
+		abbreviation="Mid"
+
+	},
+	["Adc"]={
+		id="Adc",
+		name="Adc",
+		abbreviation="Adc"
+
+	},
+	["Jungle"]={
+		id="Jungle",
+		name="Jungle",
+		abbreviation="Jungle"
+
+	}
+}
+
+

@@ -1,0 +1,60 @@
+--[[
+	
+	position = "Top" , 位置（moba：Top,Jungle,Mid,Adc,Support, fps： EntryFragger,Support,Lurker,IGL,Sniper)
+
+]]
+
+
+
+ CfgCustomPlayer={
+	[1]={
+		id = 1,
+		game = "FPS",
+		clubID = 6001,
+		firstName = "赖雪峰",
+		lastName = "",
+		nickName="小黑",
+		birth="1988.5.2",
+		nation="CHN",
+		region="ZheJiang",
+		customfigure= "fps_lai_xue_feng.png",
+		position = "Lurker",
+
+		potential = 100,
+		ability =  {7,6,9,6,9},
+	},
+
+	[2]={
+		id = 2,
+		game = "FPS",
+		clubID = 6001,
+		firstName = "刘坤",
+		lastName = "",
+		nickName="老X",
+		birth="1991.7.14",
+		nation="CHN",
+		region="ShanDong",
+		customfigure= "fps_liu_kun.png",
+		position = "EntryFragger",
+
+		potential = 100,
+		ability =  {7,8,8,8,9},
+	},
+
+	[3]={
+		id = 3,
+		game = "FPS",
+		clubID = 6002,
+		firstName = "郑哲伟",
+		lastName = "",
+		nickName="伟伟",
+		birth="1996.12.1",
+		nation="CHN",
+		region="ZheJiang",
+		customfigure= "fps_zhen_zhe_wei.png",
+		position = "Lurker",
+
+		potential = 100,
+		ability =  {7,7,9,7,7},
+	},
+}

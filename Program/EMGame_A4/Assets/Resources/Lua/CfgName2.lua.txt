@@ -1,0 +1,35 @@
+--[[
+	名字库
+	
+]]
+
+
+
+
+CfgClubName={
+	[1]={
+		id=1,
+		name="name1"
+
+	},
+	[2]={
+		id=2,
+		name="name2"
+
+	}
+}
+
+CfgTeamMemberName={
+	[1]={
+		id=1,
+		name="name1"
+
+	},
+	[2]={
+		id=2,
+		name="name2"
+
+	}
+}
+
+

@@ -1,0 +1,599 @@
+fileFormatVersion: 2
+guid: c4c4b768cebae8a45ac20a8a5cce0a23
+timeCreated: 1472199304
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: baron
+    21300002: base1
+    21300004: base2
+    21300006: bg1
+    21300008: dragon
+    21300010: inhib1
+    21300012: inhib2
+    21300014: kill
+    21300016: tower1
+    21300018: tower2
+    21300020: playerBg1
+    21300022: playerBg2
+    21300024: ps_adc
+    21300026: ps_jungle
+    21300028: ps_mid
+    21300030: ps_support
+    21300032: ps_top
+    21300034: adc
+    21300036: assist
+    21300038: jungle
+    21300040: mid
+    21300042: top
+    21300044: arrowdown
+    21300046: arrowup
+    21300048: Canyon
+    21300050: dead
+    21300052: limit
+    21300054: protect
+    21300056: tower1dead
+    21300058: tower2dead
+    21300060: getlimit
+    21300062: support
+    21300064: arrow_bigdown
+    21300066: map2
+    21300068: creeps1
+    21300070: creeps2
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: adc
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 574
+        width: 56
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.47619048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: arrow_bigdown
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 642
+        width: 70
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: 26}
+        - {x: -35, y: 4}
+        - {x: -35, y: -3}
+        - {x: -29, y: -8}
+        - {x: -4, y: -26}
+        - {x: 8, y: -26}
+        - {x: 35, y: -9}
+        - {x: 35, y: 16}
+        - {x: 30, y: 26}
+    - name: arrowdown
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 984
+        width: 47
+        height: 39
+      alignment: 9
+      pivot: {x: 0.4680851, y: 0.41025642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -10, y: 22}
+        - {x: -10, y: -12}
+        - {x: 5, y: -12}
+        - {x: 11, y: -3}
+        - {x: 11, y: 12}
+        - {x: 8, y: 22}
+    - name: arrowup
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 859
+        width: 19
+        height: 32
+      alignment: 9
+      pivot: {x: 0.47368422, y: 0.34375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: baron
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 491
+        width: 64
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23, y: 30}
+        - {x: -32, y: 19}
+        - {x: -32, y: -19}
+        - {x: -29, y: -30}
+        - {x: 17, y: -30}
+        - {x: 31, y: -27}
+        - {x: 32, y: -21}
+        - {x: 32, y: 17}
+        - {x: 23, y: 30}
+    - name: base1
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 696
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 40, y: 36}
+        - {x: 30, y: 44}
+        - {x: 10, y: 49}
+        - {x: -23, y: 49}
+        - {x: -39, y: 44}
+        - {x: -49, y: 19}
+        - {x: -49, y: -43}
+        - {x: -48, y: -45}
+        - {x: -32, y: -49}
+        - {x: 24, y: -49}
+        - {x: 46, y: -31}
+        - {x: 49, y: -16}
+        - {x: 49, y: 16}
+    - name: base2
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 696
+        width: 98
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 40, y: 36}
+        - {x: 30, y: 44}
+        - {x: 10, y: 49}
+        - {x: -23, y: 49}
+        - {x: -39, y: 44}
+        - {x: -49, y: 19}
+        - {x: -49, y: -43}
+        - {x: -48, y: -45}
+        - {x: -32, y: -49}
+        - {x: 24, y: -49}
+        - {x: 46, y: -31}
+        - {x: 49, y: -16}
+        - {x: 49, y: 16}
+    - name: bg1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 919
+        width: 331
+        height: 104
+      alignment: 9
+      pivot: {x: 0.4879154, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -67.5, y: -37}
+        - {x: -160.5, y: -37}
+        - {x: -161.5, y: -38}
+        - {x: -161.5, y: -52}
+        - {x: 57.5, y: -52}
+        - {x: 57.5, y: -49}
+        - {x: 48.5, y: -40}
+      - - {x: -161.5, y: 52}
+        - {x: -161.5, y: -28}
+        - {x: 73.5, y: -52}
+        - {x: 169.5, y: -52}
+        - {x: 169.5, y: 52}
+    - name: Canyon
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 556
+        width: 67
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16.5, y: 30}
+        - {x: -33.5, y: 23}
+        - {x: -33.5, y: -7}
+        - {x: -24.5, y: -26}
+        - {x: -13.5, y: -30}
+        - {x: 10.5, y: -30}
+        - {x: 33.5, y: -11}
+        - {x: 33.5, y: 17}
+        - {x: 17.5, y: 30}
+    - name: creeps1
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 893
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: creeps2
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 838
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: dead
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 533
+        width: 66
+        height: 83
+      alignment: 9
+      pivot: {x: 0.4848485, y: 0.42168674}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -27, y: 24}
+        - {x: -32, y: -20}
+        - {x: -32, y: -35}
+        - {x: 33, y: -35}
+        - {x: 33, y: -16}
+        - {x: 22, y: 27}
+        - {x: 13, y: 37}
+        - {x: -9, y: 37}
+        - {x: -19, y: 34}
+    - name: dragon
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 553
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 11.5, y: 31.5}
+        - {x: -7.5, y: 31.5}
+        - {x: -34.5, y: 12.5}
+        - {x: -34.5, y: -17.5}
+        - {x: -16.5, y: -31.5}
+        - {x: 19.5, y: -31.5}
+        - {x: 34.5, y: -21.5}
+        - {x: 34.5, y: -4.5}
+        - {x: 26.5, y: 12.5}
+    - name: inhib1
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 938
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 16, y: 21}
+        - {x: 14, y: 22}
+        - {x: -15, y: 22}
+        - {x: -22, y: 20}
+        - {x: -22, y: -18}
+        - {x: -13, y: -22}
+        - {x: 21, y: -22}
+        - {x: 22, y: -18}
+        - {x: 22, y: 14}
+    - name: inhib2
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 893
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21.5, y: 21.5}
+        - {x: -21.5, y: -21.5}
+        - {x: 21.5, y: -21.5}
+        - {x: 21.5, y: 14.5}
+        - {x: 18.5, y: 21.5}
+    - name: jungle
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 869
+        width: 54
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5925926, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: kill
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 597
+        width: 96
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 17, y: 48.5}
+        - {x: 10, y: 40.5}
+        - {x: -16, y: 48.5}
+        - {x: -48, y: 48.5}
+        - {x: -48, y: -48.5}
+        - {x: 48, y: -48.5}
+        - {x: 48, y: 48.5}
+    - name: limit
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 895
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -41, y: 64}
+        - {x: -64, y: 51}
+        - {x: -64, y: -42}
+        - {x: -56, y: -64}
+        - {x: 40, y: -64}
+        - {x: 64, y: -40}
+        - {x: 64, y: 33}
+        - {x: 36, y: 64}
+    - name: map2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 618
+        width: 300
+        height: 299
+      alignment: 9
+      pivot: {x: 0.495, y: 0.49331105}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 151.5, y: -147.5}
+        - {x: 151.5, y: -4.5}
+        - {x: 150.5, y: 17.5}
+        - {x: 150.5, y: 85.5}
+        - {x: 149.5, y: 140.5}
+        - {x: 148.5, y: 145.5}
+        - {x: 139.5, y: 151.5}
+        - {x: -144.5, y: 151.5}
+        - {x: -148.5, y: 145.5}
+        - {x: -148.5, y: -108.5}
+        - {x: -147.5, y: -136.5}
+        - {x: -142.5, y: -143.5}
+        - {x: -137.5, y: -146.5}
+        - {x: -85.5, y: -146.5}
+        - {x: -84.5, y: -147.5}
+    - name: mid
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 846
+        width: 52
+        height: 21
+      alignment: 9
+      pivot: {x: 0.5, y: 0.47619048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: playerBg1
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 567
+        width: 69
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5507246, y: 0.49315068}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 24, y: 32}
+        - {x: -27, y: 32}
+        - {x: -33, y: 19}
+        - {x: -33, y: -26}
+        - {x: -21, y: -33}
+        - {x: 18, y: -33}
+        - {x: 31, y: -18}
+        - {x: 31, y: 29}
+    - name: playerBg2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 543
+        width: 69
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5507246, y: 0.5068493}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 24, y: 31}
+        - {x: -27, y: 31}
+        - {x: -33, y: 18}
+        - {x: -33, y: -27}
+        - {x: -21, y: -34}
+        - {x: 18, y: -34}
+        - {x: 31, y: -19}
+        - {x: 31, y: 28}
+    - name: protect
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 796
+        width: 125
+        height: 97
+      alignment: 9
+      pivot: {x: 0.496, y: 0.5051546}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -34, y: 46}
+        - {x: -44, y: 45}
+        - {x: -60, y: 18}
+        - {x: -60, y: -1}
+        - {x: -57, y: -19}
+        - {x: -15, y: -47}
+        - {x: 21, y: -47}
+        - {x: 58, y: -37}
+        - {x: 61, y: -22}
+        - {x: 61, y: 38}
+        - {x: 54, y: 46}
+    - name: support
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 823
+        width: 52
+        height: 21
+      alignment: 9
+      pivot: {x: 0.53846157, y: 0.47619048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: top
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 800
+        width: 51
+        height: 21
+      alignment: 9
+      pivot: {x: 0.50980395, y: 0.47619048}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+    - name: tower1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 411
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28.5, y: 11}
+        - {x: -28.5, y: -44}
+        - {x: -27.5, y: -45}
+        - {x: 28.5, y: -45}
+        - {x: 28.5, y: 36}
+        - {x: 26.5, y: 45}
+        - {x: -15.5, y: 45}
+        - {x: -21.5, y: 40}
+    - name: tower1dead
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 503
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 19}
+        - {x: -32, y: 5}
+        - {x: -32, y: -19}
+        - {x: 32, y: -19}
+        - {x: 32, y: 11}
+        - {x: 30, y: 19}
+    - name: tower2
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 506
+        width: 57
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28.5, y: 44.5}
+        - {x: -28.5, y: -44.5}
+        - {x: 28.5, y: -44.5}
+        - {x: 28.5, y: 39.5}
+        - {x: 25.5, y: 44.5}
+    - name: tower2dead
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 513
+        width: 66
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 18, y: 20.5}
+        - {x: -20, y: 20.5}
+        - {x: -33, y: 3.5}
+        - {x: -33, y: -15.5}
+        - {x: -28, y: -20.5}
+        - {x: 33, y: -20.5}
+        - {x: 33, y: 10.5}
+        - {x: 32, y: 16.5}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

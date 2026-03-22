@@ -1,0 +1,312 @@
+{
+"version": 2.7,
+"type": "NodeCanvas.DialogueTrees.DialogueTree",
+"nodes": [{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1010"
+},
+"_position": {
+"x": 500,
+"y": 500
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "0",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1020"
+},
+"_position": {
+"x": 500,
+"y": 600
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "1",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1030"
+},
+"_position": {
+"x": 500,
+"y": 700
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "2",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1040"
+},
+"_position": {
+"x": 500,
+"y": 800
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "3",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1050"
+},
+"_position": {
+"x": 500,
+"y": 900
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "4",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1060"
+},
+"_position": {
+"x": 500,
+"y": 1000
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "5",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1070"
+},
+"_position": {
+"x": 500,
+"y": 1100
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "6",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1080"
+},
+"_position": {
+"x": 500,
+"y": 1200
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "7",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1090"
+},
+"_position": {
+"x": 500,
+"y": 1300
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "8",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1100"
+},
+"_position": {
+"x": 500,
+"y": 1400
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "9",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1110"
+},
+"_position": {
+"x": 500,
+"y": 1500
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "10",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1120"
+},
+"_position": {
+"x": 500,
+"y": 1600
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "11",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1130"
+},
+"_position": {
+"x": 500,
+"y": 1700
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "12",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1140"
+},
+"_position": {
+"x": 500,
+"y": 1800
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "13",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1150"
+},
+"_position": {
+"x": 500,
+"y": 1900
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "14",
+},
+{
+"statement": {
+"_npc":0,
+"_text": "STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE_CONTENT.RANDOM_EVENT_DIG02.DAY_STORY_WORD_1160"
+},
+"_position": {
+"x": 500,
+"y": 2000
+},
+"$type": "NodeCanvas.DialogueTrees.StatementNode"
+"$id": "15",
+}
+],
+"connections": [{
+"_sourceNode": {
+"$ref": "0"},
+"_targetNode": {
+"$ref": "1"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "1"},
+"_targetNode": {
+"$ref": "2"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "2"},
+"_targetNode": {
+"$ref": "3"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "3"},
+"_targetNode": {
+"$ref": "4"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "4"},
+"_targetNode": {
+"$ref": "5"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "5"},
+"_targetNode": {
+"$ref": "6"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "6"},
+"_targetNode": {
+"$ref": "7"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "7"},
+"_targetNode": {
+"$ref": "8"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "8"},
+"_targetNode": {
+"$ref": "9"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "9"},
+"_targetNode": {
+"$ref": "10"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "10"},
+"_targetNode": {
+"$ref": "11"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "11"},
+"_targetNode": {
+"$ref": "12"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "12"},
+"_targetNode": {
+"$ref": "13"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "13"},
+"_targetNode": {
+"$ref": "14"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+},
+{
+"_sourceNode": {
+"$ref": "14"},
+"_targetNode": {
+"$ref": "15"},
+"$type": "NodeCanvas.DialogueTrees.DTConnection"
+}
+],
+"localBlackboard": {
+"_name": "Local Blackboard",
+"_variables": {
+ }
+ },
+"derivedData": {
+"actorParameters": [],
+"$type": "NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"
+}
+}

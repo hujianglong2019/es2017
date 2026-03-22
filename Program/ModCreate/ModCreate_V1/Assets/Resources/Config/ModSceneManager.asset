@@ -1,0 +1,544 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e60d32c594e7414ea7e24ba8ced9536, type: 3}
+  m_Name: ModSceneManager
+  m_EditorClassIdentifier: 
+  _currentID: 16
+  _scenePositions:
+  - _sceneID: 13
+    _position:
+      x: -115
+      y: -16
+  - _sceneID: 6
+    _position:
+      x: -486
+      y: -178
+  - _sceneID: 7
+    _position:
+      x: 58
+      y: -357
+  - _sceneID: 9
+    _position:
+      x: 309
+      y: -172
+  - _sceneID: 1
+    _position:
+      x: -664
+      y: -54
+  - _sceneID: 8
+    _position:
+      x: 386
+      y: 268
+  - _sceneID: 4
+    _position:
+      x: -435
+      y: 327
+  - _sceneID: 2
+    _position:
+      x: -139
+      y: 196
+  - _sceneID: 5
+    _position:
+      x: 96
+      y: -81
+  - _sceneID: 10
+    _position:
+      x: 243
+      y: 208
+  - _sceneID: 11
+    _position:
+      x: -386
+      y: 233
+  - _sceneID: 12
+    _position:
+      x: 114
+      y: -113
+  - _sceneID: 14
+    _position:
+      x: 101
+      y: 362
+  - _sceneID: 15
+    _position:
+      x: -507
+      y: 206
+  - _sceneID: 16
+    _position:
+      x: 147
+      y: 36
+  _scenes:
+  - ID: 7
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.BARBECUE_STORE.SCENE
+    _icon: {fileID: 21300000, guid: 788aaa4876b0ee64284b095baa2a57c8, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 9c2de61c699c0fc429c8fbec67a96c88, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1324284348837692, guid: c1348096c37167343b486d032306b461, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 0100000002000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1.74
+    _rangeBottom: 0.83
+    _rangeLeft: 1
+    _rangeRight: 17
+    _rangeEnd: 25
+  - ID: 6
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.NET_BAR.SCENE
+    _icon: {fileID: 21300000, guid: e91ede9534a21f74d9b61fa9574e36ae, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: 9dd4e40b1e99f314f9401ffba0a1f94c, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 1cbb8b57e92d5a44f9e288153aef5f09, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1490070603401694, guid: c23c937dccff9f5408328c60fa721224, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 0100000002000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1.6
+    _rangeBottom: 0.91
+    _rangeLeft: 5
+    _rangeRight: 21
+    _rangeEnd: 44
+  - ID: 13
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.BASE.SCENE
+    _icon: {fileID: 21300000, guid: 1303cad4ba004c943b7a9871fd048985, type: 3}
+    _icon_bg: {fileID: 21300000, guid: 42240e886bb7f02489d61f469f9a154c, type: 3}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions: []
+    _rangeTop: 0
+    _rangeBottom: 0
+    _rangeLeft: 0
+    _rangeRight: 0
+    _rangeEnd: 0
+  - ID: 2
+    _parentSceneID: 13
+    _name: STRINGS.CAREER.SCENES.BASE.BASE_1
+    _icon: {fileID: 21300000, guid: 3f3992cfb8fc6a74bb70309bc0f531ba, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: a0d90f0bf27dc784cb8ee81705ffbb03, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: d04423a6ccfc68c4aaafff90850d4ee2, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1848934554151054, guid: 878645746e1e926458eef229fe9e6c10, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions: []
+    _rangeTop: 1.5
+    _rangeBottom: 0.5
+    _rangeLeft: 0.5
+    _rangeRight: 44
+    _rangeEnd: 45
+  - ID: 5
+    _parentSceneID: 13
+    _name: STRINGS.CAREER.SCENES.BASE.PLAYER_ROOM
+    _icon: {fileID: 21300000, guid: 4c2cb5aada8f0e9418d3522d966829ef, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: 76d6f4d233f306f4a8c075722628f0b3, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 39ab70e506928b442b95ecf6f2ee1935, type: 3}
+    - {fileID: 8300000, guid: 39ab70e506928b442b95ecf6f2ee1935, type: 3}
+    - {fileID: 8300000, guid: 9072e313974b2dd468f10772afb540c8, type: 3}
+    _prefabs:
+    - {fileID: 1785537350582006, guid: 6816e639d7a1bcf4999756b7c96380a8, type: 2}
+    - {fileID: 1042393137817340, guid: fea32380114fa264f8db1a99e77aad4a, type: 2}
+    - {fileID: 1323377195094972, guid: 5444d28eff91baf4abac933321fcd60f, type: 2}
+    _activeConditions: []
+    _openConditions: []
+    _rangeTop: 1.49
+    _rangeBottom: 0.1
+    _rangeLeft: 1.5
+    _rangeRight: 18.5
+    _rangeEnd: 20
+  - ID: 1
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.BAR.NAME
+    _icon: {fileID: 21300000, guid: 5d50f0e9f19d1b549a308a442492ce84, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: 965563f94f924804eaf041fdd89c4ce4, type: 3}
+    _environmentalSound:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1902154341221114, guid: a9ea67c159aeae2468a9538b26074f53, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 02000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1.4
+    _rangeBottom: 0.18
+    _rangeLeft: 1
+    _rangeRight: 33
+    _rangeEnd: 34
+  - ID: 4
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.CITY_GAME_SITE.SITE
+    _icon: {fileID: 21300000, guid: 62c26fa1a4fc3b1419f5e3d626232174, type: 3}
+    _icon_bg: {fileID: 21300000, guid: 3d2ac45d07701cd4d8111f549f877667, type: 3}
+    _bgAudio: {fileID: 8300000, guid: 1d7f58dc52aa0fc4caf4184bb6634cc6, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 0f1826dd79ba562409117dc5661dcf67, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1607627373058984, guid: 9e9ecae33a5dbfe4eafb984d2da9639f, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 01000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1
+    _rangeBottom: 0.5
+    _rangeLeft: 1
+    _rangeRight: 17
+    _rangeEnd: 28
+  - ID: 9
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.FOOD_STREET.SCENE
+    _icon: {fileID: 21300000, guid: aab3942c378c8824fbcb2897861ca095, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 01000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 2
+    _rangeBottom: 0.5
+    _rangeLeft: 1
+    _rangeRight: 55
+    _rangeEnd: 60
+  - ID: 10
+    _parentSceneID: 9
+    _name: STRINGS.CAREER.SCENES.FOOD_STREET.CHAFINGDISH_STORE
+    _icon: {fileID: 21300000, guid: bff9fde96018d994ea6caada17d78aa3, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: dded659398e3f994abfe544d68694fb2, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 7b31c0ae656c101428b1923d03951131, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1294146667665620, guid: ba0634ef10c94dc46986b11a3e26fa71, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 01000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1
+    _rangeBottom: 2
+    _rangeLeft: 35
+    _rangeRight: 51
+    _rangeEnd: 0
+  - ID: 11
+    _parentSceneID: 9
+    _name: STRINGS.CAREER.SCENES.FOOD_STREET.FASTFOOD_01_STORE
+    _icon: {fileID: 21300000, guid: 508c8494c78c5d9489bd77380b10cf95, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: dded659398e3f994abfe544d68694fb2, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 176f2ac4ce38f3a4baa24a56e21e118d, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1349407898692340, guid: bbb42bc644b0d4e479b94476e5c7ec65, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 01000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1
+    _rangeBottom: 2
+    _rangeLeft: 14.5
+    _rangeRight: 32.9
+    _rangeEnd: 0
+  - ID: 12
+    _parentSceneID: 9
+    _name: STRINGS.CAREER.SCENES.FOOD_STREET.NOODLE_STORE
+    _icon: {fileID: 21300000, guid: 6a1df79f69a67ed4483e59fcd63222a3, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 8300000, guid: dded659398e3f994abfe544d68694fb2, type: 3}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 6887a2cf6b7380a46bf216c89b57e7ba, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1958921283886388, guid: 6b3f3a244e9a6374caad2a4fed4a23c1, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 01000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 1
+    _rangeBottom: 2
+    _rangeLeft: 0.48
+    _rangeRight: 15.39
+    _rangeEnd: 0
+  - ID: 8
+    _parentSceneID: 0
+    _name: STRINGS.CAREER.SCENES.SHOP_MALL.SCENE
+    _icon: {fileID: 21300000, guid: 835000f74b431cb4ca2626bf994c306f, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions:
+    - _type: 101
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 01000000
+      _requiredDate:
+        _year: 2018
+        _month: 1
+        _day: 1
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _rangeTop: 2
+    _rangeBottom: 1
+    _rangeLeft: 1
+    _rangeRight: 91
+    _rangeEnd: 93
+  - ID: 14
+    _parentSceneID: 8
+    _name: STRINGS.CAREER.SCENES.SHOP_MALL.BOOK_STORE
+    _icon: {fileID: 21300000, guid: 00bc47a2e55f84944986259ec1dd5a90, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 1787c8d82c1196749bc0f44dd03efafd, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1250998895915790, guid: e1461095a700e4f42874a876113589d9, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions: []
+    _rangeTop: 1
+    _rangeBottom: 2
+    _rangeLeft: 16
+    _rangeRight: 33
+    _rangeEnd: 0
+  - ID: 15
+    _parentSceneID: 8
+    _name: STRINGS.CAREER.SCENES.SHOP_MALL.GYM_STORE
+    _icon: {fileID: 21300000, guid: 850fa35ea574b2a409f6b1eb13f63805, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 8300000, guid: e9c4bd5c23de22e479261a0a2dd6ea8e, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1903440869498412, guid: a8bff187a2082954fbf3bd9d11151502, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions: []
+    _rangeTop: 1
+    _rangeBottom: 2
+    _rangeLeft: 75
+    _rangeRight: 92
+    _rangeEnd: 0
+  - ID: 16
+    _parentSceneID: 8
+    _name: STRINGS.CAREER.SCENES.SHOP_MALL.MOVIE_STORE
+    _icon: {fileID: 21300000, guid: 6fbed004cec305a47afc4a14154b5b0c, type: 3}
+    _icon_bg: {fileID: 0}
+    _bgAudio: {fileID: 0}
+    _environmentalSound:
+    - {fileID: 8300000, guid: 0f1b5ca2b6135e74b814f4bd191c9e74, type: 3}
+    - {fileID: 0}
+    - {fileID: 0}
+    _prefabs:
+    - {fileID: 1045044353900638, guid: 105c525ab4c32c5419d72b5c3054ef52, type: 2}
+    - {fileID: 0}
+    - {fileID: 0}
+    _activeConditions: []
+    _openConditions: []
+    _rangeTop: 1
+    _rangeBottom: 2
+    _rangeLeft: 52
+    _rangeRight: 69
+    _rangeEnd: 0

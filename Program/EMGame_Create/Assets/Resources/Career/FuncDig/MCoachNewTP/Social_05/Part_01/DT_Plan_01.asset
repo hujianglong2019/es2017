@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_Plan_01
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-5013.0,"y":-5407.0},"nodes":[{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.M_COACH_STORE.SOCIAL_05.PART_COMMON.WORD_1001"},"_position":{"x":5433.0,"y":5235.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.M_COACH_STORE.SOCIAL_05.PART_01.NEW_TRAIN_PLAN_01.WORD_1002"},"_position":{"x":5429.0,"y":5375.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"availableChoices":[{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.M_COACH_STORE.SOCIAL_COMMON.DIG_A.WORD_1003"}},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.M_COACH_STORE.SOCIAL_COMMON.DIG_A.WORD_1004"}}],"_position":{"x":5459.0,"y":5479.0},"$type":"NodeCanvas.DialogueTrees.MultipleChoiceNode","$id":"6"},{"_condition":{"_gameRequirement":{"_type":"SkillCheck","_requiredDate":{},"_skillCheck":{"_character":"Shooter"},"_quantity":4.0},"$type":"NodeCanvas.Tasks.Actions.CustomCondition"},"_position":{"x":5354.0,"y":5673.0},"$type":"NodeCanvas.DialogueTrees.ConditionNode","$id":"12"},{"_condition":{"_gameRequirement":{"_type":"CharacterAbilityLevel","_requiredDate":{},"_characterAbilityLevel":"Labour","_skillCheck":{},"_quantity":1.0},"$type":"NodeCanvas.Tasks.Actions.CustomCondition"},"_position":{"x":5359.0,"y":5782.0},"$type":"NodeCanvas.DialogueTrees.ConditionNode","$id":"17"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.M_COACH_STORE.SOCIAL_COMMON.DIG_A.WORD_1006"},"_position":{"x":5123.0,"y":5906.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"22"},{"_action":{"_effect":{"_showDialog":true,"_item":{"_type":"TrainPlan","_trainPlan":1}},"$type":"NodeCanvas.Tasks.Actions.TakeAction"},"_position":{"x":5077.0,"y":6104.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"24"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.M_COACH_STORE.SOCIAL_COMMON.DIG_A.WORD_1005"},"_position":{"x":5518.0,"y":6040.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"28"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"12"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"12"},"_targetNode":{"$ref":"17"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"12"},"_targetNode":{"$ref":"28"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"17"},"_targetNode":{"$ref":"22"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"17"},"_targetNode":{"$ref":"28"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"22"},"_targetNode":{"$ref":"24"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 51f14e4d2fe616e4f84bf479dd7c98cf, type: 2}
+  _deserializationFailed: 0
+  _actorParameters: []

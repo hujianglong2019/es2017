@@ -1,0 +1,153 @@
+
+小帅哥2.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/body/上身
+  rotate: false
+  xy: 2, 1376
+  size: 347, 670
+  orig: 347, 670
+  offset: 0, 0
+  index: -1
+images/body/侧上身
+  rotate: false
+  xy: 2, 686
+  size: 293, 688
+  orig: 293, 688
+  offset: 0, 0
+  index: -1
+images/body/内大腿
+  rotate: true
+  xy: 1070, 1874
+  size: 172, 738
+  orig: 172, 738
+  offset: 0, 0
+  index: -1
+images/body/内手
+  rotate: true
+  xy: 842, 1721
+  size: 104, 173
+  orig: 104, 173
+  offset: 0, 0
+  index: -1
+images/body/内手b
+  rotate: false
+  xy: 774, 1520
+  size: 83, 177
+  orig: 83, 177
+  offset: 0, 0
+  index: -1
+images/body/内手臂网格
+  rotate: false
+  xy: 2, 173
+  size: 150, 511
+  orig: 150, 511
+  offset: 0, 0
+  index: -1
+images/body/内脚
+  rotate: true
+  xy: 154, 277
+  size: 190, 143
+  orig: 190, 143
+  offset: 0, 0
+  index: -1
+images/body/嘴笑
+  rotate: true
+  xy: 297, 1307
+  size: 67, 38
+  orig: 67, 38
+  offset: 0, 0
+  index: -1
+images/body/嘴说话
+  rotate: false
+  xy: 351, 1377
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+images/body/外手臂网格
+  rotate: true
+  xy: 351, 1699
+  size: 126, 489
+  orig: 126, 489
+  offset: 0, 0
+  index: -1
+images/body/大腿
+  rotate: true
+  xy: 351, 1827
+  size: 219, 717
+  orig: 219, 717
+  offset: 0, 0
+  index: -1
+images/body/技能手
+  rotate: false
+  xy: 2, 2
+  size: 126, 169
+  orig: 126, 169
+  offset: 0, 0
+  index: -1
+images/body/拳头手
+  rotate: false
+  xy: 859, 1617
+  size: 104, 102
+  orig: 104, 102
+  offset: 0, 0
+  index: -1
+images/body/胯部
+  rotate: true
+  xy: 587, 1423
+  size: 274, 185
+  orig: 274, 185
+  offset: 0, 0
+  index: -1
+images/body/脚
+  rotate: true
+  xy: 154, 147
+  size: 128, 144
+  orig: 128, 144
+  offset: 0, 0
+  index: -1
+images/body/脸
+  rotate: false
+  xy: 351, 1412
+  size: 234, 285
+  orig: 234, 285
+  offset: 0, 0
+  index: -1
+images/body/脸2
+  rotate: false
+  xy: 1810, 1755
+  size: 236, 291
+  orig: 236, 291
+  offset: 0, 0
+  index: -1
+images/body/跑步内手
+  rotate: true
+  xy: 859, 1529
+  size: 86, 101
+  orig: 86, 101
+  offset: 0, 0
+  index: -1
+images/body/跑步内脚
+  rotate: true
+  xy: 154, 469
+  size: 215, 127
+  orig: 215, 127
+  offset: 0, 0
+  index: -1
+images/body/跑步手
+  rotate: true
+  xy: 130, 41
+  size: 104, 173
+  orig: 104, 173
+  offset: 0, 0
+  index: -1
+images/body/闭眼
+  rotate: false
+  xy: 1070, 1834
+  size: 119, 38
+  orig: 119, 38
+  offset: 0, 0
+  index: -1

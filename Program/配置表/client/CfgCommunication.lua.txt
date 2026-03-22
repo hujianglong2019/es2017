@@ -1,0 +1,2059 @@
+--[[
+	任务配置表 
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+CfgCommunication={
+	[10001]={
+		id=10001,
+		stringID="fps",
+		baseInfo={1002,2001},
+		claim={1001},
+		relationAdd={1},
+		relationReduce={-1},
+		initialRelation={0,0},
+		goodAtTraining={},
+		badAtTraining={},
+		money="fps_level_2",
+		exp="fps_level_2",
+		skill="fps_level_2"
+
+	},
+	[22001]={
+		id=22001,
+		stringID="moba_club_YJ_1",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_1",
+		exp="moba_expoutput_YJ_1",
+		skill="moba_skilloutput_YJ_1"
+
+	},
+	[22002]={
+		id=22002,
+		stringID="moba_club_YJ_2",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_1",
+		exp="moba_expoutput_YJ_2",
+		skill="moba_skilloutput_YJ_2"
+
+	},
+	[22003]={
+		id=22003,
+		stringID="moba_club_YJ_3",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-100,0},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_2",
+		exp="moba_expoutput_YJ_3",
+		skill="moba_skilloutput_YJ_3"
+
+	},
+	[22004]={
+		id=22004,
+		stringID="moba_club_YJ_4",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_2",
+		exp="moba_expoutput_YJ_4",
+		skill="moba_skilloutput_YJ_4"
+
+	},
+	[22005]={
+		id=22005,
+		stringID="moba_club_YJ_5",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={0,100},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_2",
+		exp="moba_expoutput_YJ_5",
+		skill="moba_skilloutput_YJ_5"
+
+	},
+	[22006]={
+		id=22006,
+		stringID="moba_club_YJ_6",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_3",
+		exp="moba_expoutput_YJ_6",
+		skill="moba_skilloutput_YJ_6"
+
+	},
+	[22007]={
+		id=22007,
+		stringID="moba_club_YJ_7",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_3",
+		exp="moba_expoutput_YJ_7",
+		skill="moba_skilloutput_YJ_7"
+
+	},
+	[22008]={
+		id=22008,
+		stringID="moba_club_YJ_8",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_4",
+		exp="moba_expoutput_YJ_8",
+		skill="moba_skilloutput_YJ_8"
+
+	},
+	[22009]={
+		id=22009,
+		stringID="moba_club_YJ_9",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_4",
+		exp="moba_expoutput_YJ_9",
+		skill="moba_skilloutput_YJ_9"
+
+	},
+	[22010]={
+		id=22010,
+		stringID="moba_club_YJ_10",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_4",
+		exp="moba_expoutput_YJ_10",
+		skill="moba_skilloutput_YJ_10"
+
+	},
+	[22011]={
+		id=22011,
+		stringID="moba_club_YJ_11",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_YJ_4",
+		exp="moba_expoutput_YJ_11",
+		skill="moba_skilloutput_YJ_11"
+
+	},
+	[23001]={
+		id=23001,
+		stringID="moba_club_JJ_1",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_1",
+		exp="moba_expoutput_JJ_1",
+		skill="moba_skilloutput_JJ_1"
+
+	},
+	[23002]={
+		id=23002,
+		stringID="moba_club_JJ_2",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_1",
+		exp="moba_expoutput_JJ_2",
+		skill="moba_skilloutput_JJ_2"
+
+	},
+	[23003]={
+		id=23003,
+		stringID="moba_club_JJ_3",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-100,0},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_2",
+		exp="moba_expoutput_JJ_3",
+		skill="moba_skilloutput_JJ_3"
+
+	},
+	[23004]={
+		id=23004,
+		stringID="moba_club_JJ_4",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_2",
+		exp="moba_expoutput_JJ_4",
+		skill="moba_skilloutput_JJ_4"
+
+	},
+	[23005]={
+		id=23005,
+		stringID="moba_club_JJ_5",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={0,100},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_2",
+		exp="moba_expoutput_JJ_5",
+		skill="moba_skilloutput_JJ_5"
+
+	},
+	[23006]={
+		id=23006,
+		stringID="moba_club_JJ_6",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-100,0},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_2",
+		exp="moba_expoutput_JJ_6",
+		skill="moba_skilloutput_JJ_6"
+
+	},
+	[23007]={
+		id=23007,
+		stringID="moba_club_JJ_7",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_2",
+		exp="moba_expoutput_JJ_7",
+		skill="moba_skilloutput_JJ_7"
+
+	},
+	[23008]={
+		id=23008,
+		stringID="moba_club_JJ_8",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={0,100},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_2",
+		exp="moba_expoutput_JJ_8",
+		skill="moba_skilloutput_JJ_8"
+
+	},
+	[23009]={
+		id=23009,
+		stringID="moba_club_JJ_9",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_3",
+		exp="moba_expoutput_JJ_9",
+		skill="moba_skilloutput_JJ_9"
+
+	},
+	[23010]={
+		id=23010,
+		stringID="moba_club_JJ_10",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_3",
+		exp="moba_expoutput_JJ_10",
+		skill="moba_skilloutput_JJ_10"
+
+	},
+	[23011]={
+		id=23011,
+		stringID="moba_club_JJ_11",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_4",
+		exp="moba_expoutput_JJ_11",
+		skill="moba_skilloutput_JJ_11"
+
+	},
+	[23012]={
+		id=23012,
+		stringID="moba_club_JJ_12",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_JJ_4",
+		exp="moba_expoutput_JJ_12",
+		skill="moba_skilloutput_JJ_12"
+
+	},
+	[24001]={
+		id=24001,
+		stringID="moba_club_CJ_1",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_1",
+		exp="moba_expoutput_CJ_1",
+		skill="moba_skilloutput_CJ_1"
+
+	},
+	[24002]={
+		id=24002,
+		stringID="moba_club_CJ_2",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_1",
+		exp="moba_expoutput_CJ_2",
+		skill="moba_skilloutput_CJ_2"
+
+	},
+	[24003]={
+		id=24003,
+		stringID="moba_club_CJ_3",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_1",
+		exp="moba_expoutput_CJ_3",
+		skill="moba_skilloutput_CJ_3"
+
+	},
+	[24004]={
+		id=24004,
+		stringID="moba_club_CJ_4",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-50,50},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_1",
+		exp="moba_expoutput_CJ_4",
+		skill="moba_skilloutput_CJ_4"
+
+	},
+	[24005]={
+		id=24005,
+		stringID="moba_club_CJ_5",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_2",
+		exp="moba_expoutput_CJ_5",
+		skill="moba_skilloutput_CJ_5"
+
+	},
+	[24006]={
+		id=24006,
+		stringID="moba_club_CJ_6",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_2",
+		exp="moba_expoutput_CJ_6",
+		skill="moba_skilloutput_CJ_6"
+
+	},
+	[24007]={
+		id=24007,
+		stringID="moba_club_CJ_7",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_2",
+		exp="moba_expoutput_CJ_7",
+		skill="moba_skilloutput_CJ_7"
+
+	},
+	[24008]={
+		id=24008,
+		stringID="moba_club_CJ_8",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_2",
+		exp="moba_expoutput_CJ_8",
+		skill="moba_skilloutput_CJ_8"
+
+	},
+	[24009]={
+		id=24009,
+		stringID="moba_club_CJ_9",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_3",
+		exp="moba_expoutput_CJ_9",
+		skill="moba_skilloutput_CJ_9"
+
+	},
+	[24010]={
+		id=24010,
+		stringID="moba_club_CJ_10",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_3",
+		exp="moba_expoutput_CJ_10",
+		skill="moba_skilloutput_CJ_10"
+
+	},
+	[24011]={
+		id=24011,
+		stringID="moba_club_CJ_11",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={-150,-51},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_4",
+		exp="moba_expoutput_CJ_11",
+		skill="moba_skilloutput_CJ_11"
+
+	},
+	[24012]={
+		id=24012,
+		stringID="moba_club_CJ_12",
+		baseInfo={1001,3001},
+		claim={250002},
+		relationAdd={5},
+		relationReduce={-10},
+		initialRelation={51,150},
+		goodAtTraining={},
+		badAtTraining={},
+		money="moba_moneyoutput_CJ_4",
+		exp="moba_expoutput_CJ_12",
+		skill="moba_skilloutput_CJ_12"
+
+	}
+}
+
+CfgCommunicationInfo={
+	[1001]={
+		id=1001,
+		type="Money",
+		ratio=1.2,
+		desc="club.communication_moneyfast"
+
+	},
+	[1002]={
+		id=1002,
+		type="Money",
+		ratio=0.8,
+		desc="club.communication_moneyslow"
+
+	},
+	[2001]={
+		id=2001,
+		type="Exp",
+		ratio=1.1,
+		desc="club.communication_expfast"
+
+	},
+	[3001]={
+		id=3001,
+		type="Skill",
+		ratio=-1,
+		desc="club.communication_skillreduce"
+
+	},
+	[3002]={
+		id=3002,
+		type="Skill",
+		ratio=1,
+		desc="club.communication_skilladd"
+
+	}
+}
+
+CfgCommunicationMoney={
+	[10001]={
+		id=10001,
+		stringID="fps_level_2",
+		moneyAdd={50000,100000},
+		interestWeight=5,
+		noInterestWeight=5
+
+	},
+	[22001]={
+		id=22001,
+		stringID="moba_moneyoutput_YJ_1",
+		moneyAdd={110000,120000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[22002]={
+		id=22002,
+		stringID="moba_moneyoutput_YJ_2",
+		moneyAdd={100000,110000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[22003]={
+		id=22003,
+		stringID="moba_moneyoutput_YJ_3",
+		moneyAdd={80000,90000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[22004]={
+		id=22004,
+		stringID="moba_moneyoutput_YJ_4",
+		moneyAdd={70000,80000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[23001]={
+		id=23001,
+		stringID="moba_moneyoutput_JJ_1",
+		moneyAdd={390000,400000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[23002]={
+		id=23002,
+		stringID="moba_moneyoutput_JJ_2",
+		moneyAdd={310000,320000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[23003]={
+		id=23003,
+		stringID="moba_moneyoutput_JJ_3",
+		moneyAdd={230000,240000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[23004]={
+		id=23004,
+		stringID="moba_moneyoutput_JJ_4",
+		moneyAdd={150000,160000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[24001]={
+		id=24001,
+		stringID="moba_moneyoutput_CJ_1",
+		moneyAdd={960000,1000000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[24002]={
+		id=24002,
+		stringID="moba_moneyoutput_CJ_2",
+		moneyAdd={760000,800000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[24003]={
+		id=24003,
+		stringID="moba_moneyoutput_CJ_3",
+		moneyAdd={560000,600000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	},
+	[24004]={
+		id=24004,
+		stringID="moba_moneyoutput_CJ_4",
+		moneyAdd={360000,400000},
+		interestWeight=10,
+		noInterestWeight=0
+
+	}
+}
+
+CfgCommunicationExp={
+	[10001]={
+		id=10001,
+		stringID="fps_level_2",
+		expAdd1={1.1,3.4},
+		expLevel1=0,
+		expAdd2={1.1,3.4},
+		expLevel2=0,
+		expAdd3={1.1,3.4},
+		expLevel3=0,
+		expAdd4={1.1,3.4},
+		expLevel4=0,
+		expAdd5={1.1,3.4},
+		expLevel5=0,
+		interestWeight=50,
+		noInterestWeight=50
+
+	},
+	[22001]={
+		id=22001,
+		stringID="moba_expoutput_YJ_1",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22002]={
+		id=22002,
+		stringID="moba_expoutput_YJ_2",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22003]={
+		id=22003,
+		stringID="moba_expoutput_YJ_3",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22004]={
+		id=22004,
+		stringID="moba_expoutput_YJ_4",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22005]={
+		id=22005,
+		stringID="moba_expoutput_YJ_5",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22006]={
+		id=22006,
+		stringID="moba_expoutput_YJ_6",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22007]={
+		id=22007,
+		stringID="moba_expoutput_YJ_7",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22008]={
+		id=22008,
+		stringID="moba_expoutput_YJ_8",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22009]={
+		id=22009,
+		stringID="moba_expoutput_YJ_9",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22010]={
+		id=22010,
+		stringID="moba_expoutput_YJ_10",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22011]={
+		id=22011,
+		stringID="moba_expoutput_YJ_11",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23001]={
+		id=23001,
+		stringID="moba_expoutput_JJ_1",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={1,2},
+		expLevel5=0,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23002]={
+		id=23002,
+		stringID="moba_expoutput_JJ_2",
+		expAdd1={1,2},
+		expLevel1=0,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23003]={
+		id=23003,
+		stringID="moba_expoutput_JJ_3",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={1,2},
+		expLevel3=0,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23004]={
+		id=23004,
+		stringID="moba_expoutput_JJ_4",
+		expAdd1={1,2},
+		expLevel1=0,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23005]={
+		id=23005,
+		stringID="moba_expoutput_JJ_5",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={1,2},
+		expLevel2=0,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23006]={
+		id=23006,
+		stringID="moba_expoutput_JJ_6",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={1,2},
+		expLevel4=0,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23007]={
+		id=23007,
+		stringID="moba_expoutput_JJ_7",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={1,2},
+		expLevel2=0,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23008]={
+		id=23008,
+		stringID="moba_expoutput_JJ_8",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={1,2},
+		expLevel3=0,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23009]={
+		id=23009,
+		stringID="moba_expoutput_JJ_9",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={1,2},
+		expLevel5=0,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23010]={
+		id=23010,
+		stringID="moba_expoutput_JJ_10",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={1,2},
+		expLevel4=0,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23011]={
+		id=23011,
+		stringID="moba_expoutput_JJ_11",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={1,2},
+		expLevel2=0,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23012]={
+		id=23012,
+		stringID="moba_expoutput_JJ_12",
+		expAdd1={1,2},
+		expLevel1=0,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24001]={
+		id=24001,
+		stringID="moba_expoutput_CJ_1",
+		expAdd1={1,2},
+		expLevel1=0,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24002]={
+		id=24002,
+		stringID="moba_expoutput_CJ_2",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={1,2},
+		expLevel2=0,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24003]={
+		id=24003,
+		stringID="moba_expoutput_CJ_3",
+		expAdd1={1,2},
+		expLevel1=0,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24004]={
+		id=24004,
+		stringID="moba_expoutput_CJ_4",
+		expAdd1={3,4},
+		expLevel1=1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={1,2},
+		expLevel4=0,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24005]={
+		id=24005,
+		stringID="moba_expoutput_CJ_5",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={1,2},
+		expLevel3=0,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24006]={
+		id=24006,
+		stringID="moba_expoutput_CJ_6",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={1,2},
+		expLevel2=0,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24007]={
+		id=24007,
+		stringID="moba_expoutput_CJ_7",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={1,2},
+		expLevel5=0,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24008]={
+		id=24008,
+		stringID="moba_expoutput_CJ_8",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={1,2},
+		expLevel4=0,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24009]={
+		id=24009,
+		stringID="moba_expoutput_CJ_9",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={1,2},
+		expLevel3=0,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={3,4},
+		expLevel5=1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24010]={
+		id=24010,
+		stringID="moba_expoutput_CJ_10",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={0,0},
+		expLevel2=-1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={3,4},
+		expLevel4=1,
+		expAdd5={1,2},
+		expLevel5=0,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24011]={
+		id=24011,
+		stringID="moba_expoutput_CJ_11",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={1,2},
+		expLevel2=0,
+		expAdd3={3,4},
+		expLevel3=1,
+		expAdd4={0,0},
+		expLevel4=-1,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24012]={
+		id=24012,
+		stringID="moba_expoutput_CJ_12",
+		expAdd1={0,0},
+		expLevel1=-1,
+		expAdd2={3,4},
+		expLevel2=1,
+		expAdd3={0,0},
+		expLevel3=-1,
+		expAdd4={1,2},
+		expLevel4=0,
+		expAdd5={0,0},
+		expLevel5=-1,
+		interestWeight=100,
+		noInterestWeight=100
+
+	}
+}
+
+CfgCommunicationSkill={
+	[10001]={
+		id=10001,
+		stringID="fps_level_2",
+		skill1={""},
+		skill2={""},
+		skill3={""},
+		skill4={""},
+		skill5={""},
+		interestWeight=50,
+		noInterestWeight=50
+
+	},
+	[22001]={
+		id=22001,
+		stringID="moba_skilloutput_YJ_1",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22002]={
+		id=22002,
+		stringID="moba_skilloutput_YJ_2",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22003]={
+		id=22003,
+		stringID="moba_skilloutput_YJ_3",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22004]={
+		id=22004,
+		stringID="moba_skilloutput_YJ_4",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22005]={
+		id=22005,
+		stringID="moba_skilloutput_YJ_5",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22006]={
+		id=22006,
+		stringID="moba_skilloutput_YJ_6",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22007]={
+		id=22007,
+		stringID="moba_skilloutput_YJ_7",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22008]={
+		id=22008,
+		stringID="moba_skilloutput_YJ_8",
+		skill1={""},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22009]={
+		id=22009,
+		stringID="moba_skilloutput_YJ_9",
+		skill1={""},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22010]={
+		id=22010,
+		stringID="moba_skilloutput_YJ_10",
+		skill1={""},
+		skill2={""},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[22011]={
+		id=22011,
+		stringID="moba_skilloutput_YJ_11",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23001]={
+		id=23001,
+		stringID="moba_skilloutput_JJ_1",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_0_2,Level_0","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23002]={
+		id=23002,
+		stringID="moba_skilloutput_JJ_2",
+		skill1={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Tank,Num_0_2,Level_0","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23003]={
+		id=23003,
+		stringID="moba_skilloutput_JJ_3",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23004]={
+		id=23004,
+		stringID="moba_skilloutput_JJ_4",
+		skill1={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Tank,Num_0_2,Level_0","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23005]={
+		id=23005,
+		stringID="moba_skilloutput_JJ_5",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23006]={
+		id=23006,
+		stringID="moba_skilloutput_JJ_6",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_0_2,Level_0","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23007]={
+		id=23007,
+		stringID="moba_skilloutput_JJ_7",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23008]={
+		id=23008,
+		stringID="moba_skilloutput_JJ_8",
+		skill1={""},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23009]={
+		id=23009,
+		stringID="moba_skilloutput_JJ_9",
+		skill1={""},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_0_2,Level_0","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23010]={
+		id=23010,
+		stringID="moba_skilloutput_JJ_10",
+		skill1={""},
+		skill2={""},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_0_2,Level_0","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23011]={
+		id=23011,
+		stringID="moba_skilloutput_JJ_11",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[23012]={
+		id=23012,
+		stringID="moba_skilloutput_JJ_12",
+		skill1={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Tank,Num_0_2,Level_0","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24001]={
+		id=24001,
+		stringID="moba_skilloutput_CJ_1",
+		skill1={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Tank,Num_0_2,Level_0","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24002]={
+		id=24002,
+		stringID="moba_skilloutput_CJ_2",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24003]={
+		id=24003,
+		stringID="moba_skilloutput_CJ_3",
+		skill1={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Tank,Num_0_2,Level_0","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24004]={
+		id=24004,
+		stringID="moba_skilloutput_CJ_4",
+		skill1={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Tank,Num_1_3,Level_1","MeleeContinuous,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill2={""},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_0_2,Level_0","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24005]={
+		id=24005,
+		stringID="moba_skilloutput_CJ_5",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={"HeroCharacter_Master,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24006]={
+		id=24006,
+		stringID="moba_skilloutput_CJ_6",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24007]={
+		id=24007,
+		stringID="moba_skilloutput_CJ_7",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_0_2,Level_0","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24008]={
+		id=24008,
+		stringID="moba_skilloutput_CJ_8",
+		skill1={""},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={"HeroCharacter_Shooter,Num_0_2,Level_0","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24009]={
+		id=24009,
+		stringID="moba_skilloutput_CJ_9",
+		skill1={""},
+		skill2={""},
+		skill3={"HeroCharacter_Master,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={"HeroCharacter_Support,Num_1_3,Level_1","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24010]={
+		id=24010,
+		stringID="moba_skilloutput_CJ_10",
+		skill1={""},
+		skill2={""},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_1_3,Level_1","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={"HeroCharacter_Support,Num_0_2,Level_0","Support,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24011]={
+		id=24011,
+		stringID="moba_skilloutput_CJ_11",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_0_2,Level_0","HeroCharacter_Assassin,Num_0_2,Level_0","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={"HeroCharacter_Master,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","RemotePoke,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill4={""},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	},
+	[24012]={
+		id=24012,
+		stringID="moba_skilloutput_CJ_12",
+		skill1={""},
+		skill2={"HeroCharacter_Fighters,Num_1_3,Level_1","HeroCharacter_Assassin,Num_1_3,Level_1","MeleeContinuous,Num_0_2,Level_1","MeleeBurst,Num_0_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill3={""},
+		skill4={"HeroCharacter_Shooter,Num_0_2,Level_0","RemotePoke,Num_1_2,Level_1","NONE,Num_2_3,Level_1"},
+		skill5={""},
+		interestWeight=100,
+		noInterestWeight=100
+
+	}
+}
+
+CfgCommunicationValue={
+	[1]={
+		id=1,
+		desc="鱼塘",
+		money=5000,
+		exp=0.5,
+		hero=1,
+		cupScore=1,
+		credit=10,
+		level5hero=40,
+		level4hero=20,
+		level3hero=6,
+		level2hero=2,
+		level1hero=1,
+		otherSkill=1
+
+	},
+	[2]={
+		id=2,
+		desc="乙级",
+		money=5000,
+		exp=0.5,
+		hero=20,
+		cupScore=10,
+		credit=10,
+		level5hero=40,
+		level4hero=20,
+		level3hero=6,
+		level2hero=2,
+		level1hero=1,
+		otherSkill=1
+
+	},
+	[3]={
+		id=3,
+		desc="甲级",
+		money=5000,
+		exp=0.75,
+		hero=15,
+		cupScore=20,
+		credit=10,
+		level5hero=40,
+		level4hero=20,
+		level3hero=4,
+		level2hero=2,
+		level1hero=1,
+		otherSkill=1
+
+	},
+	[4]={
+		id=4,
+		desc="超级",
+		money=5000,
+		exp=1,
+		hero=10,
+		cupScore=30,
+		credit=10,
+		level5hero=40,
+		level4hero=10,
+		level3hero=4,
+		level2hero=2,
+		level1hero=1,
+		otherSkill=1
+
+	}
+}
+
+CfgCommunicationCommon={
+	["tradeTimesLimitPerWeek"]={
+		id="tradeTimesLimitPerWeek",
+		value=3,
+		functionInfo="每周商谈上限"
+
+	},
+	["interestedInfluenceBuyingIn"]={
+		id="interestedInfluenceBuyingIn",
+		value=1.2,
+		functionInfo="对感兴趣事物的价值系数，买入"
+
+	},
+	["interestedInfluenceSellingOut"]={
+		id="interestedInfluenceSellingOut",
+		value=1.5,
+		functionInfo="对感兴趣事物的价值系数，卖出"
+
+	},
+	["uninterestedInfluenceBuyingIn"]={
+		id="uninterestedInfluenceBuyingIn",
+		value=0.5,
+		functionInfo="对不感兴趣事物的价值系数，买入"
+
+	},
+	["uninterestedInfluenceSellingOut"]={
+		id="uninterestedInfluenceSellingOut",
+		value=0.85,
+		functionInfo="对不感兴趣事物的价值系数，卖出"
+
+	},
+	["commonInfluenceBuyingIn"]={
+		id="commonInfluenceBuyingIn",
+		value=0.25,
+		functionInfo="没特定兴趣状态的事物的价值系数，买入"
+
+	},
+	["commonInfluenceSellingOut"]={
+		id="commonInfluenceSellingOut",
+		value=1,
+		functionInfo="没特定兴趣状态的事物的价值系数，卖出"
+
+	},
+	["criticalRelationValueOfCooperation"]={
+		id="criticalRelationValueOfCooperation",
+		value=50,
+		functionInfo="普通关系上限"
+
+	},
+	["criticalRelationValueOfOppositional"]={
+		id="criticalRelationValueOfOppositional",
+		value=-50,
+		functionInfo="普通关系下限"
+
+	},
+	["maxRelationValueOfCooperation"]={
+		id="maxRelationValueOfCooperation",
+		value=150,
+		functionInfo="合作关系上限"
+
+	},
+	["minRelationValueOfOppositional"]={
+		id="minRelationValueOfOppositional",
+		value=-150,
+		functionInfo="竞争关系下限"
+
+	},
+	["relationValueReduceByTradingWithOp"]={
+		id="relationValueReduceByTradingWithOp",
+		value=-1,
+		functionInfo="当和B战队（和A战队竞争）商谈交易成功，对A战队关系值的减少。减少的关系值 = 系数*对手增长的关系值"
+
+	},
+	["relationValueReduceByRefusingRequest"]={
+		id="relationValueReduceByRefusingRequest",
+		value=-20,
+		functionInfo="拒绝AI战队请求"
+
+	},
+	["relationValueAddByTrading"]={
+		id="relationValueAddByTrading",
+		value=4,
+		functionInfo="和AI战队1点商谈价值带来的关系值增长"
+
+	},
+	["relationValueAddByAcceptingRequest"]={
+		id="relationValueAddByAcceptingRequest",
+		value=15,
+		functionInfo="接受AI战队请求"
+
+	},
+	["initResourceWeeks"]={
+		id="initResourceWeeks",
+		value=2,
+		functionInfo="AI战队初始商谈资源的初始周数"
+
+	},
+	["maxResourceWeeks"]={
+		id="maxResourceWeeks",
+		value=3,
+		functionInfo="AI战队上限资源的周数"
+
+	}
+}
+
+CfgCommunicationTrain={
+	[1]={
+		id=1,
+		trainDay=3,
+		enduranceCost=7
+
+	},
+	[2]={
+		id=2,
+		trainDay=5,
+		enduranceCost=11
+
+	},
+	[3]={
+		id=3,
+		trainDay=7,
+		enduranceCost=15
+
+	}
+}
+
+CfgCommunicationLimitStar={
+	[1]={
+		leagueId=1,
+		limitStar=1
+
+	},
+	[2]={
+		leagueId=2,
+		limitStar=2.3
+
+	},
+	[3]={
+		leagueId=3,
+		limitStar=3.4
+
+	},
+	[4]={
+		leagueId=4,
+		limitStar=4
+
+	}
+}
+
+CfgCommunicationTrainHeroOutput={
+	[1]={
+		id=1,
+		desc="鱼塘",
+		noFocusMin=30,
+		noFocusMax=50,
+		focusMin=50,
+		focusMax=80
+
+	},
+	[2]={
+		id=2,
+		desc="乙级",
+		noFocusMin=30,
+		noFocusMax=50,
+		focusMin=80,
+		focusMax=100
+
+	},
+	[3]={
+		id=3,
+		desc="甲级",
+		noFocusMin=30,
+		noFocusMax=50,
+		focusMin=150,
+		focusMax=175
+
+	},
+	[4]={
+		id=4,
+		desc="超级",
+		noFocusMin=30,
+		noFocusMax=50,
+		focusMin=220,
+		focusMax=250
+
+	}
+}
+
+CfgCommunicationTrainExpOutput={
+	[1]={
+		id=1,
+		desc="鱼塘",
+		noFocusMin=0,
+		noFocusMax=1,
+		focusMin=4,
+		focusMax=5
+
+	},
+	[2]={
+		id=2,
+		desc="乙级",
+		noFocusMin=0,
+		noFocusMax=1,
+		focusMin=4,
+		focusMax=5
+
+	},
+	[3]={
+		id=3,
+		desc="甲级",
+		noFocusMin=0,
+		noFocusMax=1,
+		focusMin=4,
+		focusMax=5
+
+	},
+	[4]={
+		id=4,
+		desc="超级",
+		noFocusMin=0,
+		noFocusMax=1,
+		focusMin=4,
+		focusMax=5
+
+	}
+}
+
+

@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b66f55963cc0d941ad0dcfe4e857cd9, type: 3}
+  m_Name: TS_MeleeAttack_AP_302
+  m_EditorClassIdentifier: 
+  ID: 302
+  _name: STRINGS.CAREER.TALENT.SKILLATTACK_GAME.NAME04
+  _talentType: 2
+  _tag: 2
+  _heroRequire: 
+  _imageIcon: {fileID: 21300000, guid: 1843028ec4541ca4da14b7d0cd47c543, type: 3}
+  _cost: 0
+  _range: 0
+  _cross: 0
+  _target: 1
+  _targetCount: 0
+  _area: NaN
+  _successRateDesc: 
+  _successRate:
+  - _type: 0
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  _effects:
+  - _type: 302
+    _damageType: 0
+    _championAbility: 3
+    _targetChampionAbility: 0
+    _championAbilityTemp: 0
+    _targetChampionAbilityTemp: 0
+    _championAbilityPercent: 0
+    _championAbilityAfterAction: 0
+    _burstCD: 3
+    _inBurstCoef: 3
+    _outBurstCoef: 0.3
+    _transferAbility: 0
+    _targetAbility: 0
+    _targetAbilityPercent: 0
+    _selfChampionAbilityPercentTemp: 0
+    _targetChampionAbilityPercentTemp: 0
+    _entry: 0
+    _entryTime: []
+    _valueDesc: 
+    _value: []
+  _haveSpecialEffect: 0
+  _specialEffects: []

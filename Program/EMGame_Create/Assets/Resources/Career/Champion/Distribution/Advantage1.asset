@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a5becb3aebdc534880e3341253e5849, type: 3}
+  m_Name: Advantage1
+  m_EditorClassIdentifier: 
+  _mapWidth: 12
+  _mapHeight: 7
+  _state: 1
+  _team1:
+  - _type: 1
+    _position:
+      x: 5
+      y: 6
+    _initActValueMin: 70
+    _initActValueMax: 90
+    _bonusActValue: []
+  - _type: 3
+    _position:
+      x: 5
+      y: 4
+    _initActValueMin: 70
+    _initActValueMax: 90
+    _bonusActValue: []
+  - _type: 4
+    _position:
+      x: 5
+      y: 2
+    _initActValueMin: 70
+    _initActValueMax: 90
+    _bonusActValue: []
+  - _type: 2
+    _position:
+      x: 3
+      y: 4
+    _initActValueMin: 70
+    _initActValueMax: 90
+    _bonusActValue: []
+  - _type: 5
+    _position:
+      x: 2
+      y: 3
+    _initActValueMin: 70
+    _initActValueMax: 90
+    _bonusActValue: []
+  _team2:
+  - _type: 2
+    _position:
+      x: 6
+      y: 3
+    _initActValueMin: 0
+    _initActValueMax: 20
+    _bonusActValue: []
+  - _type: 1
+    _position:
+      x: 7
+      y: 5
+    _initActValueMin: 0
+    _initActValueMax: 20
+    _bonusActValue: []
+  - _type: 4
+    _position:
+      x: 6
+      y: 0
+    _initActValueMin: 0
+    _initActValueMax: 20
+    _bonusActValue: []
+  - _type: 3
+    _position:
+      x: 3
+      y: 0
+    _initActValueMin: 0
+    _initActValueMax: 20
+    _bonusActValue: []
+  - _type: 5
+    _position:
+      x: 8
+      y: 3
+    _initActValueMin: 0
+    _initActValueMax: 20
+    _bonusActValue: []

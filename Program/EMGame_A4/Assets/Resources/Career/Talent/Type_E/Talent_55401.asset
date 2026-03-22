@@ -1,0 +1,190 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b66f55963cc0d941ad0dcfe4e857cd9, type: 3}
+  m_Name: Talent_55401
+  m_EditorClassIdentifier: 
+  ID: 55401
+  _name: STRINGS.CAREER.TALENT.GAMEPLAYER_TALENT.TYPE_E.NAME_55401
+  _talentType: 1
+  _tag: 0
+  _heroRequire: 06000000
+  _imageIcon: {fileID: 21300000, guid: 0cb0677e05967304085a52404c00a61f, type: 3}
+  _cost: 50
+  _range: 1
+  _cross: 0
+  _target: 1
+  _targetCount: 1
+  _area: 1.5
+  _successRateDesc: 
+  _successRate:
+  - _type: 21
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 6
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 33
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 1
+    _opposite: 0
+    _value: 0.06
+    _percent: 6
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 31
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 10
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 20
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 4
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 32
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 25
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 4
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 10
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 34
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 0
+    _opposite: 0
+    _value: 20
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 33
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  - _type: 1
+    _opposite: 0
+    _value: 0.1
+    _percent: 10
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  _effects:
+  - _type: 60
+    _damageType: 0
+    _championAbility: 3
+    _targetChampionAbility: 0
+    _championAbilityTemp: 0
+    _targetChampionAbilityTemp: 0
+    _championAbilityPercent: 0
+    _championAbilityAfterAction: 0
+    _burstCD: 3
+    _inBurstCoef: 3
+    _outBurstCoef: 0.3
+    _transferAbility: 0
+    _targetAbility: 0
+    _targetAbilityPercent: 0
+    _selfChampionAbilityPercentTemp: 0
+    _targetChampionAbilityPercentTemp: 0
+    _entry: 0
+    _entryTime: []
+    _valueDesc: 
+    _value:
+    - _type: 0
+      _opposite: 0
+      _value: 2
+      _percent: 0.1
+      _ability: 5
+      _character: 1
+      _targetAbility: 5
+      _targetCharacter: 1
+      _championAbility: 0
+      _targetChampionAbility: 0
+  _haveSpecialEffect: 0
+  _specialEffects: []

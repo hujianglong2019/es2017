@@ -1,0 +1,15 @@
+{
+"version": 2.7,
+"type": "NodeCanvas.DialogueTrees.DialogueTree",
+"nodes": [],
+"connections": [],
+"localBlackboard": {
+"_name": "Local Blackboard",
+"_variables": {
+ }
+ },
+"derivedData": {
+"actorParameters": [],
+"$type": "NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"
+}
+}

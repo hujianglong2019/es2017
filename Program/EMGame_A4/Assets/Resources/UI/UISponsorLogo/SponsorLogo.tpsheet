@@ -1,0 +1,42 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# http://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:a158657ea0cf906ec57238a1bf38acc5:940322073a7167bb50634e489be7b182:7dc114d678421b9f587c57d9d8662a26$
+#
+:format=40300
+:texture=SponsorLogo.png
+:size=512x1024
+:pivotpoints=enabled
+:borders=disabled
+
+sponsorname1;0;896;128;128; 0.5;0.5; 0;0;0;0
+sponsorname2;0;512;128;128; 0.5;0.5; 0;0;0;0
+sponsorname3;256;384;128;128; 0.5;0.5; 0;0;0;0
+sponsorname4;384;384;128;128; 0.5;0.5; 0;0;0;0
+sponsorname5;128;256;128;128; 0.5;0.5; 0;0;0;0
+sponsorname6;128;128;128;128; 0.5;0.5; 0;0;0;0
+sponsorname7;128;0;128;128; 0.5;0.5; 0;0;0;0
+sponsorname8;256;256;128;128; 0.5;0.5; 0;0;0;0
+sponsorname9;384;256;128;128; 0.5;0.5; 0;0;0;0
+sponsorname10;128;896;128;128; 0.5;0.5; 0;0;0;0
+sponsorname11;384;896;128;128; 0.5;0.5; 0;0;0;0
+sponsorname12;0;768;128;128; 0.5;0.5; 0;0;0;0
+sponsorname13;128;768;128;128; 0.5;0.5; 0;0;0;0
+sponsorname14;256;768;128;128; 0.5;0.5; 0;0;0;0
+sponsorname15;384;768;128;128; 0.5;0.5; 0;0;0;0
+sponsorname16;0;640;128;128; 0.5;0.5; 0;0;0;0
+sponsorname17;128;640;128;128; 0.5;0.5; 0;0;0;0
+sponsorname18;256;640;128;128; 0.5;0.5; 0;0;0;0
+sponsorname19;384;640;128;128; 0.5;0.5; 0;0;0;0
+sponsorname20;128;512;128;128; 0.5;0.5; 0;0;0;0
+sponsorname21;256;512;128;128; 0.5;0.5; 0;0;0;0
+sponsorname22;384;512;128;128; 0.5;0.5; 0;0;0;0
+sponsorname23;0;384;128;128; 0.5;0.5; 0;0;0;0
+sponsorname24;0;256;128;128; 0.5;0.5; 0;0;0;0
+sponsorname25;0;128;128;128; 0.5;0.5; 0;0;0;0
+sponsorname26;0;0;128;128; 0.5;0.5; 0;0;0;0
+sponsorname27;128;384;128;128; 0.5;0.5; 0;0;0;0
+sponsorname101;256;896;128;128; 0.5;0.5; 0;0;0;0

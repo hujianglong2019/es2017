@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8ef26b14e2560b4685713bcecdde63f, type: 3}
+  m_Name: Role_mate_sup
+  m_EditorClassIdentifier: 
+  ID: 3
+  _name: STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_03.NAME
+  _nickName: STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_03.NICKNAME
+  _imageHead: {fileID: 21300000, guid: b1047da26d00baf45b8f9613353fd2bb, type: 3}
+  _imageHalf: {fileID: 21300000, guid: d614c810ca7ad2e40a608a577c53165f, type: 3}
+  _imageInteractionIcon: {fileID: 21300000, guid: 9be42b4ebf3e52f49aafc5b95cdd72eb,
+    type: 3}
+  _position: 4
+  _level: 1
+  _baseAbility:
+  - 4
+  - 4
+  - 5
+  - 6
+  - 6
+  _addAbilityPerLevel:
+  - 0.4
+  - 0.4
+  - 0.6
+  - 0.8
+  - 0.8
+  _spirit:
+    _base: 50
+    _add: 0
+  _stress:
+    _base: 90
+    _add: 0
+  _skillLimit: 100
+  _skills:
+  - _isCommon: 0
+    _character: 1
+    _hero: 27
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 4987f0b436d89784e961b12c12b7182e, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 5edd99bfaf031764c97df0b557e6c867, type: 2}
+  - _isCommon: 0
+    _character: 1
+    _hero: 9
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 4987f0b436d89784e961b12c12b7182e, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 5edd99bfaf031764c97df0b557e6c867, type: 2}
+  - _isCommon: 0
+    _character: 1
+    _hero: 28
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 52556a20cc80f1043bd8a74e2e3b43f0, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 5edd99bfaf031764c97df0b557e6c867, type: 2}
+  _talents:
+  - {fileID: 11400000, guid: a7cce77c7fcfc3d43b21c925bfd96276, type: 2}

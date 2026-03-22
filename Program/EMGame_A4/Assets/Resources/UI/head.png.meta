@@ -1,0 +1,3367 @@
+fileFormatVersion: 2
+guid: 2148df294408a00438cf0c54d0503335
+timeCreated: 1471853957
+licenseType: Free
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: head2
+    21300002: head2_bread1
+    21300004: head2_grass1
+    21300006: head2_hair1
+    21300008: head2_glass1
+    21300010: head2_bread2
+    21300012: head2_hair2
+    21300014: head2_hair3
+    21300016: head1
+    21300018: head1_bread1
+    21300020: head1_bread2
+    21300022: head1_bread3
+    21300024: head1_bread4
+    21300026: head1_glass1
+    21300028: head1_glass2
+    21300030: head1_glass3
+    21300032: head1_hair1
+    21300034: head1_hair2
+    21300036: head1_hair3
+    21300038: head1_hair4
+    21300040: head1_hair5
+    21300042: head1_hair6
+    21300044: head1_hair7
+    21300046: head2_bread3
+    21300048: head2_bread4
+    21300050: head2_glass2
+    21300052: head2_glass3
+    21300054: head2_hair4
+    21300056: head2_hair5
+    21300058: head2_hair6
+    21300060: head2_hair7
+    21300062: head3
+    21300064: head3_bread1
+    21300066: head3_bread2
+    21300068: head3_bread3
+    21300070: head3_bread4
+    21300072: head3_glass1
+    21300074: head3_glass2
+    21300076: head3_glass3
+    21300078: head3_hair1
+    21300080: head3_hair2
+    21300082: head3_hair3
+    21300084: head3_hair4
+    21300086: head3_hair5
+    21300088: head3_hair6
+    21300090: head3_hair7
+    21300092: head1_eyebrow1
+    21300094: head1_eyebrow2
+    21300096: head1_eyebrow3
+    21300098: head1_eyebrow4
+    21300100: head1_eyes1
+    21300102: head1_eyes2
+    21300104: head1_eyes3
+    21300106: head1_eyes4
+    21300108: head1_eyes5
+    21300110: head1_eyes6
+    21300112: head2_eyebrow1
+    21300114: head2_eyebrow2
+    21300116: head2_eyebrow3
+    21300118: head2_eyebrow4
+    21300120: head2_eyes1
+    21300122: head2_eyes2
+    21300124: head2_eyes3
+    21300126: head2_eyes4
+    21300128: head2_eyes5
+    21300130: head2_eyes6
+    21300132: head3_eyebrow1
+    21300134: head3_eyebrow2
+    21300136: head3_eyebrow3
+    21300138: head3_eyebrow4
+    21300140: head3_eyes1
+    21300142: head3_eyes2
+    21300144: head3_eyes3
+    21300146: head3_eyes4
+    21300148: head3_eyes5
+    21300150: head3_eyes6
+    21300152: head4
+    21300154: head4_bread1
+    21300156: head4_bread2
+    21300158: head4_bread3
+    21300160: head4_bread4
+    21300162: head4_eyebrow1
+    21300164: head4_eyebrow2
+    21300166: head4_eyebrow3
+    21300168: head4_eyebrow4
+    21300170: head4_eyes1
+    21300172: head4_eyes2
+    21300174: head4_eyes3
+    21300176: head4_eyes4
+    21300178: head4_eyes5
+    21300180: head4_eyes6
+    21300182: head4_glass1
+    21300184: head4_glass2
+    21300186: head4_hair1
+    21300188: head4_hair2
+    21300190: head4_hair3
+    21300192: head4_hair4
+    21300194: head4_hair5
+    21300196: head4_hair6
+    21300198: head4_hair7
+    21300200: head5
+    21300202: head5_bread1
+    21300204: head5_bread2
+    21300206: head5_bread3
+    21300208: head5_bread4
+    21300210: head5_eyebrow1
+    21300212: head5_eyebrow2
+    21300214: head5_eyebrow3
+    21300216: head5_eyebrow4
+    21300218: head5_eyes1
+    21300220: head5_eyes2
+    21300222: head5_eyes3
+    21300224: head5_eyes4
+    21300226: head5_eyes5
+    21300228: head5_eyes6
+    21300230: head5_glass1
+    21300232: head5_glass2
+    21300234: head5_hair1
+    21300236: head5_hair2
+    21300238: head5_hair3
+    21300240: head5_hair4
+    21300242: head5_hair5
+    21300244: head5_hair6
+    21300246: head5_hair7
+    21300248: head6
+    21300250: head6_bread1
+    21300252: head6_bread2
+    21300254: head6_bread3
+    21300256: head6_bread4
+    21300258: head6_eyebrow1
+    21300260: head6_eyebrow2
+    21300262: head6_eyebrow3
+    21300264: head6_eyebrow4
+    21300266: head6_eyes1
+    21300268: head6_eyes2
+    21300270: head6_eyes3
+    21300272: head6_eyes4
+    21300274: head6_eyes5
+    21300276: head6_eyes6
+    21300278: head6_glass1
+    21300280: head6_glass2
+    21300282: head6_hair1
+    21300284: head6_hair2
+    21300286: head6_hair3
+    21300288: head6_hair4
+    21300290: head6_hair5
+    21300292: head6_hair6
+    21300294: head6_hair7
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -3
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: head1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -29, y: 43}
+        - {x: -31, y: 34}
+        - {x: -31, y: -23}
+        - {x: -15, y: -64}
+        - {x: 20, y: -64}
+        - {x: 38, y: -16}
+        - {x: 38, y: 29}
+        - {x: 34, y: 43}
+    - name: head1_bread1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 0, y: -42}
+        - {x: -7, y: -44}
+        - {x: -9, y: -45}
+        - {x: -9, y: -54}
+        - {x: -8, y: -57}
+        - {x: 14, y: -57}
+        - {x: 16, y: -54}
+        - {x: 16, y: -45}
+        - {x: 11, y: -42}
+    - name: head1_bread2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -6, y: -25}
+        - {x: -11, y: -29}
+        - {x: -11, y: -48}
+        - {x: -7, y: -53}
+        - {x: 14, y: -53}
+        - {x: 18, y: -48}
+        - {x: 18, y: -26}
+        - {x: 15, y: -25}
+    - name: head1_bread3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 14, y: -42}
+        - {x: -4, y: -42}
+        - {x: -10, y: -44}
+        - {x: -10, y: -50}
+        - {x: -6, y: -54}
+        - {x: 12, y: -54}
+        - {x: 16, y: -52}
+        - {x: 16, y: -46}
+        - {x: 15, y: -43}
+      - - {x: 14, y: -28}
+        - {x: -4, y: -28}
+        - {x: -8, y: -29}
+        - {x: -8, y: -36}
+        - {x: 13, y: -36}
+        - {x: 15, y: -34}
+        - {x: 15, y: -30}
+    - name: head1_bread4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: -25}
+        - {x: -22, y: -27}
+        - {x: -22, y: -32}
+        - {x: -8, y: -52}
+        - {x: 14, y: -52}
+        - {x: 21, y: -46}
+        - {x: 28, y: -30}
+        - {x: 28, y: -25}
+    - name: head1_eyebrow1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: 0}
+        - {x: -17, y: -2}
+        - {x: 2, y: -2}
+        - {x: 2, y: 3}
+        - {x: -1, y: 7}
+        - {x: -19, y: 7}
+        - {x: -20, y: 5}
+      - - {x: 8, y: 7}
+        - {x: 5, y: 1}
+        - {x: 5, y: -1}
+        - {x: 6, y: -2}
+        - {x: 27, y: -2}
+        - {x: 27, y: 7}
+    - name: head1_eyebrow2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -17, y: 10}
+        - {x: -19, y: 10}
+        - {x: -20, y: 9}
+        - {x: -20, y: -2}
+        - {x: 0, y: -2}
+        - {x: 0, y: 3}
+        - {x: -2, y: 7}
+      - - {x: 20, y: 10}
+        - {x: 9, y: 6}
+        - {x: 7, y: 3}
+        - {x: 7, y: -2}
+        - {x: 26, y: -2}
+        - {x: 27, y: -1}
+        - {x: 27, y: 10}
+    - name: head1_eyebrow3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -5, y: 6}
+        - {x: -20, y: 6}
+        - {x: -21, y: 4}
+        - {x: -21, y: 1}
+        - {x: -20, y: -1}
+        - {x: -12, y: -2}
+        - {x: 1, y: -2}
+        - {x: 1, y: 5}
+        - {x: 0, y: 5}
+      - - {x: 6, y: 6}
+        - {x: 5, y: 5}
+        - {x: 5, y: -2}
+        - {x: 18, y: -2}
+        - {x: 27, y: -1}
+        - {x: 28, y: 2}
+        - {x: 28, y: 4}
+        - {x: 27, y: 6}
+    - name: head1_eyebrow4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 12}
+        - {x: -19, y: 12}
+        - {x: -19, y: 0}
+        - {x: -18, y: -1}
+        - {x: 1, y: -1}
+        - {x: 1, y: 8}
+        - {x: 0, y: 10}
+      - - {x: 15, y: 12}
+        - {x: 7, y: 10}
+        - {x: 6, y: 8}
+        - {x: 6, y: -1}
+        - {x: 25, y: -1}
+        - {x: 26, y: 0}
+        - {x: 26, y: 12}
+    - name: head1_eyes1
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 749
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -19, y: 2}
+        - {x: -19, y: -12}
+        - {x: -2, y: -12}
+        - {x: -2, y: 0}
+        - {x: -4, y: 2}
+      - - {x: 10, y: 2}
+        - {x: 9, y: -2}
+        - {x: 9, y: -12}
+        - {x: 26, y: -12}
+        - {x: 26, y: 2}
+    - name: head1_eyes2
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 619
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -17, y: 0}
+        - {x: -19, y: -2}
+        - {x: -19, y: -8}
+        - {x: -18, y: -11}
+        - {x: -1, y: -11}
+        - {x: -1, y: -5}
+        - {x: -3, y: 0}
+      - - {x: 9, y: 0}
+        - {x: 8, y: -1}
+        - {x: 8, y: -9}
+        - {x: 9, y: -11}
+        - {x: 26, y: -11}
+        - {x: 26, y: 0}
+    - name: head1_eyes3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 489
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -6, y: 2}
+        - {x: -18, y: 2}
+        - {x: -20, y: -1}
+        - {x: -20, y: -8}
+        - {x: -17, y: -10}
+        - {x: -3, y: -10}
+        - {x: 0, y: -6}
+        - {x: 0, y: -4}
+        - {x: -4, y: 1}
+      - - {x: 11, y: 2}
+        - {x: 8, y: -1}
+        - {x: 7, y: -6}
+        - {x: 11, y: -10}
+        - {x: 23, y: -10}
+        - {x: 27, y: -7}
+        - {x: 27, y: -2}
+        - {x: 26, y: 2}
+    - name: head1_eyes4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 359
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: -4}
+        - {x: -19, y: -9}
+        - {x: -17, y: -11}
+        - {x: -3, y: -11}
+        - {x: 0, y: -9}
+        - {x: 0, y: -1}
+        - {x: -2, y: 0}
+        - {x: -19, y: 0}
+        - {x: -21, y: -1}
+      - - {x: 8, y: 0}
+        - {x: 7, y: -1}
+        - {x: 7, y: -6}
+        - {x: 11, y: -11}
+        - {x: 23, y: -11}
+        - {x: 28, y: -5}
+        - {x: 28, y: 0}
+    - name: head1_eyes5
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 229
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: 0}
+        - {x: -17, y: -2}
+        - {x: -17, y: -11}
+        - {x: -15, y: -13}
+        - {x: -5, y: -13}
+        - {x: -3, y: -11}
+        - {x: -3, y: -2}
+        - {x: -5, y: 0}
+      - - {x: 11, y: 0}
+        - {x: 9, y: -2}
+        - {x: 9, y: -11}
+        - {x: 11, y: -13}
+        - {x: 22, y: -13}
+        - {x: 24, y: -11}
+        - {x: 24, y: -2}
+        - {x: 22, y: 0}
+    - name: head1_eyes6
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 99
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -18, y: -1}
+        - {x: -20, y: -3}
+        - {x: -20, y: -7}
+        - {x: -18, y: -9}
+        - {x: -3, y: -9}
+        - {x: -1, y: -7}
+        - {x: -1, y: -3}
+        - {x: -3, y: -1}
+      - - {x: 9, y: -1}
+        - {x: 7, y: -3}
+        - {x: 7, y: -7}
+        - {x: 9, y: -9}
+        - {x: 25, y: -9}
+        - {x: 27, y: -7}
+        - {x: 27, y: -3}
+        - {x: 25, y: -1}
+    - name: head1_glass1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -26, y: 2}
+        - {x: -26, y: -11}
+        - {x: 33, y: -11}
+        - {x: 33, y: 2}
+    - name: head1_glass2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: -20}
+        - {x: 30, y: -20}
+        - {x: 30, y: 4}
+        - {x: 29, y: 6}
+        - {x: -24, y: 6}
+    - name: head1_glass3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23, y: 3}
+        - {x: -23, y: -17}
+        - {x: 29, y: -17}
+        - {x: 30, y: -15}
+        - {x: 30, y: 3}
+    - name: head1_hair1
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -26, y: 44}
+        - {x: -26, y: -2}
+        - {x: 33, y: -2}
+        - {x: 33, y: 44}
+    - name: head1_hair2
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 8, y: 64}
+        - {x: -20, y: 64}
+        - {x: -27, y: 58}
+        - {x: -32, y: 52}
+        - {x: -32, y: 33}
+        - {x: -27, y: 2}
+        - {x: 31, y: 2}
+        - {x: 33, y: 4}
+        - {x: 33, y: 48}
+        - {x: 32, y: 56}
+    - name: head1_hair3
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -30, y: 64}
+        - {x: -30, y: -4}
+        - {x: 35, y: -4}
+        - {x: 35, y: 51}
+        - {x: -15, y: 64}
+    - name: head1_hair4
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 38, y: 37}
+        - {x: 32, y: 52}
+        - {x: 9, y: 53}
+        - {x: -15, y: 53}
+        - {x: -33, y: 41}
+        - {x: -33, y: 22}
+        - {x: -27, y: -4}
+        - {x: 30, y: -4}
+        - {x: 33, y: -3}
+        - {x: 38, y: 14}
+    - name: head1_hair5
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 37, y: 64}
+        - {x: -24, y: 64}
+        - {x: -31, y: 50}
+        - {x: -31, y: 20}
+        - {x: -27, y: -2}
+        - {x: -19, y: -2}
+        - {x: -17, y: -1}
+        - {x: -3, y: -2}
+        - {x: 37, y: -2}
+    - name: head1_hair6
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -29, y: 50}
+        - {x: -29, y: 13}
+        - {x: -28, y: -1}
+        - {x: -27, y: -2}
+        - {x: 35, y: -2}
+        - {x: 35, y: 48}
+        - {x: 22, y: 50}
+    - name: head1_hair7
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: 60}
+        - {x: -32, y: 50}
+        - {x: -32, y: 7}
+        - {x: -24, y: -2}
+        - {x: 30, y: -2}
+        - {x: 39, y: 15}
+        - {x: 39, y: 58}
+        - {x: 33, y: 60}
+    - name: head2
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23, y: 39}
+        - {x: -23, y: -10}
+        - {x: -8, y: -64}
+        - {x: 20, y: -64}
+        - {x: 25, y: -32}
+        - {x: 25, y: 48}
+        - {x: -21, y: 48}
+    - name: head2_bread1
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -6, y: -38}
+        - {x: -9, y: -41}
+        - {x: -9, y: -48}
+        - {x: -7, y: -55}
+        - {x: 9, y: -55}
+        - {x: 11, y: -50}
+        - {x: 11, y: -40}
+        - {x: 6, y: -38}
+    - name: head2_bread2
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 7, y: -20}
+        - {x: -2, y: -20}
+        - {x: -9, y: -22}
+        - {x: -9, y: -49}
+        - {x: -6, y: -53}
+        - {x: 9, y: -53}
+        - {x: 11, y: -50}
+        - {x: 11, y: -23}
+    - name: head2_bread3
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1919
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -4, y: -39}
+        - {x: -8, y: -43}
+        - {x: -8, y: -50}
+        - {x: -5, y: -53}
+        - {x: 9, y: -53}
+        - {x: 11, y: -50}
+        - {x: 11, y: -42}
+        - {x: 5, y: -39}
+      - - {x: -6, y: -22}
+        - {x: -7, y: -26}
+        - {x: -7, y: -30}
+        - {x: 10, y: -30}
+        - {x: 10, y: -23}
+        - {x: 8, y: -22}
+    - name: head2_bread4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: -22}
+        - {x: -16, y: -23}
+        - {x: -16, y: -28}
+        - {x: -13, y: -43}
+        - {x: -7, y: -53}
+        - {x: 10, y: -53}
+        - {x: 18, y: -35}
+        - {x: 18, y: -22}
+    - name: head2_eyebrow1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -13, y: 14}
+        - {x: -15, y: 12}
+        - {x: -15, y: 9}
+        - {x: -12, y: 7}
+        - {x: -1, y: 7}
+        - {x: 1, y: 9}
+        - {x: 1, y: 10}
+        - {x: -3, y: 14}
+      - - {x: 3, y: 14}
+        - {x: 1, y: 10}
+        - {x: 1, y: 8}
+        - {x: 2, y: 7}
+        - {x: 16, y: 7}
+        - {x: 17, y: 10}
+        - {x: 17, y: 12}
+        - {x: 15, y: 14}
+    - name: head2_eyebrow2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -12, y: 17}
+        - {x: -14, y: 16}
+        - {x: -14, y: 10}
+        - {x: -11, y: 7}
+        - {x: -1, y: 7}
+        - {x: 0, y: 9}
+        - {x: 0, y: 13}
+        - {x: -6, y: 17}
+      - - {x: 2, y: 7}
+        - {x: 16, y: 7}
+        - {x: 16, y: 17}
+        - {x: 11, y: 17}
+        - {x: 2, y: 12}
+    - name: head2_eyebrow3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -2, y: 13}
+        - {x: -13, y: 13}
+        - {x: -14, y: 12}
+        - {x: -14, y: 7}
+        - {x: -13, y: 7}
+        - {x: -7, y: 6}
+        - {x: 0, y: 6}
+        - {x: 1, y: 8}
+        - {x: 1, y: 11}
+      - - {x: 6, y: 13}
+        - {x: 1, y: 11}
+        - {x: 1, y: 8}
+        - {x: 2, y: 6}
+        - {x: 15, y: 6}
+        - {x: 16, y: 7}
+        - {x: 16, y: 12}
+        - {x: 15, y: 13}
+    - name: head2_eyebrow4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: 19}
+        - {x: -14, y: 8}
+        - {x: -12, y: 7}
+        - {x: -2, y: 7}
+        - {x: 1, y: 8}
+        - {x: 1, y: 17}
+        - {x: -7, y: 19}
+      - - {x: 7, y: 19}
+        - {x: 1, y: 15}
+        - {x: 1, y: 11}
+        - {x: 2, y: 7}
+        - {x: 13, y: 7}
+        - {x: 16, y: 8}
+        - {x: 16, y: 18}
+        - {x: 14, y: 19}
+    - name: head2_eyes1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: -2}
+        - {x: -1, y: -2}
+        - {x: -1, y: 7}
+        - {x: -2, y: 9}
+        - {x: -15, y: 9}
+      - - {x: 4, y: 9}
+        - {x: 3, y: 6}
+        - {x: 3, y: -2}
+        - {x: 17, y: -2}
+        - {x: 17, y: 9}
+    - name: head2_eyes2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: 9}
+        - {x: -15, y: 0}
+        - {x: 0, y: 0}
+        - {x: 0, y: 8}
+        - {x: -3, y: 9}
+      - - {x: 3, y: 9}
+        - {x: 3, y: 8}
+        - {x: 2, y: 5}
+        - {x: 2, y: 1}
+        - {x: 4, y: 0}
+        - {x: 14, y: 0}
+        - {x: 16, y: 2}
+        - {x: 16, y: 9}
+    - name: head2_eyes3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: 10}
+        - {x: -15, y: 7}
+        - {x: -15, y: 2}
+        - {x: -12, y: 1}
+        - {x: -1, y: 1}
+        - {x: 0, y: 3}
+        - {x: 0, y: 8}
+        - {x: -4, y: 10}
+      - - {x: 7, y: 10}
+        - {x: 2, y: 6}
+        - {x: 2, y: 3}
+        - {x: 4, y: 1}
+        - {x: 14, y: 1}
+        - {x: 17, y: 2}
+        - {x: 17, y: 7}
+        - {x: 16, y: 10}
+    - name: head2_eyes4
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 749
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: 2}
+        - {x: -12, y: 1}
+        - {x: -4, y: 1}
+        - {x: 0, y: 2}
+        - {x: 0, y: 9}
+        - {x: -12, y: 9}
+        - {x: -14, y: 7}
+      - - {x: 3, y: 9}
+        - {x: 2, y: 7}
+        - {x: 2, y: 3}
+        - {x: 5, y: 1}
+        - {x: 11, y: 1}
+        - {x: 16, y: 5}
+        - {x: 16, y: 7}
+        - {x: 14, y: 9}
+    - name: head2_eyes5
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 619
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -13, y: 9}
+        - {x: -13, y: 0}
+        - {x: -2, y: 0}
+        - {x: -2, y: 9}
+      - - {x: 6, y: 9}
+        - {x: 4, y: 7}
+        - {x: 4, y: 2}
+        - {x: 6, y: 0}
+        - {x: 13, y: 0}
+        - {x: 15, y: 2}
+        - {x: 15, y: 7}
+        - {x: 13, y: 9}
+    - name: head2_eyes6
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 489
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -13, y: 8}
+        - {x: -15, y: 6}
+        - {x: -15, y: 3}
+        - {x: -13, y: 1}
+        - {x: -2, y: 1}
+        - {x: 0, y: 3}
+        - {x: 0, y: 6}
+        - {x: -2, y: 8}
+      - - {x: 4, y: 8}
+        - {x: 2, y: 6}
+        - {x: 2, y: 3}
+        - {x: 4, y: 1}
+        - {x: 15, y: 1}
+        - {x: 17, y: 3}
+        - {x: 17, y: 6}
+        - {x: 15, y: 8}
+    - name: head2_glass1
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 359
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -19, y: 8}
+        - {x: -19, y: -3}
+        - {x: 21, y: -3}
+        - {x: 21, y: 8}
+    - name: head2_glass2
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 229
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -19, y: 12}
+        - {x: -19, y: -13}
+        - {x: 21, y: -13}
+        - {x: 21, y: 10}
+        - {x: 19, y: 12}
+    - name: head2_glass3
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 99
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -18, y: 9}
+        - {x: -19, y: 8}
+        - {x: -19, y: -10}
+        - {x: 21, y: -10}
+        - {x: 21, y: 9}
+    - name: head2_hair1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -19, y: 50}
+        - {x: -19, y: 4}
+        - {x: 17, y: 4}
+        - {x: 21, y: 5}
+        - {x: 22, y: 48}
+        - {x: 22, y: 50}
+    - name: head2_hair2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 3, y: 61}
+        - {x: -15, y: 61}
+        - {x: -23, y: 57}
+        - {x: -23, y: 20}
+        - {x: -18, y: 8}
+        - {x: 19, y: 8}
+        - {x: 22, y: 9}
+        - {x: 22, y: 51}
+    - name: head2_hair3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: 64}
+        - {x: -21, y: 4}
+        - {x: 23, y: 4}
+        - {x: 23, y: 52}
+        - {x: 12, y: 64}
+    - name: head2_hair4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 25, y: 56}
+        - {x: 7, y: 57}
+        - {x: -12, y: 57}
+        - {x: -24, y: 43}
+        - {x: -24, y: 28}
+        - {x: -20, y: 7}
+        - {x: -17, y: 6}
+        - {x: -13, y: 6}
+        - {x: -12, y: 10}
+        - {x: -1, y: 6}
+        - {x: 25, y: 6}
+    - name: head2_hair5
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -22, y: 14}
+        - {x: -20, y: 4}
+        - {x: 22, y: 4}
+        - {x: 24, y: 29}
+        - {x: 24, y: 64}
+        - {x: -22, y: 64}
+    - name: head2_hair6
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: 52}
+        - {x: -20, y: 4}
+        - {x: 23, y: 4}
+        - {x: 23, y: 52}
+    - name: head2_hair7
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -26, y: 57}
+        - {x: -26, y: 21}
+        - {x: -23, y: 4}
+        - {x: 23, y: 4}
+        - {x: 30, y: 16}
+        - {x: 30, y: 57}
+    - name: head3
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -35, y: 19}
+        - {x: -42, y: 6}
+        - {x: -42, y: -45}
+        - {x: -33, y: -64}
+        - {x: 37, y: -64}
+        - {x: 45, y: -62}
+        - {x: 45, y: 19}
+    - name: head3_bread1
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 15, y: -48}
+        - {x: -12, y: -48}
+        - {x: -16, y: -49}
+        - {x: -16, y: -62}
+        - {x: -12, y: -63}
+        - {x: 16, y: -63}
+        - {x: 16, y: -61}
+        - {x: 17, y: -57}
+        - {x: 17, y: -50}
+    - name: head3_bread2
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 17, y: -38}
+        - {x: -16, y: -38}
+        - {x: -16, y: -57}
+        - {x: -11, y: -59}
+        - {x: 14, y: -59}
+        - {x: 17, y: -57}
+        - {x: 18, y: -55}
+        - {x: 18, y: -39}
+    - name: head3_bread3
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 6, y: -47}
+        - {x: -5, y: -47}
+        - {x: -14, y: -51}
+        - {x: -14, y: -55}
+        - {x: -9, y: -60}
+        - {x: 10, y: -60}
+        - {x: 16, y: -56}
+        - {x: 16, y: -51}
+        - {x: 15, y: -49}
+      - - {x: -7, y: -37}
+        - {x: -11, y: -38}
+        - {x: -11, y: -43}
+        - {x: -10, y: -45}
+        - {x: 12, y: -45}
+        - {x: 13, y: -43}
+        - {x: 13, y: -38}
+        - {x: 12, y: -37}
+    - name: head3_bread4
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -34, y: -46}
+        - {x: -35, y: -49}
+        - {x: -35, y: -59}
+        - {x: 36, y: -59}
+        - {x: 36, y: -48}
+        - {x: 35, y: -46}
+    - name: head3_eyebrow1
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1789
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: -13}
+        - {x: -28, y: -18}
+        - {x: -27, y: -21}
+        - {x: -15, y: -22}
+        - {x: -7, y: -22}
+        - {x: -5, y: -20}
+        - {x: -5, y: -13}
+      - - {x: 29, y: -13}
+        - {x: 10, y: -13}
+        - {x: 7, y: -17}
+        - {x: 7, y: -22}
+        - {x: 26, y: -22}
+        - {x: 29, y: -21}
+        - {x: 30, y: -18}
+        - {x: 30, y: -14}
+    - name: head3_eyebrow2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -18, y: -12}
+        - {x: -25, y: -12}
+        - {x: -27, y: -13}
+        - {x: -27, y: -24}
+        - {x: -4, y: -24}
+        - {x: -4, y: -20}
+        - {x: -5, y: -17}
+      - - {x: 21, y: -12}
+        - {x: 17, y: -13}
+        - {x: 7, y: -19}
+        - {x: 7, y: -22}
+        - {x: 8, y: -24}
+        - {x: 28, y: -24}
+        - {x: 29, y: -23}
+        - {x: 29, y: -12}
+    - name: head3_eyebrow3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: -14}
+        - {x: -29, y: -16}
+        - {x: -29, y: -20}
+        - {x: -22, y: -23}
+        - {x: -4, y: -23}
+        - {x: -4, y: -16}
+        - {x: -10, y: -14}
+      - - {x: 13, y: -14}
+        - {x: 8, y: -15}
+        - {x: 7, y: -18}
+        - {x: 7, y: -23}
+        - {x: 21, y: -23}
+        - {x: 29, y: -22}
+        - {x: 32, y: -20}
+        - {x: 32, y: -14}
+    - name: head3_eyebrow4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -25, y: -8}
+        - {x: -27, y: -9}
+        - {x: -27, y: -20}
+        - {x: -26, y: -22}
+        - {x: -5, y: -22}
+        - {x: -4, y: -19}
+        - {x: -4, y: -12}
+        - {x: -13, y: -8}
+      - - {x: 17, y: -8}
+        - {x: 7, y: -12}
+        - {x: 7, y: -22}
+        - {x: 28, y: -22}
+        - {x: 29, y: -21}
+        - {x: 29, y: -8}
+    - name: head3_eyes1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -10, y: -20}
+        - {x: -26, y: -20}
+        - {x: -26, y: -34}
+        - {x: -7, y: -34}
+        - {x: -6, y: -33}
+        - {x: -6, y: -22}
+      - - {x: 12, y: -20}
+        - {x: 9, y: -27}
+        - {x: 9, y: -34}
+        - {x: 27, y: -34}
+        - {x: 30, y: -31}
+        - {x: 30, y: -20}
+    - name: head3_eyes2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: -19}
+        - {x: -23, y: -19}
+        - {x: -25, y: -21}
+        - {x: -25, y: -29}
+        - {x: -23, y: -31}
+        - {x: -6, y: -31}
+        - {x: -4, y: -29}
+        - {x: -5, y: -22}
+        - {x: -9, y: -20}
+      - - {x: 16, y: -19}
+        - {x: 7, y: -21}
+        - {x: 7, y: -29}
+        - {x: 9, y: -31}
+        - {x: 26, y: -31}
+        - {x: 28, y: -29}
+        - {x: 28, y: -19}
+    - name: head3_eyes3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -25, y: -19}
+        - {x: -26, y: -20}
+        - {x: -26, y: -28}
+        - {x: -24, y: -32}
+        - {x: -10, y: -32}
+        - {x: -4, y: -30}
+        - {x: -4, y: -26}
+        - {x: -7, y: -20}
+        - {x: -14, y: -19}
+      - - {x: 14, y: -19}
+        - {x: 8, y: -24}
+        - {x: 8, y: -29}
+        - {x: 12, y: -32}
+        - {x: 26, y: -32}
+        - {x: 29, y: -27}
+        - {x: 29, y: -19}
+    - name: head3_eyes4
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -4, y: -21}
+        - {x: -28, y: -21}
+        - {x: -28, y: -26}
+        - {x: -25, y: -30}
+        - {x: -14, y: -33}
+        - {x: -8, y: -33}
+        - {x: -3, y: -27}
+        - {x: -3, y: -23}
+      - - {x: 9, y: -21}
+        - {x: 7, y: -23}
+        - {x: 7, y: -29}
+        - {x: 12, y: -33}
+        - {x: 25, y: -33}
+        - {x: 31, y: -28}
+        - {x: 31, y: -23}
+        - {x: 29, y: -21}
+    - name: head3_eyes5
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 749
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -9, y: -19}
+        - {x: -22, y: -19}
+        - {x: -22, y: -34}
+        - {x: -8, y: -34}
+        - {x: -6, y: -32}
+        - {x: -6, y: -21}
+      - - {x: 10, y: -19}
+        - {x: 9, y: -21}
+        - {x: 9, y: -34}
+        - {x: 25, y: -34}
+        - {x: 25, y: -19}
+    - name: head3_eyes6
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 619
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -26, y: -21}
+        - {x: -28, y: -23}
+        - {x: -28, y: -29}
+        - {x: -26, y: -31}
+        - {x: -7, y: -31}
+        - {x: -5, y: -29}
+        - {x: -4, y: -23}
+        - {x: -6, y: -21}
+      - - {x: 7, y: -21}
+        - {x: 7, y: -31}
+        - {x: 31, y: -31}
+        - {x: 31, y: -21}
+    - name: head3_glass1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 489
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -33, y: -15}
+        - {x: -33, y: -31}
+        - {x: 35, y: -31}
+        - {x: 35, y: -15}
+    - name: head3_glass2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 359
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -34, y: -13}
+        - {x: -34, y: -40}
+        - {x: 36, y: -40}
+        - {x: 36, y: -13}
+    - name: head3_glass3
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 229
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -33, y: -15}
+        - {x: -33, y: -34}
+        - {x: -29, y: -40}
+        - {x: 29, y: -40}
+        - {x: 35, y: -35}
+        - {x: 35, y: -15}
+    - name: head3_hair1
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 99
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -34, y: 7}
+        - {x: -34, y: -23}
+        - {x: 36, y: -23}
+        - {x: 36, y: 12}
+        - {x: 34, y: 22}
+        - {x: -29, y: 22}
+    - name: head3_hair2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -42, y: 37}
+        - {x: -42, y: -20}
+        - {x: 39, y: -20}
+        - {x: 39, y: 31}
+        - {x: 24, y: 37}
+    - name: head3_hair3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: 50}
+        - {x: -40, y: 50}
+        - {x: -40, y: 13}
+        - {x: -38, y: -15}
+        - {x: -33, y: -23}
+        - {x: 40, y: -23}
+        - {x: 42, y: -21}
+        - {x: 42, y: 36}
+        - {x: 41, y: 36}
+    - name: head3_hair4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 32, y: 36}
+        - {x: -19, y: 36}
+        - {x: -41, y: 24}
+        - {x: -41, y: -26}
+        - {x: 40, y: -26}
+        - {x: 43, y: -16}
+        - {x: 43, y: 21}
+        - {x: 40, y: 34}
+    - name: head3_hair5
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 43, y: 43}
+        - {x: -29, y: 43}
+        - {x: -41, y: 22}
+        - {x: -41, y: 3}
+        - {x: -38, y: -20}
+        - {x: -33, y: -24}
+        - {x: 43, y: -24}
+    - name: head3_hair6
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 29, y: 28}
+        - {x: -39, y: 28}
+        - {x: -39, y: -5}
+        - {x: -38, y: -21}
+        - {x: -34, y: -23}
+        - {x: 37, y: -23}
+        - {x: 39, y: -11}
+        - {x: 39, y: 27}
+    - name: head3_hair7
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 41}
+        - {x: -17, y: 41}
+        - {x: -41, y: 38}
+        - {x: -41, y: -15}
+        - {x: -38, y: -22}
+        - {x: 40, y: -22}
+        - {x: 43, y: -11}
+        - {x: 43, y: 25}
+        - {x: 38, y: 29}
+    - name: head4
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -28, y: 43}
+        - {x: -33, y: 32}
+        - {x: -33, y: -18}
+        - {x: -15, y: -64}
+        - {x: 14, y: -64}
+        - {x: 40, y: -34}
+        - {x: 40, y: 43}
+    - name: head4_bread1
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -9, y: -41}
+        - {x: -9, y: -56}
+        - {x: 15, y: -56}
+        - {x: 16, y: -55}
+        - {x: 16, y: -41}
+    - name: head4_bread2
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -1, y: -25}
+        - {x: -11, y: -29}
+        - {x: -11, y: -48}
+        - {x: -7, y: -54}
+        - {x: 13, y: -54}
+        - {x: 17, y: -49}
+        - {x: 17, y: -28}
+        - {x: 11, y: -25}
+    - name: head4_bread3
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: -51}
+        - {x: -7, y: -54}
+        - {x: 15, y: -54}
+        - {x: 15, y: -45}
+        - {x: 13, y: -42}
+        - {x: 0, y: -42}
+        - {x: -8, y: -45}
+      - - {x: 11, y: -28}
+        - {x: -3, y: -28}
+        - {x: -7, y: -30}
+        - {x: -7, y: -34}
+        - {x: -6, y: -36}
+        - {x: 13, y: -36}
+        - {x: 15, y: -34}
+        - {x: 15, y: -31}
+    - name: head4_bread4
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: -25}
+        - {x: -20, y: -29}
+        - {x: -8, y: -53}
+        - {x: 15, y: -53}
+        - {x: 27, y: -34}
+        - {x: 27, y: -25}
+    - name: head4_eyebrow1
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1659
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: 9}
+        - {x: -21, y: 7}
+        - {x: -21, y: 2}
+        - {x: -17, y: 0}
+        - {x: -1, y: 0}
+        - {x: 0, y: 2}
+        - {x: 0, y: 6}
+        - {x: -3, y: 9}
+      - - {x: 8, y: 9}
+        - {x: 6, y: 4}
+        - {x: 6, y: 0}
+        - {x: 23, y: 0}
+        - {x: 27, y: 3}
+        - {x: 27, y: 9}
+    - name: head4_eyebrow2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 12}
+        - {x: -20, y: 12}
+        - {x: -21, y: 10}
+        - {x: -21, y: 2}
+        - {x: -18, y: 0}
+        - {x: -1, y: 0}
+        - {x: 0, y: 2}
+        - {x: 0, y: 6}
+        - {x: -7, y: 11}
+      - - {x: 21, y: 12}
+        - {x: 6, y: 6}
+        - {x: 6, y: 2}
+        - {x: 7, y: 0}
+        - {x: 27, y: 0}
+        - {x: 27, y: 12}
+    - name: head4_eyebrow3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 9}
+        - {x: -22, y: 9}
+        - {x: -22, y: 2}
+        - {x: -18, y: 1}
+        - {x: 0, y: 1}
+        - {x: 0, y: 5}
+        - {x: -1, y: 8}
+      - - {x: 16, y: 9}
+        - {x: 7, y: 8}
+        - {x: 6, y: 6}
+        - {x: 6, y: 1}
+        - {x: 26, y: 1}
+        - {x: 29, y: 4}
+        - {x: 29, y: 9}
+    - name: head4_eyebrow4
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -8, y: 15}
+        - {x: -18, y: 15}
+        - {x: -20, y: 14}
+        - {x: -20, y: 1}
+        - {x: 0, y: 1}
+        - {x: 0, y: 9}
+        - {x: -1, y: 12}
+      - - {x: 9, y: 15}
+        - {x: 6, y: 9}
+        - {x: 6, y: 2}
+        - {x: 7, y: 1}
+        - {x: 27, y: 1}
+        - {x: 27, y: 14}
+        - {x: 26, y: 15}
+    - name: head4_eyes1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: 2}
+        - {x: -20, y: -11}
+        - {x: -4, y: -11}
+        - {x: -2, y: -9}
+        - {x: -2, y: 0}
+        - {x: -6, y: 2}
+      - - {x: 14, y: 2}
+        - {x: 10, y: 0}
+        - {x: 9, y: -9}
+        - {x: 11, y: -11}
+        - {x: 26, y: -11}
+        - {x: 26, y: 2}
+    - name: head4_eyes2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -18, y: 3}
+        - {x: -20, y: 1}
+        - {x: -20, y: -6}
+        - {x: -18, y: -8}
+        - {x: -4, y: -8}
+        - {x: -2, y: -6}
+        - {x: -2, y: 0}
+        - {x: -4, y: 2}
+      - - {x: 10, y: 3}
+        - {x: 9, y: 0}
+        - {x: 8, y: -6}
+        - {x: 10, y: -8}
+        - {x: 24, y: -8}
+        - {x: 26, y: -7}
+        - {x: 26, y: 3}
+    - name: head4_eyes3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: -6}
+        - {x: -18, y: -9}
+        - {x: -10, y: -9}
+        - {x: -1, y: -7}
+        - {x: -1, y: 0}
+        - {x: -2, y: 3}
+        - {x: -20, y: 3}
+        - {x: -21, y: -1}
+      - - {x: 13, y: 2}
+        - {x: 7, y: -1}
+        - {x: 7, y: -8}
+        - {x: 17, y: -9}
+        - {x: 23, y: -9}
+        - {x: 27, y: -4}
+        - {x: 27, y: -1}
+        - {x: 23, y: 3}
+    - name: head4_eyes4
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 749
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: 1}
+        - {x: -21, y: -1}
+        - {x: -21, y: -7}
+        - {x: -12, y: -10}
+        - {x: -3, y: -10}
+        - {x: -1, y: -6}
+        - {x: -1, y: -1}
+        - {x: -2, y: 1}
+      - - {x: 7, y: 1}
+        - {x: 7, y: -4}
+        - {x: 11, y: -10}
+        - {x: 15, y: -10}
+        - {x: 26, y: -9}
+        - {x: 28, y: -5}
+        - {x: 28, y: 1}
+    - name: head4_eyes5
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 619
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -4, y: 3}
+        - {x: -16, y: 3}
+        - {x: -18, y: 2}
+        - {x: -18, y: -9}
+        - {x: -16, y: -11}
+        - {x: -5, y: -11}
+        - {x: -3, y: -9}
+        - {x: -3, y: 2}
+      - - {x: 9, y: 3}
+        - {x: 9, y: -11}
+        - {x: 25, y: -11}
+        - {x: 25, y: 3}
+    - name: head4_eyes6
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 489
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -21, y: -7}
+        - {x: -1, y: -7}
+        - {x: -1, y: 2}
+        - {x: -21, y: 2}
+      - - {x: 9, y: 2}
+        - {x: 7, y: 1}
+        - {x: 7, y: -2}
+        - {x: 9, y: -7}
+        - {x: 25, y: -7}
+        - {x: 27, y: -5}
+        - {x: 27, y: 0}
+        - {x: 25, y: 2}
+    - name: head4_glass1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 359
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -26, y: 4}
+        - {x: -26, y: -10}
+        - {x: 33, y: -10}
+        - {x: 33, y: 4}
+    - name: head4_glass2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 229
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 28, y: -20}
+        - {x: 30, y: -18}
+        - {x: 30, y: 4}
+        - {x: 29, y: 6}
+        - {x: -24, y: 6}
+        - {x: -24, y: -20}
+        - {x: -2, y: -20}
+        - {x: 0, y: -18}
+        - {x: 1, y: -14}
+        - {x: 7, y: -20}
+    - name: head4_hair1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 99
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 31, y: 44}
+        - {x: -25, y: 44}
+        - {x: -27, y: 42}
+        - {x: -27, y: 5}
+        - {x: 33, y: 5}
+        - {x: 33, y: 42}
+    - name: head4_hair2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -30, y: 64}
+        - {x: -34, y: 58}
+        - {x: -34, y: 35}
+        - {x: -28, y: 7}
+        - {x: -25, y: 6}
+        - {x: 31, y: 6}
+        - {x: 36, y: 10}
+        - {x: 36, y: 53}
+        - {x: 18, y: 64}
+    - name: head4_hair3
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 35, y: 52}
+        - {x: -17, y: 62}
+        - {x: -31, y: 62}
+        - {x: -31, y: 11}
+        - {x: -27, y: 3}
+        - {x: 31, y: 3}
+        - {x: 34, y: 7}
+        - {x: 36, y: 24}
+        - {x: 36, y: 49}
+    - name: head4_hair4
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 39, y: 20}
+        - {x: 39, y: 36}
+        - {x: 35, y: 50}
+        - {x: 33, y: 52}
+        - {x: -1, y: 56}
+        - {x: -14, y: 56}
+        - {x: -33, y: 42}
+        - {x: -33, y: 33}
+        - {x: -27, y: 9}
+        - {x: -25, y: 4}
+        - {x: -22, y: 4}
+        - {x: -20, y: 6}
+        - {x: 3, y: 4}
+        - {x: 32, y: 4}
+    - name: head4_hair5
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 38, y: 20}
+        - {x: 38, y: 63}
+        - {x: -28, y: 63}
+        - {x: -31, y: 53}
+        - {x: -31, y: 17}
+        - {x: -30, y: 7}
+        - {x: -24, y: 4}
+        - {x: -20, y: 4}
+        - {x: -20, y: 5}
+        - {x: 14, y: 4}
+        - {x: 33, y: 4}
+    - name: head4_hair6
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 17, y: 50}
+        - {x: -30, y: 50}
+        - {x: -30, y: 15}
+        - {x: -29, y: 7}
+        - {x: -24, y: 4}
+        - {x: 35, y: 4}
+        - {x: 35, y: 48}
+        - {x: 34, y: 49}
+    - name: head4_hair7
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 27, y: 60}
+        - {x: -15, y: 60}
+        - {x: -33, y: 57}
+        - {x: -33, y: 5}
+        - {x: -32, y: 2}
+        - {x: -25, y: 0}
+        - {x: 32, y: 0}
+        - {x: 41, y: 17}
+        - {x: 41, y: 45}
+        - {x: 40, y: 49}
+    - name: head5
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 29, y: 22}
+        - {x: -26, y: 22}
+        - {x: -38, y: 11}
+        - {x: -38, y: -49}
+        - {x: -31, y: -64}
+        - {x: 33, y: -64}
+        - {x: 41, y: -47}
+        - {x: 41, y: 12}
+        - {x: 31, y: 21}
+    - name: head5_bread1
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: -45}
+        - {x: -15, y: -58}
+        - {x: -14, y: -59}
+        - {x: 17, y: -59}
+        - {x: 17, y: -47}
+        - {x: 11, y: -45}
+    - name: head5_bread2
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -2, y: -36}
+        - {x: -10, y: -38}
+        - {x: -15, y: -40}
+        - {x: -15, y: -52}
+        - {x: -9, y: -58}
+        - {x: 10, y: -58}
+        - {x: 18, y: -54}
+        - {x: 18, y: -39}
+        - {x: 10, y: -36}
+    - name: head5_bread3
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 10, y: -45}
+        - {x: -2, y: -45}
+        - {x: -12, y: -47}
+        - {x: -13, y: -47}
+        - {x: -13, y: -53}
+        - {x: -11, y: -57}
+        - {x: 11, y: -57}
+        - {x: 16, y: -52}
+        - {x: 16, y: -48}
+      - - {x: -5, y: -35}
+        - {x: -9, y: -36}
+        - {x: -9, y: -43}
+        - {x: 12, y: -43}
+        - {x: 13, y: -41}
+        - {x: 13, y: -37}
+        - {x: 12, y: -35}
+    - name: head5_bread4
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1529
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -34, y: -35}
+        - {x: -34, y: -41}
+        - {x: -15, y: -58}
+        - {x: 18, y: -58}
+        - {x: 37, y: -43}
+        - {x: 37, y: -35}
+    - name: head5_eyebrow1
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: -8}
+        - {x: -24, y: -8}
+        - {x: -25, y: -10}
+        - {x: -25, y: -14}
+        - {x: -21, y: -17}
+        - {x: -6, y: -17}
+        - {x: -4, y: -15}
+        - {x: -4, y: -13}
+        - {x: -7, y: -9}
+      - - {x: 11, y: -9}
+        - {x: 6, y: -14}
+        - {x: 7, y: -17}
+        - {x: 25, y: -17}
+        - {x: 27, y: -13}
+        - {x: 27, y: -8}
+        - {x: 25, y: -8}
+    - name: head5_eyebrow2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -9, y: -8}
+        - {x: -18, y: -7}
+        - {x: -22, y: -7}
+        - {x: -23, y: -9}
+        - {x: -23, y: -16}
+        - {x: -21, y: -18}
+        - {x: -5, y: -18}
+        - {x: -3, y: -16}
+        - {x: -3, y: -13}
+      - - {x: 6, y: -16}
+        - {x: 7, y: -18}
+        - {x: 26, y: -18}
+        - {x: 26, y: -7}
+        - {x: 19, y: -7}
+        - {x: 6, y: -13}
+    - name: head5_eyebrow3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -13, y: -9}
+        - {x: -25, y: -9}
+        - {x: -25, y: -16}
+        - {x: -15, y: -17}
+        - {x: -4, y: -17}
+        - {x: -3, y: -15}
+        - {x: -3, y: -13}
+        - {x: -4, y: -10}
+      - - {x: 15, y: -9}
+        - {x: 7, y: -10}
+        - {x: 6, y: -13}
+        - {x: 6, y: -16}
+        - {x: 7, y: -17}
+        - {x: 26, y: -17}
+        - {x: 28, y: -13}
+        - {x: 28, y: -9}
+    - name: head5_eyebrow4
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -22, y: -3}
+        - {x: -24, y: -8}
+        - {x: -24, y: -15}
+        - {x: -18, y: -17}
+        - {x: -4, y: -17}
+        - {x: -4, y: -4}
+        - {x: -12, y: -3}
+      - - {x: 14, y: -3}
+        - {x: 7, y: -7}
+        - {x: 7, y: -17}
+        - {x: 25, y: -17}
+        - {x: 27, y: -15}
+        - {x: 27, y: -8}
+        - {x: 26, y: -3}
+    - name: head5_eyes1
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -24, y: -14}
+        - {x: -24, y: -27}
+        - {x: -6, y: -27}
+        - {x: -5, y: -26}
+        - {x: -5, y: -17}
+        - {x: -7, y: -14}
+      - - {x: 13, y: -14}
+        - {x: 9, y: -16}
+        - {x: 8, y: -25}
+        - {x: 10, y: -27}
+        - {x: 25, y: -27}
+        - {x: 27, y: -25}
+        - {x: 27, y: -14}
+    - name: head5_eyes2
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 749
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -23, y: -25}
+        - {x: -4, y: -25}
+        - {x: -4, y: -18}
+        - {x: -5, y: -14}
+        - {x: -23, y: -14}
+      - - {x: 8, y: -14}
+        - {x: 7, y: -17}
+        - {x: 6, y: -23}
+        - {x: 8, y: -25}
+        - {x: 23, y: -25}
+        - {x: 25, y: -24}
+        - {x: 25, y: -14}
+    - name: head5_eyes3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 619
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: -13}
+        - {x: -21, y: -13}
+        - {x: -24, y: -18}
+        - {x: -24, y: -20}
+        - {x: -19, y: -25}
+        - {x: -5, y: -25}
+        - {x: -4, y: -22}
+        - {x: -4, y: -17}
+        - {x: -6, y: -14}
+      - - {x: 11, y: -13}
+        - {x: 9, y: -14}
+        - {x: 6, y: -19}
+        - {x: 6, y: -22}
+        - {x: 9, y: -25}
+        - {x: 26, y: -25}
+        - {x: 26, y: -14}
+        - {x: 23, y: -13}
+    - name: head5_eyes4
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 489
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -25, y: -15}
+        - {x: -25, y: -21}
+        - {x: -23, y: -25}
+        - {x: -14, y: -26}
+        - {x: -7, y: -26}
+        - {x: -3, y: -21}
+        - {x: -3, y: -17}
+        - {x: -4, y: -15}
+      - - {x: 7, y: -15}
+        - {x: 5, y: -16}
+        - {x: 5, y: -19}
+        - {x: 9, y: -26}
+        - {x: 15, y: -26}
+        - {x: 25, y: -23}
+        - {x: 28, y: -21}
+        - {x: 28, y: -17}
+        - {x: 27, y: -15}
+    - name: head5_eyes5
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 359
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -18, y: -14}
+        - {x: -20, y: -16}
+        - {x: -20, y: -25}
+        - {x: -18, y: -27}
+        - {x: -7, y: -27}
+        - {x: -5, y: -25}
+        - {x: -5, y: -16}
+        - {x: -7, y: -14}
+      - - {x: 10, y: -14}
+        - {x: 8, y: -16}
+        - {x: 8, y: -25}
+        - {x: 10, y: -27}
+        - {x: 21, y: -27}
+        - {x: 23, y: -25}
+        - {x: 23, y: -16}
+        - {x: 21, y: -14}
+    - name: head5_eyes6
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 229
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -25, y: -17}
+        - {x: -25, y: -24}
+        - {x: -3, y: -24}
+        - {x: -3, y: -17}
+        - {x: -5, y: -15}
+        - {x: -23, y: -15}
+      - - {x: 8, y: -15}
+        - {x: 6, y: -17}
+        - {x: 6, y: -22}
+        - {x: 8, y: -24}
+        - {x: 26, y: -24}
+        - {x: 28, y: -22}
+        - {x: 28, y: -17}
+        - {x: 26, y: -15}
+    - name: head5_glass1
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 99
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -31, y: -13}
+        - {x: -31, y: -27}
+        - {x: 34, y: -27}
+        - {x: 34, y: -13}
+    - name: head5_glass2
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -32, y: -9}
+        - {x: -32, y: -35}
+        - {x: 35, y: -35}
+        - {x: 35, y: -10}
+        - {x: 32, y: -9}
+    - name: head5_hair1
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 30, y: 23}
+        - {x: -27, y: 23}
+        - {x: -29, y: 21}
+        - {x: -32, y: 4}
+        - {x: -32, y: -16}
+        - {x: 34, y: -16}
+        - {x: 34, y: 15}
+        - {x: 32, y: 21}
+    - name: head5_hair2
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -38, y: 39}
+        - {x: -38, y: 7}
+        - {x: -33, y: -15}
+        - {x: 36, y: -15}
+        - {x: 36, y: 37}
+        - {x: 25, y: 39}
+    - name: head5_hair3
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 38, y: -13}
+        - {x: 39, y: 5}
+        - {x: 39, y: 34}
+        - {x: -22, y: 39}
+        - {x: -38, y: 39}
+        - {x: -38, y: -6}
+        - {x: -36, y: -17}
+        - {x: -28, y: -17}
+        - {x: -24, y: -11}
+        - {x: 27, y: -17}
+        - {x: 35, y: -17}
+    - name: head5_hair4
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 4, y: 39}
+        - {x: -21, y: 39}
+        - {x: -39, y: 24}
+        - {x: -39, y: 1}
+        - {x: -35, y: -17}
+        - {x: 36, y: -17}
+        - {x: 41, y: 4}
+        - {x: 41, y: 24}
+        - {x: 38, y: 34}
+    - name: head5_hair5
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -12, y: 40}
+        - {x: -39, y: 26}
+        - {x: -39, y: -17}
+        - {x: 42, y: -17}
+        - {x: 42, y: 32}
+        - {x: 39, y: 40}
+    - name: head5_hair6
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 38, y: 25}
+        - {x: 37, y: 26}
+        - {x: -37, y: 26}
+        - {x: -37, y: -5}
+        - {x: -36, y: -16}
+        - {x: -34, y: -17}
+        - {x: 38, y: -17}
+    - name: head5_hair7
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 38}
+        - {x: -34, y: 35}
+        - {x: -38, y: 26}
+        - {x: -38, y: -7}
+        - {x: -34, y: -17}
+        - {x: 42, y: -17}
+        - {x: 42, y: 31}
+        - {x: 30, y: 38}
+    - name: head6
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 22, y: 48}
+        - {x: -18, y: 48}
+        - {x: -25, y: 31}
+        - {x: -25, y: -21}
+        - {x: -13, y: -64}
+        - {x: 9, y: -64}
+        - {x: 26, y: -25}
+        - {x: 29, y: -3}
+        - {x: 29, y: 16}
+    - name: head6_bread1
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1399
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -2, y: -35}
+        - {x: -10, y: -39}
+        - {x: -10, y: -45}
+        - {x: -6, y: -52}
+        - {x: 11, y: -52}
+        - {x: 13, y: -47}
+        - {x: 13, y: -38}
+        - {x: 8, y: -35}
+    - name: head6_bread2
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -7, y: -18}
+        - {x: -9, y: -21}
+        - {x: -9, y: -45}
+        - {x: -5, y: -50}
+        - {x: 10, y: -50}
+        - {x: 12, y: -47}
+        - {x: 12, y: -19}
+        - {x: 9, y: -18}
+    - name: head6_bread3
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -3, y: -37}
+        - {x: -9, y: -41}
+        - {x: -9, y: -47}
+        - {x: -8, y: -50}
+        - {x: 9, y: -50}
+        - {x: 12, y: -49}
+        - {x: 12, y: -40}
+        - {x: 4, y: -37}
+      - - {x: 6, y: -20}
+        - {x: -5, y: -20}
+        - {x: -6, y: -24}
+        - {x: -6, y: -26}
+        - {x: -4, y: -28}
+        - {x: 8, y: -28}
+        - {x: 10, y: -26}
+        - {x: 10, y: -21}
+    - name: head6_bread4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 19, y: -21}
+        - {x: 3, y: -20}
+        - {x: -21, y: -20}
+        - {x: -21, y: -27}
+        - {x: -8, y: -50}
+        - {x: 15, y: -50}
+        - {x: 24, y: -28}
+        - {x: 24, y: -20}
+        - {x: 22, y: -20}
+    - name: head6_eyebrow1
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -17, y: 14}
+        - {x: -17, y: 8}
+        - {x: -16, y: 6}
+        - {x: 0, y: 6}
+        - {x: 1, y: 8}
+        - {x: -1, y: 14}
+      - - {x: 5, y: 14}
+        - {x: 3, y: 9}
+        - {x: 3, y: 7}
+        - {x: 4, y: 6}
+        - {x: 20, y: 6}
+        - {x: 21, y: 7}
+        - {x: 21, y: 13}
+        - {x: 20, y: 14}
+    - name: head6_eyebrow2
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 749
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -9, y: 17}
+        - {x: -17, y: 17}
+        - {x: -17, y: 7}
+        - {x: -2, y: 7}
+        - {x: 0, y: 9}
+        - {x: 0, y: 12}
+      - - {x: 14, y: 17}
+        - {x: 3, y: 12}
+        - {x: 3, y: 9}
+        - {x: 5, y: 7}
+        - {x: 20, y: 7}
+        - {x: 20, y: 17}
+    - name: head6_eyebrow3
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 619
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: 13}
+        - {x: -16, y: 11}
+        - {x: -16, y: 8}
+        - {x: -12, y: 6}
+        - {x: 0, y: 6}
+        - {x: 1, y: 8}
+        - {x: 1, y: 12}
+        - {x: -1, y: 13}
+      - - {x: 2, y: 9}
+        - {x: 3, y: 6}
+        - {x: 18, y: 6}
+        - {x: 20, y: 10}
+        - {x: 19, y: 13}
+        - {x: 4, y: 13}
+    - name: head6_eyebrow4
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 489
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -6, y: 19}
+        - {x: -14, y: 19}
+        - {x: -16, y: 18}
+        - {x: -16, y: 9}
+        - {x: -15, y: 7}
+        - {x: -7, y: 6}
+        - {x: -1, y: 6}
+        - {x: 0, y: 8}
+        - {x: 0, y: 15}
+      - - {x: 5, y: 19}
+        - {x: 3, y: 14}
+        - {x: 3, y: 6}
+        - {x: 19, y: 6}
+        - {x: 19, y: 19}
+    - name: head6_eyes1
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 359
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -17, y: 8}
+        - {x: -17, y: -2}
+        - {x: -15, y: -3}
+        - {x: -3, y: -3}
+        - {x: -1, y: -1}
+        - {x: -1, y: 8}
+      - - {x: 5, y: 8}
+        - {x: 5, y: -3}
+        - {x: 20, y: -3}
+        - {x: 20, y: 8}
+    - name: head6_eyes2
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 229
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -17, y: 8}
+        - {x: -17, y: -1}
+        - {x: -2, y: -1}
+        - {x: -1, y: 1}
+        - {x: -1, y: 6}
+        - {x: -2, y: 8}
+      - - {x: 7, y: 8}
+        - {x: 5, y: 6}
+        - {x: 5, y: 1}
+        - {x: 7, y: -1}
+        - {x: 19, y: -1}
+        - {x: 21, y: 1}
+        - {x: 21, y: 6}
+        - {x: 19, y: 8}
+    - name: head6_eyes3
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 99
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -14, y: 8}
+        - {x: -17, y: 7}
+        - {x: -17, y: 2}
+        - {x: -13, y: -2}
+        - {x: -2, y: -2}
+        - {x: 0, y: 2}
+        - {x: 0, y: 5}
+        - {x: -3, y: 8}
+      - - {x: 8, y: 8}
+        - {x: 4, y: 7}
+        - {x: 4, y: 0}
+        - {x: 7, y: -2}
+        - {x: 17, y: -2}
+        - {x: 21, y: 2}
+        - {x: 21, y: 5}
+        - {x: 20, y: 8}
+    - name: head6_eyes4
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 8}
+        - {x: -17, y: 6}
+        - {x: -17, y: 2}
+        - {x: -12, y: -1}
+        - {x: -3, y: -1}
+        - {x: -1, y: 0}
+        - {x: 0, y: 6}
+        - {x: -2, y: 8}
+      - - {x: 5, y: 8}
+        - {x: 4, y: 6}
+        - {x: 4, y: 1}
+        - {x: 6, y: -1}
+        - {x: 13, y: -1}
+        - {x: 21, y: 2}
+        - {x: 21, y: 6}
+        - {x: 19, y: 8}
+    - name: head6_eyes5
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -16, y: 8}
+        - {x: -16, y: -4}
+        - {x: -2, y: -4}
+        - {x: -2, y: 7}
+        - {x: -3, y: 8}
+      - - {x: 9, y: 8}
+        - {x: 6, y: 5}
+        - {x: 6, y: -4}
+        - {x: 19, y: -4}
+        - {x: 19, y: 7}
+        - {x: 17, y: 8}
+    - name: head6_eyes6
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -15, y: 8}
+        - {x: -17, y: 6}
+        - {x: -17, y: 3}
+        - {x: -15, y: 1}
+        - {x: -3, y: 1}
+        - {x: -1, y: 3}
+        - {x: -1, y: 6}
+        - {x: -3, y: 8}
+      - - {x: 6, y: 8}
+        - {x: 4, y: 6}
+        - {x: 4, y: 3}
+        - {x: 6, y: 1}
+        - {x: 19, y: 1}
+        - {x: 21, y: 3}
+        - {x: 21, y: 6}
+        - {x: 19, y: 8}
+    - name: head6_glass1
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -22, y: 8}
+        - {x: -22, y: -3}
+        - {x: -20, y: -4}
+        - {x: 26, y: -4}
+        - {x: 26, y: 8}
+    - name: head6_glass2
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 20, y: 13}
+        - {x: -16, y: 13}
+        - {x: -18, y: 11}
+        - {x: -18, y: -12}
+        - {x: 20, y: -12}
+        - {x: 22, y: -10}
+        - {x: 22, y: 11}
+    - name: head6_hair1
+      rect:
+        serializedVersion: 2
+        x: 1431
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 23, y: 7}
+        - {x: 23, y: 47}
+        - {x: 21, y: 49}
+        - {x: -17, y: 49}
+        - {x: -19, y: 47}
+        - {x: -19, y: 7}
+        - {x: -17, y: 5}
+        - {x: -14, y: 6}
+        - {x: -11, y: 24}
+        - {x: 19, y: 5}
+        - {x: 21, y: 5}
+    - name: head6_hair2
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 5, y: 60}
+        - {x: -15, y: 60}
+        - {x: -23, y: 55}
+        - {x: -23, y: 14}
+        - {x: -22, y: 10}
+        - {x: -21, y: 8}
+        - {x: 24, y: 8}
+        - {x: 24, y: 49}
+        - {x: 12, y: 56}
+    - name: head6_hair3
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 25, y: 9}
+        - {x: 25, y: 51}
+        - {x: -5, y: 63}
+        - {x: -20, y: 63}
+        - {x: -21, y: 62}
+        - {x: -21, y: 6}
+        - {x: -19, y: 5}
+        - {x: -14, y: 5}
+        - {x: -12, y: 9}
+        - {x: 13, y: 5}
+        - {x: 24, y: 5}
+    - name: head6_hair4
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 1269
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 2, y: 55}
+        - {x: -12, y: 55}
+        - {x: -25, y: 41}
+        - {x: -25, y: 25}
+        - {x: -20, y: 5}
+        - {x: 28, y: 5}
+        - {x: 28, y: 42}
+        - {x: 23, y: 53}
+    - name: head6_hair5
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1139
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -20, y: 64}
+        - {x: -24, y: 50}
+        - {x: -24, y: 5}
+        - {x: -23, y: 4}
+        - {x: 28, y: 4}
+        - {x: 28, y: 62}
+        - {x: 25, y: 64}
+    - name: head6_hair6
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1009
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 6, y: 52}
+        - {x: -22, y: 52}
+        - {x: -22, y: 4}
+        - {x: 25, y: 4}
+        - {x: 25, y: 48}
+        - {x: 19, y: 51}
+    - name: head6_hair7
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 879
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 13, y: 56}
+        - {x: -17, y: 56}
+        - {x: -26, y: 52}
+        - {x: -26, y: 5}
+        - {x: 26, y: 5}
+        - {x: 31, y: 24}
+        - {x: 31, y: 45}
+        - {x: 28, y: 54}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

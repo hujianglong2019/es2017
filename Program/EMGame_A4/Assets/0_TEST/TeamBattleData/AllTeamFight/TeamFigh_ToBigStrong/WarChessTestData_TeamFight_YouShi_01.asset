@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 670f6f2d0952f9842b4f22757e1770fd, type: 3}
+  m_Name: WarChessTestData_TeamFight_YouShi_01
+  m_EditorClassIdentifier: 
+  _isPlayerAttack: 1
+  _haveTower: 0
+  _battleTpye: 2
+  selfPlayers:
+  - {fileID: 11400000, guid: 9c4a459224ee95948869edf5fd22a02b, type: 2}
+  - {fileID: 11400000, guid: ecb86325184085c4397f5c42da380e15, type: 2}
+  - {fileID: 11400000, guid: c38b5e7d1ad43f34cb29e2402c0292dc, type: 2}
+  - {fileID: 11400000, guid: 43960ddd00eaaa14cb0cc5e26ddc82cb, type: 2}
+  opPlayers:
+  - {fileID: 11400000, guid: b4cfba83ce51aa64ca85b7c88e5f2e29, type: 2}
+  - {fileID: 11400000, guid: 04490765537b19b48ac5e9b6f9607a51, type: 2}
+  - {fileID: 11400000, guid: 3912040b654b5474aa67de4d84ae04b9, type: 2}
+  - {fileID: 11400000, guid: fd4dd3c66b69a1946aedf1f2efd770e2, type: 2}

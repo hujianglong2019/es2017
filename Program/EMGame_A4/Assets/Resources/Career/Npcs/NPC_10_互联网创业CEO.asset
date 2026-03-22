@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e29a536e452cc4eb568d103abb9d76, type: 3}
+  m_Name: "NPC_10_\u4E92\u8054\u7F51\u521B\u4E1ACEO"
+  m_EditorClassIdentifier: 
+  ID: 10
+  _summary: "\u4E92\u8054\u7F51\u521B\u4E1ACEO-9810"
+  _roleData: {fileID: 11400000, guid: 4eb55fd1a2bf2c648a23337103980922, type: 2}
+  _hideInScene: 0
+  _relationTag: STRINGS.CAREER.ROLES.NET_STARTUP_MAN.RELATION_NAME
+  _relationMax: 0
+  _relationTalent: []
+  _appointmentDialog: {fileID: 0}
+  _activities: []

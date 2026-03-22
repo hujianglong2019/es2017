@@ -1,0 +1,24 @@
+--[[
+	提示配置表 
+]]
+
+
+
+CfgTips={
+	[1]={
+		id=1,
+		icon="tip2",
+		title="word.esportsworld",
+		content="word.esportsworld"
+
+	},
+	[2]={
+		id=2,
+		icon="tip2",
+		title="word.cantcreate",
+		content="word.whycantcreate"
+
+	}
+}
+
+

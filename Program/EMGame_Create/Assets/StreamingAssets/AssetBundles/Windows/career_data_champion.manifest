@@ -1,0 +1,24 @@
+ManifestFileVersion: 0
+CRC: 1531590038
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 82970d1fa7adc55cb21adc77469c42a1
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 2985a480f56e882a5770ade42466c11e
+HashAppended: 0
+ClassTypes:
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: 698ad9d469c7eeb4a9ebe44a5662ab08, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 38fcdb3d4fd7a844b8c2a4b1b6a72fb2, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+Assets:
+- Assets/Resources/Config/ModChampionManager.asset
+Dependencies: []

@@ -1,0 +1,212 @@
+﻿log created at: 2019-01-03_20-33-34.601014
+LOG format: [YYYY-MM-DD_hh:mm:ss.xxxxxxx][tid][LEVEL][FILE(LINE)]FUNCTION	message
+[2019-01-03_20-33-34.601540][3476][ERROR][rail_game_mediator.cpp(1218)]	[RailGameMediator]ClearLogFile, delete log file[D:\WorkSpace\Program\EMGame_A3\Assets\Plugins\x86_64\log\rail.Unity.log] failed:[32]
+[2019-01-03_20-33-34.602207][3476][ERROR][rail_game_mediator.cpp(903)]	[RailGameMediator]IsCreateSharedMemory, open file mapping failed[2]
+[2019-01-03_20-33-34.602597][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.602606][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.633546][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.633557][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.664454][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.664465][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.695362][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.695372][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.726336][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.726368][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.757249][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.757261][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.788086][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.788097][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.819001][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.819013][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.849547][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.849558][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.880410][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.880420][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.911395][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.911406][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.942262][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.942273][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-34.972957][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-34.972967][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.003898][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.003909][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.034869][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.034909][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.065257][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.065267][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.096127][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.096137][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.127181][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.127201][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.158252][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.158267][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.189414][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.189465][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.220116][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.220128][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.251032][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.251044][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.281948][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.281964][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.312864][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.312876][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.343899][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.343939][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.374796][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.374828][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.405624][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.405635][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.436668][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.436679][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.467438][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.467451][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.498461][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.498476][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.529294][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.529305][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.560275][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.560307][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.591116][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.591126][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.622213][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.622224][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.653151][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.653205][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.683944][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.683958][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.714888][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.714923][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.745725][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.745754][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.776759][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.776798][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.807968][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.808057][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.838485][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.838517][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.869481][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.869498][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.900494][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.900505][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.931340][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.931370][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.962341][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.962357][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-35.993071][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-35.993082][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.023930][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.023940][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.054972][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.054989][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.085730][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.085741][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.116766][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.116778][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.147690][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.147700][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.178272][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.178291][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.209043][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.209053][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.240079][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.240095][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.271115][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.271148][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.301984][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.302018][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.332812][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.332823][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.363764][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.363775][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.394756][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.394777][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.425671][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.425699][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.456648][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.456664][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.487498][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.487528][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.518305][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.518316][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.549280][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.549297][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.579846][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.579857][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.610792][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.610804][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.641688][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.641698][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.672585][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.672596][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.703477][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.703487][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.734403][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.734419][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.765241][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.765260][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.796220][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.796231][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.827133][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.827144][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.857977][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.857988][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.889017][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.889031][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.919974][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.919986][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.950808][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.950822][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-36.981771][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-36.981790][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-37.012683][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-37.012695][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-37.043553][3476][ERROR][rail_named_pipe.cpp(216)]	[RailNamedPipe]Initialize, create file failed[2], pipe_id_ = [1502000240]
+[2019-01-03_20-33-37.043564][3476][ERROR][rail_named_pipe_mgr.cpp(106)]	[NamedPipeMgr]AddPipe, init pipe failed
+[2019-01-03_20-33-37.234250][3476][ERROR][rail_component_loader.h(310)]	[GameComponentLoader][LoadOssConfig]Config is not a json string
+[2019-01-03_20-33-37.234296][3476][ERROR][rail_service.cc(102)]	[RailService]SetServiceParam, game_id=2000240, rail_id=76561197980265815, zone_id=0, node_id=0
+[2019-01-03_20-33-37.241767][3476][ERROR][rail_game_mediator.cpp(332)]	[RailGameMediator] InitCrashRpt fail, 4.
+[2019-01-03_20-33-37.241792][3476][ERROR][rail_game_mediator.cpp(354)]	[RailGameMediator] SetupCrashReportSystem, crash not install, stop
+[2019-01-03_20-33-37.246427][3476][ERROR][rail_game_mediator.cpp(332)]	[RailGameMediator] InitCrashRpt fail, 4.
+[2019-01-03_20-33-37.246449][3476][ERROR][rail_game_mediator.cpp(354)]	[RailGameMediator] SetupCrashReportSystem, crash not install, stop
+[2019-01-03_20-33-37.248966][3476][ERROR][rail_relay_run_mode.cc(75)]	[RelayRunMode]AddP2PNetworkCallback, cb = 0x0000000020927F00, message_flag=1
+[2019-01-03_20-33-37.299980][3476][ERROR][rail_cache_data_mgr.cpp(65)]	[RailCacheDataMgr]ReadDataFromCfg, file_path is not exist
+[2019-01-03_20-33-37.299990][3476][ERROR][rail_cache_data_mgr.cpp(41)]	[RailCacheDataMgr]Initialize, read cache data failed
+[2019-01-03_20-33-37.300034][3476][ERROR][rail_nat.cc(29)]	NatModuleInit, version=1.0.5.2, nat_rail_id=76561197980265815
+[2019-01-03_20-33-37.300737][3476][ERROR][rail_relay_run_mode.cc(75)]	[RelayRunMode]AddP2PNetworkCallback, cb = 0x0000000077F30350, message_flag=101
+[2019-01-03_20-33-37.369745][16616][ERROR][rail_relay_run_mode.cc(438)]	UpdateRelayMode, relay_run_mode_=3, p2sp_relay_inited=false, base_relay_mode=0, target_relay_mode=3, relay_match_ratio=100, random=15
+[2019-01-03_20-33-37.370654][12856][ERROR][rail_relay_mgr.cc(74)]	[relay_mgr] Worker begin
+[2019-01-03_20-33-37.370840][12856][ERROR][rail_relay_mgr.cc(43)]	NatMgr::InitSocket, err=0
+[2019-01-03_20-33-37.371364][12856][ERROR][rail_relay_mediator.cc(31)]	NatRelayMediator::EnterState. previous state=RELAY_STATE_UNINITED, new state=RELAY_STATE_GET_CLUSTER_INFO
+[2019-01-03_20-33-37.389902][12856][ERROR][rail_relay_cluster_mgr.cc(262)]	NatRelayCluster::ConnectRelayCluster. cluster_svr_ip=101.226.112.98, port=14003
+[2019-01-03_20-33-37.390274][12856][ERROR][rail_relay_mgr.cc(56)]	RelayMgr::DoInit, Init result=Succeeded
+[2019-01-03_20-33-37.408385][12856][ERROR][rail_relay_cluster_mgr.cc(77)]	NatRelayCluster::OnWritable, connection is successful.
+[2019-01-03_20-33-37.408437][12856][ERROR][rail_relay_cluster_mgr.cc(79)]	NatRelayCluster::OnWritable, ip=192.168.0.103, port=1494
+[2019-01-03_20-33-37.434025][12856][ERROR][rail_relay_cluster_mgr.cc(377)]	NatRelayCluster::ParseClusterRspHeader, success 
+[2019-01-03_20-33-37.434104][12856][ERROR][rail_relay_cluster_mgr.cc(416)]	NatRelayMediator::ClusterOpComplete, err_code:200
+[2019-01-03_20-33-37.434184][12856][ERROR][rail_relay_qos.cc(203)]	QosRelayClusterFailure. 
+    err_code               = 8
+    relay_cluster_err_code = 200
+    try_count              = 1
+    isp_detected           = 0
+    ping_svr_return_count  = 0
+    client_flag            = 0
+    client_area_type       = 0
+    ----------string---------
+    GetGuidStr             = 59127B64-3F37-4AD4-930C-52497F8BAC49;1.0.5.2
+    ip_port.ToString()     = 101.226.112.98-14003
+    GetClientInfo()        = 0.0.0.0-0-0-0
+[2019-01-03_20-33-37.434837][12856][ERROR][rail_relay_mediator.cc(365)]	NatRelayMediator::ClusterOpFailed, err=8, cluster_err=200
+[2019-01-03_20-33-37.434860][12856][ERROR][rail_relay_mgr.cc(266)]	[relay_mgr] Stop begin
+[2019-01-03_20-33-37.444486][17160][ERROR][rail_callback_mgr.cpp(141)]	[CallbackMgr]FireEvent, no such event_id[12010]
+[2019-01-03_20-33-37.934639][12856][ERROR][rail_relay_mgr.cc(273)]	[relay_mgr] Stop end
+[2019-01-03_20-33-37.934656][12856][ERROR][rail_relay_mediator.cc(31)]	NatRelayMediator::EnterState. previous state=RELAY_STATE_GET_CLUSTER_INFO, new state=RELAY_STATE_FATAL_ERROR
+[2019-01-03_20-33-37.934670][12856][ERROR][rail_relay_mediator.cc(72)]	NatRelayMediator::ReleaseRelayCluster
+[2019-01-03_20-33-37.976094][12856][ERROR][rail_relay_mgr.cc(133)]	[relay_mgr] Worker end
+[2019-01-03_20-33-39.536600][3476][ERROR][rail_player_achievement.cpp(314)]	[Achievement]AsyncTriggerAchievementProgress achivement001
+[2019-01-03_20-33-39.540474][3476][ERROR][rail_player_achievement.cpp(314)]	[Achievement]AsyncTriggerAchievementProgress achivement009
+[2019-01-03_20-34-20.153513][3476][ERROR][rail_relay_run_mode.cc(83)]	[RelayRunMode]DeleteP2PNetworkCallback, cb = 0x0000000077F30350, message_flag=101
+[2019-01-03_20-34-20.192016][3476][ERROR][curl_file_task_mgr.h(138)]	[CurlFileTaskMgr][NewTask]wait thread failed with 6
+[2019-01-03_20-34-20.394609][11800][NOTICE][rail_named_pipe.cpp(760)]	[RailNamedPipe]ThreadProcWrite quit
+[2019-01-03_20-34-20.394716][8936][ERROR][rail_named_pipe.cpp(560)]	[RailNamedPipe]ThreadProcRead, read failed
+[2019-01-03_20-34-20.394730][8936][NOTICE][rail_named_pipe.cpp(652)]	[RailNamedPipe]ThreadProcRead, exit current thread{(pipe_id_) = 1502000240}
+log shutdown at: 2019-01-03_20-34-20.396973

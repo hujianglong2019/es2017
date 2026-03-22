@@ -1,0 +1,10 @@
+ManifestFileVersion: 0
+CRC: 2515431692
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: career_data
+      Dependencies: {}
+    Info_1:
+      Name: career_data_champion
+      Dependencies: {}

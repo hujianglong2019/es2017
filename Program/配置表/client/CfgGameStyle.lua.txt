@@ -1,0 +1,2084 @@
+--[[
+	fps.moba 的选手风格
+	
+	
+	
+	
+	
+	
+	
+]]
+
+
+
+
+
+
+
+
+
+
+CfgGameStyle={
+	["Brave"]={
+		id="Brave",
+		name="Brave",
+		description="勇敢增加交火时的精准度"
+
+	},
+	["Lane"]={
+		id="Lane",
+		name="Lane",
+		description="勇敢增加交火时的精准度"
+
+	},
+	["Early"]={
+		id="Early",
+		name="Early",
+		description="勇敢增加交火时的精准度"
+
+	},
+	["Late"]={
+		id="Late",
+		name="Late",
+		description="勇敢增加交火时的精准度"
+
+	},
+	["Sniper"]={
+		id="Sniper",
+		name="Sniper",
+		description="勇敢增加交火时的精准度"
+
+	}
+}
+
+CfgMobaPlayerStyle={
+	["moba.style30001"]={
+		id="moba.style30001",
+		description="sent.mobastyledesc30001",
+		condition={},
+		conditionParameter={},
+		act={"AvatarDamageAddAXBY"},
+		actParameter={{12,0.15,12,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30002"]={
+		id="moba.style30002",
+		description="sent.mobastyledesc30002",
+		condition={},
+		conditionParameter={},
+		act={"AvatarLevelAddAXBY"},
+		actParameter={{10,0.1,10,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30003"]={
+		id="moba.style30003",
+		description="sent.mobastyledesc30003",
+		condition={},
+		conditionParameter={},
+		act={"MissAvatarDamageAddX"},
+		actParameter={{0.5}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30004"]={
+		id="moba.style30004",
+		description="sent.mobastyledesc30004",
+		condition={},
+		conditionParameter={},
+		act={"MissOpponentAvatarDamageAddXY"},
+		actParameter={{0.5,5}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30005"]={
+		id="moba.style30005",
+		description="sent.mobastyledesc30005",
+		condition={"AvatarHpLEX"},
+		conditionParameter={{0.4}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{9,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30006"]={
+		id="moba.style30006",
+		description="sent.mobastyledesc30006",
+		condition={"InStatusLimitOpponent"},
+		conditionParameter={{}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30007"]={
+		id="moba.style30007",
+		description="sent.mobastyledesc30007",
+		condition={},
+		conditionParameter={},
+		act={"FansAddX"},
+		actParameter={{0.3}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30008"]={
+		id="moba.style30008",
+		description="sent.mobastyledesc30008",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{1,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30009"]={
+		id="moba.style30009",
+		description="sent.mobastyledesc30009",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{2,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30010"]={
+		id="moba.style30010",
+		description="sent.mobastyledesc30010",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{3,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30011"]={
+		id="moba.style30011",
+		description="sent.mobastyledesc30011",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{4,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30012"]={
+		id="moba.style30012",
+		description="sent.mobastyledesc30012",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{5,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30013"]={
+		id="moba.style30013",
+		description="sent.mobastyledesc30013",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{6,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30014"]={
+		id="moba.style30014",
+		description="sent.mobastyledesc30014",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{7,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30015"]={
+		id="moba.style30015",
+		description="sent.mobastyledesc30015",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{8,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30016"]={
+		id="moba.style30016",
+		description="sent.mobastyledesc30016",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{9,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30017"]={
+		id="moba.style30017",
+		description="sent.mobastyledesc30017",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{10,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30018"]={
+		id="moba.style30018",
+		description="sent.mobastyledesc30018",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{11,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30019"]={
+		id="moba.style30019",
+		description="sent.mobastyledesc30019",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{12,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40001"]={
+		id="moba.style40001",
+		description="sent.mobastyledesc40001",
+		condition={},
+		conditionParameter={},
+		act={"PhysiologyRecoverAddX"},
+		actParameter={{-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40002"]={
+		id="moba.style40002",
+		description="sent.mobastyledesc40002",
+		condition={},
+		conditionParameter={},
+		act={"PsychologyRecoverAddX"},
+		actParameter={{-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40003"]={
+		id="moba.style40003",
+		description="sent.mobastyledesc40003",
+		condition={},
+		conditionParameter={},
+		act={"PhysiologyConsumeAddX"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40004"]={
+		id="moba.style40004",
+		description="sent.mobastyledesc40004",
+		condition={},
+		conditionParameter={},
+		act={"PsychologyConsumeAddX"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40005"]={
+		id="moba.style40005",
+		description="sent.mobastyledesc40005",
+		condition={},
+		conditionParameter={},
+		act={"FansAddX"},
+		actParameter={{-0.3}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40006"]={
+		id="moba.style40006",
+		description="sent.mobastyledesc40006",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{1,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40007"]={
+		id="moba.style40007",
+		description="sent.mobastyledesc40007",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{2,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40008"]={
+		id="moba.style40008",
+		description="sent.mobastyledesc40008",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{3,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40009"]={
+		id="moba.style40009",
+		description="sent.mobastyledesc40009",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{4,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40010"]={
+		id="moba.style40010",
+		description="sent.mobastyledesc40010",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{5,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40011"]={
+		id="moba.style40011",
+		description="sent.mobastyledesc40011",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{6,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40012"]={
+		id="moba.style40012",
+		description="sent.mobastyledesc40012",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{7,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40013"]={
+		id="moba.style40013",
+		description="sent.mobastyledesc40013",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{8,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40014"]={
+		id="moba.style40014",
+		description="sent.mobastyledesc40014",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{9,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40015"]={
+		id="moba.style40015",
+		description="sent.mobastyledesc40015",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{10,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40016"]={
+		id="moba.style40016",
+		description="sent.mobastyledesc40016",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{11,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40017"]={
+		id="moba.style40017",
+		description="sent.mobastyledesc40017",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{12,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21101"]={
+		id="moba.style21101",
+		description="sent.mobastyledesc21101",
+		condition={"PlayerCountLZX","PlayerAttributeAGTRBX"},
+		conditionParameter={{3},{2,2,1.5}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21102"]={
+		id="moba.style21102",
+		description="sent.mobastyledesc21102",
+		condition={"PlayerCountLZX","AvatarAttributeAGTRBX"},
+		conditionParameter={{3},{1,1,1.5}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21103"]={
+		id="moba.style21103",
+		description="sent.mobastyledesc21103",
+		condition={"PlayerCountLZX","AvatarHpGTRX","InPositionOpponent"},
+		conditionParameter={{3},{0.5},{3}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21104"]={
+		id="moba.style21104",
+		description="sent.mobastyledesc21104",
+		condition={"PlayerCountLZX","AvatarHpGTRX","InPositionOpponent"},
+		conditionParameter={{3},{0.5},{2}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21105"]={
+		id="moba.style21105",
+		description="sent.mobastyledesc21105",
+		condition={"PlayerCountLZX","AvatarHpGTRX"},
+		conditionParameter={{3},{0.5}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21106"]={
+		id="moba.style21106",
+		description="sent.mobastyledesc21106",
+		condition={"PlayerCountLZX","AvatarHpGTRX"},
+		conditionParameter={{3},{0.8}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.07}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21201"]={
+		id="moba.style21201",
+		description="sent.mobastyledesc21201",
+		condition={"PlayerCountGTRX","AvatarHpGTRX","InPositionOpponent"},
+		conditionParameter={{2},{0.5},{3}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21202"]={
+		id="moba.style21202",
+		description="sent.mobastyledesc21202",
+		condition={"PlayerCountGTRX","AvatarHpGTRX","InPositionOpponent"},
+		conditionParameter={{2},{0.5},{2}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21203"]={
+		id="moba.style21203",
+		description="sent.mobastyledesc21203",
+		condition={"PlayerCountGTRX","AvatarHpGTRX"},
+		conditionParameter={{2},{0.5}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21204"]={
+		id="moba.style21204",
+		description="sent.mobastyledesc21204",
+		condition={"PlayerCountGTRX","AvatarHpGTRX"},
+		conditionParameter={{2},{0.8}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.07}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21205"]={
+		id="moba.style21205",
+		description="sent.mobastyledesc21205",
+		condition={"PlayerCountGTRX","AvatarHpGTRX","InPosition"},
+		conditionParameter={{2},{0.5},{3}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{8,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21206"]={
+		id="moba.style21206",
+		description="sent.mobastyledesc21206",
+		condition={"PlayerCountGTRX","AvatarHpGTRX","InPosition"},
+		conditionParameter={{2},{0.5},{2}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{8,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21207"]={
+		id="moba.style21207",
+		description="sent.mobastyledesc21207",
+		condition={"PlayerCountGTRX","AvatarHpGTRX"},
+		conditionParameter={{2},{0.5}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{8,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21208"]={
+		id="moba.style21208",
+		description="sent.mobastyledesc21208",
+		condition={"PlayerCountGTRX","AvatarHpGTRX"},
+		conditionParameter={{2},{0.8}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{8,0.07}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21301"]={
+		id="moba.style21301",
+		description="sent.mobastyledesc21301",
+		condition={"InStatusConsume","AvatarHpGTRX"},
+		conditionParameter={{},{0.5}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{2,4,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21302"]={
+		id="moba.style21302",
+		description="sent.mobastyledesc21302",
+		condition={"InStatusConsume","AvatarHpGTRX"},
+		conditionParameter={{},{0.5}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{1,4,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21303"]={
+		id="moba.style21303",
+		description="sent.mobastyledesc21303",
+		condition={"InStatusConsume","AvatarHpGTRX"},
+		conditionParameter={{},{0.5}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{8,2,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21304"]={
+		id="moba.style21304",
+		description="sent.mobastyledesc21304",
+		condition={"InStatusConsume","AvatarHpGTRX"},
+		conditionParameter={{},{0.5}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{5,2,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21401"]={
+		id="moba.style21401",
+		description="sent.mobastyledesc21401",
+		condition={"PlayerCountLZX","InStatusPushingTower","AvatarHpGTRX"},
+		conditionParameter={{2},{},{0.6}},
+		act={"BeKillToBeConsume"},
+		actParameter={{}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21402"]={
+		id="moba.style21402",
+		description="sent.mobastyledesc21402",
+		condition={"PlayerCountLZX","InStatusPushingTower"},
+		conditionParameter={{2},{}},
+		act={"FindBeKillDistanceX"},
+		actParameter={{2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21403"]={
+		id="moba.style21403",
+		description="sent.mobastyledesc21403",
+		condition={"PlayerCountLZX","InStatusPushingTower"},
+		conditionParameter={{2},{}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{2,1,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21501"]={
+		id="moba.style21501",
+		description="sent.mobastyledesc21501",
+		condition={"PlayerCountLZX","InStatusDefenseTower"},
+		conditionParameter={{2},{}},
+		act={"FindBeKillDistanceX"},
+		actParameter={{2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21502"]={
+		id="moba.style21502",
+		description="sent.mobastyledesc21502",
+		condition={"InAreaTower"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{6,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21503"]={
+		id="moba.style21503",
+		description="sent.mobastyledesc21503",
+		condition={"InAreaTower"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{1,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21504"]={
+		id="moba.style21504",
+		description="sent.mobastyledesc21504",
+		condition={"InAreaTower","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{6,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21505"]={
+		id="moba.style21505",
+		description="sent.mobastyledesc21505",
+		condition={"InAreaTower","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{1,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style21506"]={
+		id="moba.style21506",
+		description="sent.mobastyledesc21506",
+		condition={"InAreaTower"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{8,6,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23101"]={
+		id="moba.style23101",
+		description="sent.mobastyledesc23101",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{3,top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23102"]={
+		id="moba.style23102",
+		description="sent.mobastyledesc23102",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{3,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23103"]={
+		id="moba.style23103",
+		description="sent.mobastyledesc23103",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{2,4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23104"]={
+		id="moba.style23104",
+		description="sent.mobastyledesc23104",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{2,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23105"]={
+		id="moba.style23105",
+		description="sent.mobastyledesc23105",
+		condition={"InStatusLimit"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{10,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23201"]={
+		id="moba.style23201",
+		description="sent.mobastyledesc23201",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{3,top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23202"]={
+		id="moba.style23202",
+		description="sent.mobastyledesc23202",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{3,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23203"]={
+		id="moba.style23203",
+		description="sent.mobastyledesc23203",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{2,4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23204"]={
+		id="moba.style23204",
+		description="sent.mobastyledesc23204",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{2,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23301"]={
+		id="moba.style23301",
+		description="sent.mobastyledesc23301",
+		condition={"InStatusConsume","AvatarOpponentHpLEX"},
+		conditionParameter={{},{0.5}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23302"]={
+		id="moba.style23302",
+		description="sent.mobastyledesc23302",
+		condition={"InStatusConsume","AvatarAttributeALEBX"},
+		conditionParameter={{},{2,2,0.85}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23303"]={
+		id="moba.style23303",
+		description="sent.mobastyledesc23303",
+		condition={"InStatusConsume","AvatarAttributeALEBX"},
+		conditionParameter={{},{1,1,0.9}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23401"]={
+		id="moba.style23401",
+		description="sent.mobastyledesc23401",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{3,top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23402"]={
+		id="moba.style23402",
+		description="sent.mobastyledesc23402",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{3,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23403"]={
+		id="moba.style23403",
+		description="sent.mobastyledesc23403",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{2,4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23404"]={
+		id="moba.style23404",
+		description="sent.mobastyledesc23404",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{2,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23501"]={
+		id="moba.style23501",
+		description="sent.mobastyledesc23501",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{3,top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23502"]={
+		id="moba.style23502",
+		description="sent.mobastyledesc23502",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{3,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23503"]={
+		id="moba.style23503",
+		description="sent.mobastyledesc23503",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{2,4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style23504"]={
+		id="moba.style23504",
+		description="sent.mobastyledesc23504",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{2,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22101"]={
+		id="moba.style22101",
+		description="sent.mobastyledesc22101",
+		condition={"PlayerCountLZX","AvatarAttributeAGTRBX"},
+		conditionParameter={{3},{1,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22102"]={
+		id="moba.style22102",
+		description="sent.mobastyledesc22102",
+		condition={"PlayerCountLZX","PlayerAttributeAGTRBX"},
+		conditionParameter={{3},{11,11,1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22103"]={
+		id="moba.style22103",
+		description="sent.mobastyledesc22103",
+		condition={"PlayerCountLZX"},
+		conditionParameter={{3}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{7,1,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22301"]={
+		id="moba.style22301",
+		description="sent.mobastyledesc22301",
+		condition={"InAreaJungleOpponent"},
+		conditionParameter={{}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.5}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22302"]={
+		id="moba.style22302",
+		description="sent.mobastyledesc22302",
+		condition={"InAreaJungleOpponent"},
+		conditionParameter={{}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.5}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22303"]={
+		id="moba.style22303",
+		description="sent.mobastyledesc22303",
+		condition={"InAreaJungleOpponent","AvatarHpGTRX"},
+		conditionParameter={{},{0.5}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22304"]={
+		id="moba.style22304",
+		description="sent.mobastyledesc22304",
+		condition={"InAreaJungle","AvatarHpGTRX"},
+		conditionParameter={{},{0.5}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22401"]={
+		id="moba.style22401",
+		description="sent.mobastyledesc22401",
+		condition={"InAreaTowerOpponent"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{5,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22402"]={
+		id="moba.style22402",
+		description="sent.mobastyledesc22402",
+		condition={"InAreaTowerOpponent"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{1,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22403"]={
+		id="moba.style22403",
+		description="sent.mobastyledesc22403",
+		condition={"InAreaTowerOpponent","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{5,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22404"]={
+		id="moba.style22404",
+		description="sent.mobastyledesc22404",
+		condition={"InAreaTowerOpponent","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{1,0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22405"]={
+		id="moba.style22405",
+		description="sent.mobastyledesc22405",
+		condition={"InAreaTowerOpponent"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{11,5,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style22505"]={
+		id="moba.style22505",
+		description="sent.mobastyledesc22505",
+		condition={"InAreaTower"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddXToB"},
+		actParameter={{11,6,0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24101"]={
+		id="moba.style24101",
+		description="sent.mobastyledesc24101",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24102"]={
+		id="moba.style24102",
+		description="sent.mobastyledesc24102",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24103"]={
+		id="moba.style24103",
+		description="sent.mobastyledesc24103",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{2}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24104"]={
+		id="moba.style24104",
+		description="sent.mobastyledesc24104",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{3}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24105"]={
+		id="moba.style24105",
+		description="sent.mobastyledesc24105",
+		condition={"PlayerCountLZX","InPositionOpponent"},
+		conditionParameter={{3},{4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24201"]={
+		id="moba.style24201",
+		description="sent.mobastyledesc24201",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24202"]={
+		id="moba.style24202",
+		description="sent.mobastyledesc24202",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24203"]={
+		id="moba.style24203",
+		description="sent.mobastyledesc24203",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{2}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24204"]={
+		id="moba.style24204",
+		description="sent.mobastyledesc24204",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{3}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24205"]={
+		id="moba.style24205",
+		description="sent.mobastyledesc24205",
+		condition={"PlayerCountGTRX","InPositionOpponent"},
+		conditionParameter={{2},{4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24401"]={
+		id="moba.style24401",
+		description="sent.mobastyledesc24401",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24402"]={
+		id="moba.style24402",
+		description="sent.mobastyledesc24402",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24403"]={
+		id="moba.style24403",
+		description="sent.mobastyledesc24403",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{2}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24404"]={
+		id="moba.style24404",
+		description="sent.mobastyledesc24404",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{3}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24405"]={
+		id="moba.style24405",
+		description="sent.mobastyledesc24405",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24501"]={
+		id="moba.style24501",
+		description="sent.mobastyledesc24501",
+		condition={"InAreaTowerOpponent","InPositionOpponent"},
+		conditionParameter={{},{top}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24502"]={
+		id="moba.style24502",
+		description="sent.mobastyledesc24502",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{1}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24503"]={
+		id="moba.style24503",
+		description="sent.mobastyledesc24503",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{2}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24504"]={
+		id="moba.style24504",
+		description="sent.mobastyledesc24504",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{3}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style24505"]={
+		id="moba.style24505",
+		description="sent.mobastyledesc24505",
+		condition={"InAreaTower","InPositionOpponent"},
+		conditionParameter={{},{4}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style25101"]={
+		id="moba.style25101",
+		description="sent.mobastyledesc25101",
+		condition={"PlayerCountLZX","AvatarHpGTRX"},
+		conditionParameter={{3},{0.5}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.2}},
+		target="PlayerSamePosition",
+		targetParameter={2,3}
+
+	},
+	["moba.style25102"]={
+		id="moba.style25102",
+		description="sent.mobastyledesc25102",
+		condition={"PlayerCountLZX","AvatarHpLEX"},
+		conditionParameter={{3},{0.3}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.2}},
+		target="PlayerSamePosition",
+		targetParameter={2,3}
+
+	},
+	["moba.style25201"]={
+		id="moba.style25201",
+		description="sent.mobastyledesc25201",
+		condition={"AvatarHpGTRX"},
+		conditionParameter={{0.5}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25202"]={
+		id="moba.style25202",
+		description="sent.mobastyledesc25202",
+		condition={"PlayerCountGTRX"},
+		conditionParameter={{2}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{7,0.1}},
+		target="PlayerSamePositionSelf",
+		targetParameter={0,4}
+
+	},
+	["moba.style25203"]={
+		id="moba.style25203",
+		description="sent.mobastyledesc25203",
+		condition={"PlayerCountGTRX"},
+		conditionParameter={{2}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{8,0.1}},
+		target="PlayerSamePositionSelf",
+		targetParameter={0,4}
+
+	},
+	["moba.style25204"]={
+		id="moba.style25204",
+		description="sent.mobastyledesc25204",
+		condition={"PlayerCountGTRX","AvatarHpLEX"},
+		conditionParameter={{2},{0.3}},
+		act={"AvatarDamageAddX"},
+		actParameter={{0.2}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25301"]={
+		id="moba.style25301",
+		description="sent.mobastyledesc25301",
+		condition={"InStatusConsume"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25302"]={
+		id="moba.style25302",
+		description="sent.mobastyledesc25302",
+		condition={"InStatusConsume"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{4,0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25303"]={
+		id="moba.style25303",
+		description="sent.mobastyledesc25303",
+		condition={"InStatusConsume","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.1}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25304"]={
+		id="moba.style25304",
+		description="sent.mobastyledesc25304",
+		condition={"InStatusConsume","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{4,0.1}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25401"]={
+		id="moba.style25401",
+		description="sent.mobastyledesc25401",
+		condition={"InAreaTowerOpponent"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25402"]={
+		id="moba.style25402",
+		description="sent.mobastyledesc25402",
+		condition={"InAreaTowerOpponent"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{4,0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25403"]={
+		id="moba.style25403",
+		description="sent.mobastyledesc25403",
+		condition={"InAreaTowerOpponent","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.1}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25404"]={
+		id="moba.style25404",
+		description="sent.mobastyledesc25404",
+		condition={"InAreaTowerOpponent","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{4,0.1}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25501"]={
+		id="moba.style25501",
+		description="sent.mobastyledesc25501",
+		condition={"InAreaTower"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25502"]={
+		id="moba.style25502",
+		description="sent.mobastyledesc25502",
+		condition={"InAreaTower"},
+		conditionParameter={{}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{4,0.05}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25503"]={
+		id="moba.style25503",
+		description="sent.mobastyledesc25503",
+		condition={"InAreaTower","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{3,0.1}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	},
+	["moba.style25504"]={
+		id="moba.style25504",
+		description="sent.mobastyledesc25504",
+		condition={"InAreaTower","AvatarHpGTRX"},
+		conditionParameter={{},{0.6}},
+		act={"PlayerAttributeAAddX"},
+		actParameter={{4,0.1}},
+		target="PlayerSamePosition",
+		targetParameter={0,1,2,3}
+
+	}
+}
+
+CfgCSPlayerStyle={
+	["cs.style30001"]={
+		id="cs.style30001",
+		description="sent.fpsstyledesc30001",
+		condition={"UnderCover"},
+		conditionParameter={{}},
+		act={"FirstHitChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30002"]={
+		id="cs.style30002",
+		description="sent.fpsstyledesc30002",
+		condition={"InStack"},
+		conditionParameter={{}},
+		act={"FirstCritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30003"]={
+		id="cs.style30003",
+		description="sent.fpsstyledesc30003",
+		condition={"TargetWithoutArmor"},
+		conditionParameter={{}},
+		act={"HitChanceAdd"},
+		actParameter={{0.3}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30004"]={
+		id="cs.style30004",
+		description="sent.fpsstyledesc30004",
+		condition={"BehindTarget"},
+		conditionParameter={{90}},
+		act={"CritChanceAdd"},
+		actParameter={{0.3}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30005"]={
+		id="cs.style30005",
+		description="sent.fpsstyledesc30005",
+		condition={"Aways"},
+		conditionParameter={{}},
+		act={"FirstCritChanceAdd"},
+		actParameter={{0.05}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30006"]={
+		id="cs.style30006",
+		description="sent.fpsstyledesc30006",
+		condition={"KillEnemy"},
+		conditionParameter={{}},
+		act={"HitChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30007"]={
+		id="cs.style30007",
+		description="sent.fpsstyledesc30007",
+		condition={"LoseHealth"},
+		conditionParameter={{0.1}},
+		act={"CritChanceAdd"},
+		actParameter={{0.01}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30008"]={
+		id="cs.style30008",
+		description="sent.fpsstyledesc30008",
+		condition={"InPush"},
+		conditionParameter={{}},
+		act={"HitChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30009"]={
+		id="cs.style30009",
+		description="sent.fpsstyledesc30009",
+		condition={"LessThanDis","WithGun"},
+		conditionParameter={{5},{101}},
+		act={"HitChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30010"]={
+		id="cs.style30010",
+		description="sent.fpsstyledesc30010",
+		condition={"InClutch"},
+		conditionParameter={{}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30011"]={
+		id="cs.style30011",
+		description="sent.fpsstyledesc30011",
+		condition={"FirstFire"},
+		conditionParameter={{}},
+		act={"ResponseSpeedAdd"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30012"]={
+		id="cs.style30012",
+		description="sent.fpsstyledesc30012",
+		condition={"ScoreBehind"},
+		conditionParameter={{}},
+		act={"ResponseSpeedAdd"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30013"]={
+		id="cs.style30013",
+		description="sent.fpsstyledesc30013",
+		condition={"WithGun"},
+		conditionParameter={{401}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30014"]={
+		id="cs.style30014",
+		description="sent.fpsstyledesc30014",
+		condition={"WithGun"},
+		conditionParameter={{202}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30015"]={
+		id="cs.style30015",
+		description="sent.fpsstyledesc30015",
+		condition={"WithGun"},
+		conditionParameter={{406}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30016"]={
+		id="cs.style30016",
+		description="sent.fpsstyledesc30016",
+		condition={"WithGun"},
+		conditionParameter={{405}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30017"]={
+		id="cs.style30017",
+		description="sent.fpsstyledesc30017",
+		condition={"WithGun"},
+		conditionParameter={{101}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30018"]={
+		id="cs.style30018",
+		description="sent.fpsstyledesc30018",
+		condition={"WithGun"},
+		conditionParameter={{201}},
+		act={"CritChanceAdd"},
+		actParameter={{0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30019"]={
+		id="cs.style30019",
+		description="sent.fpsstyledesc30019",
+		condition={"InForceBuy"},
+		conditionParameter={{}},
+		act={"HitChanceAdd"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["cs.style30020"]={
+		id="cs.style30020",
+		description="sent.fpsstyledesc30020",
+		condition={"InECO"},
+		conditionParameter={{}},
+		act={"CritChanceAdd"},
+		actParameter={{0.15}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30007"]={
+		id="moba.style30007",
+		description="sent.mobastyledesc30007",
+		condition={},
+		conditionParameter={},
+		act={"FansAddX"},
+		actParameter={{0.3}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30008"]={
+		id="moba.style30008",
+		description="sent.commonstyledesc30008",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{1,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30009"]={
+		id="moba.style30009",
+		description="sent.commonstyledesc30009",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{2,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30010"]={
+		id="moba.style30010",
+		description="sent.commonstyledesc30010",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{3,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30011"]={
+		id="moba.style30011",
+		description="sent.commonstyledesc30011",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{4,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30012"]={
+		id="moba.style30012",
+		description="sent.commonstyledesc30012",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{5,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30013"]={
+		id="moba.style30013",
+		description="sent.commonstyledesc30013",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{6,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30014"]={
+		id="moba.style30014",
+		description="sent.commonstyledesc30014",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{7,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30015"]={
+		id="moba.style30015",
+		description="sent.commonstyledesc30015",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{8,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30016"]={
+		id="moba.style30016",
+		description="sent.commonstyledesc30016",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{9,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30017"]={
+		id="moba.style30017",
+		description="sent.commonstyledesc30017",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{10,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30018"]={
+		id="moba.style30018",
+		description="sent.commonstyledesc30018",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{11,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style30019"]={
+		id="moba.style30019",
+		description="sent.commonstyledesc30019",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{12,0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40001"]={
+		id="moba.style40001",
+		description="sent.mobastyledesc40001",
+		condition={},
+		conditionParameter={},
+		act={"PhysiologyRecoverAddX"},
+		actParameter={{-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40002"]={
+		id="moba.style40002",
+		description="sent.mobastyledesc40002",
+		condition={},
+		conditionParameter={},
+		act={"PsychologyRecoverAddX"},
+		actParameter={{-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40003"]={
+		id="moba.style40003",
+		description="sent.mobastyledesc40003",
+		condition={},
+		conditionParameter={},
+		act={"PhysiologyConsumeAddX"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40004"]={
+		id="moba.style40004",
+		description="sent.mobastyledesc40004",
+		condition={},
+		conditionParameter={},
+		act={"PsychologyConsumeAddX"},
+		actParameter={{0.2}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40005"]={
+		id="moba.style40005",
+		description="sent.mobastyledesc40005",
+		condition={},
+		conditionParameter={},
+		act={"FansAddX"},
+		actParameter={{-0.3}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40006"]={
+		id="moba.style40006",
+		description="sent.commonstyledesc40006",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{1,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40007"]={
+		id="moba.style40007",
+		description="sent.commonstyledesc40007",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{2,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40008"]={
+		id="moba.style40008",
+		description="sent.commonstyledesc40008",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{3,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40009"]={
+		id="moba.style40009",
+		description="sent.commonstyledesc40009",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{4,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40010"]={
+		id="moba.style40010",
+		description="sent.commonstyledesc40010",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{5,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40011"]={
+		id="moba.style40011",
+		description="sent.commonstyledesc40011",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{6,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40012"]={
+		id="moba.style40012",
+		description="sent.commonstyledesc40012",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{7,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40013"]={
+		id="moba.style40013",
+		description="sent.commonstyledesc40013",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{8,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40014"]={
+		id="moba.style40014",
+		description="sent.commonstyledesc40014",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{9,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40015"]={
+		id="moba.style40015",
+		description="sent.commonstyledesc40015",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{10,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40016"]={
+		id="moba.style40016",
+		description="sent.commonstyledesc40016",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{11,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	},
+	["moba.style40017"]={
+		id="moba.style40017",
+		description="sent.commonstyledesc40017",
+		condition={},
+		conditionParameter={},
+		act={"PlayerTrainingAttributeAAddX"},
+		actParameter={{12,-0.1}},
+		target="Player",
+		targetParameter={}
+
+	}
+}
+
+

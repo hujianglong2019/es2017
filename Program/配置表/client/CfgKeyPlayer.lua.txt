@@ -1,0 +1,52 @@
+--[[
+	关键选手配置表 
+]]
+
+
+
+CfgKeyPlayer={
+	[1]={
+		id=1,
+		type=1,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION1"
+
+	},
+	[2]={
+		id=2,
+		type=1,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION2"
+
+	},
+	[3]={
+		id=3,
+		type=1,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION3"
+
+	},
+	[4]={
+		id=4,
+		type=2,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION4"
+
+	},
+	[5]={
+		id=5,
+		type=2,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION5"
+
+	},
+	[6]={
+		id=6,
+		type=1,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION6"
+
+	},
+	[7]={
+		id=7,
+		type=1,
+		description="STRINGS.UI.PREGAME.KEYPLAYERDES.KEYPLAYERDESCRIPTION7"
+
+	}
+}
+
+

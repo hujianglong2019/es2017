@@ -1,0 +1,24 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# http://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:24fa088fd5c80258dd1b0c10c1fcf242:fc43c8a3dd46cb631f6e45e37888c0d8:2c497297c5767cc8c3929ef4878585f3$
+#
+:format=40300
+:texture=UIMediaLogo.png
+:size=512x512
+:pivotpoints=enabled
+:borders=disabled
+
+Defenseof the Esports;0;384;128;128; 0.5;0.5; 0;0;0;0
+E-league;0;256;128;128; 0.5;0.5; 0;0;0;0
+Esports Club;0;128;128;128; 0.5;0.5; 0;0;0;0
+Esports Daily column;0;0;128;128; 0.5;0.5; 0;0;0;0
+Esports Fantasy;128;384;128;128; 0.5;0.5; 0;0;0;0
+Esports world;256;384;128;128; 0.5;0.5; 0;0;0;0
+Gaming hero newspaper;384;384;128;128; 0.5;0.5; 0;0;0;0
+Gaming star;128;256;128;128; 0.5;0.5; 0;0;0;0
+Global Esports;128;128;128;128; 0.5;0.5; 0;0;0;0
+Kinggdom of Esport;128;0;128;128; 0.5;0.5; 0;0;0;0

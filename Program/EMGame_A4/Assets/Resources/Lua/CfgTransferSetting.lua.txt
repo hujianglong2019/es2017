@@ -1,0 +1,326 @@
+--[[
+	转会配置表 
+	
+	
+	
+	
+	
+	
+]]
+
+
+
+
+
+
+
+
+
+CfgTransferSetting={
+	["factorLisingPrice"]={
+		id="factorLisingPrice",
+		value={0.1, 0.25, 0.5, 0.75},
+		name="挂牌价格和身价比例(选项)"
+
+	},
+	["factorLisingPricePercent"]={
+		id="factorLisingPricePercent",
+		value={0.25, 0.15, 0.05, 0.02},
+		name="挂牌价格和身价比例对应卖出概率(选项)。是一个选手每天会被卖掉的概率"
+
+	},
+	["aiListingPrice"]={
+		id="aiListingPrice",
+		value={0.8,1.2},
+		name="AI挂牌价格和身价比例(区间)"
+
+	},
+	["transferUnlockTime"]={
+		id="transferUnlockTime",
+		value={100},
+		name="交易解锁时间(天)"
+
+	},
+	["ailListingAmount"]={
+		id="ailListingAmount",
+		value={0.05,0.35},
+		name="AI挂牌数量(区间，总人数百分比)"
+
+	}
+}
+
+CfgPenalty={
+	["renewPenaltyFactor"]={
+		id="renewPenaltyFactor",
+		value={0.05,0.1,0.2,0.4,0.6},
+		name="违约金和身价比例"
+
+	}
+}
+
+CfgPlayerValue={
+	[1]={
+		id=1,
+		rank=3,
+		value=900,
+		TradeProbability=0.03,
+		ListProbability=0,
+		AssessmentParam={2,3}
+
+	},
+	[2]={
+		id=2,
+		rank=5,
+		value=500,
+		TradeProbability=0.3,
+		ListProbability=0,
+		AssessmentParam={1.5,2}
+
+	},
+	[3]={
+		id=3,
+		rank=8,
+		value=300,
+		TradeProbability=1,
+		ListProbability=0,
+		AssessmentParam={1,1.5}
+
+	},
+	[4]={
+		id=4,
+		rank=12,
+		value=200,
+		TradeProbability=1,
+		ListProbability=0.5,
+		AssessmentParam={1,1}
+
+	},
+	[5]={
+		id=5,
+		rank=99,
+		value=100,
+		TradeProbability=1,
+		ListProbability=0.8,
+		AssessmentParam={1,1}
+
+	}
+}
+
+CfgBuyNewA={
+	[1]={
+		id=1,
+		maxAvgReduce=0.95,
+		probability=0
+
+	},
+	[2]={
+		id=2,
+		maxAvgReduce=1.95,
+		probability=0.1
+
+	},
+	[3]={
+		id=3,
+		maxAvgReduce=2.95,
+		probability=0.15
+
+	},
+	[4]={
+		id=4,
+		maxAvgReduce=4.95,
+		probability=0.2
+
+	},
+	[5]={
+		id=5,
+		maxAvgReduce=6.95,
+		probability=0.3
+
+	},
+	[6]={
+		id=6,
+		maxAvgReduce=9.95,
+		probability=0.4
+
+	},
+	[7]={
+		id=7,
+		maxAvgReduce=14.95,
+		probability=0.5
+
+	},
+	[8]={
+		id=8,
+		maxAvgReduce=19.95,
+		probability=0.6
+
+	},
+	[9]={
+		id=9,
+		maxAvgReduce=98.95,
+		probability=0.95
+
+	}
+}
+
+CfgBuyNewMisc={
+	["minCompareValue"]={
+		id="minCompareValue",
+		value=-5
+
+	}
+}
+
+CfgMemberContractAttitude={
+	[1]={
+		id=1,
+		desc="有兴趣",
+		responseType="Interested",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.CONTRACTNORMAL1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.CONTRACTNORMAL2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.CONTRACTNORMAL3"},
+		icon="face_2"
+
+	},
+	[2]={
+		id=2,
+		desc="成功",
+		responseType="Success",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.SUCCESS1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.SUCCESS2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.SUCCESS3"},
+		icon="face_1"
+
+	},
+	[3]={
+		id=3,
+		desc="失败",
+		responseType="Failed",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.FAILED1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.FAILED2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.FAILED3"},
+		icon="face_3"
+
+	},
+	[100]={
+		id=100,
+		desc="未达到战队要求",
+		responseType="NotClaim",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.NOTCLAIM1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.NOTCLAIM2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.NOTCLAIM3"},
+		icon="face_3"
+
+	},
+	[101]={
+		id=101,
+		desc="耐心用尽",
+		responseType="NoPatience",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.NOPATIENCE1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.NOPATIENCE2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.NOPATIENCE3"},
+		icon="face_3"
+
+	},
+	[102]={
+		id=102,
+		desc="不想续约",
+		responseType="WontRenewContract",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACT1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACT2"},
+		icon="face_3"
+
+	},
+	[103]={
+		id=103,
+		desc="不想这么早续约",
+		responseType="WontRenewContractTooEarly",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACTTOOEARLY1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACTTOOEARLY2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACTTOOEARLY3"},
+		icon="face_3"
+
+	},
+	[104]={
+		id=104,
+		desc="因不满不想续约",
+		responseType="WontRenewContractDiscontentEmotion",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACTDISCONTENTEMOTION1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACTDISCONTENTEMOTION2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.WONTRENEWCONTRACTDISCONTENTEMOTION3"},
+		icon="face_3"
+
+	},
+	[105]={
+		id=105,
+		desc="因财政赤字不想续约",
+		responseType="FinancePoor",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.FINANCEPOOR1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.FINANCEPOOR2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.FINANCEPOOR3"},
+		icon="face_3"
+
+	},
+	[106]={
+		id=106,
+		desc="才开始一份新合同",
+		responseType="JustStartedANewContract",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.JUSTSTARTEDANEWCONTRACT1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.JUSTSTARTEDANEWCONTRACT2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.JUSTSTARTEDANEWCONTRACT3"},
+		icon="face_3"
+
+	},
+	[1000]={
+		id=1000,
+		desc="之前被放鸽子",
+		responseType="CanceledNegotiation",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.CANCELEDNEGOTIATION1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.CANCELEDNEGOTIATION2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.CANCELEDNEGOTIATION3"},
+		icon="face_3"
+
+	},
+	[1001]={
+		id=1001,
+		desc="刚被解雇",
+		responseType="JustBeenFiredByPlayer",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.JUSTBEENFIREDBYPLAYER1", "STRINGS.CONFIG.CONTRACT_ATTITUDE.JUSTBEENFIREDBYPLAYER2", "STRINGS.CONFIG.CONTRACT_ATTITUDE.JUSTBEENFIREDBYPLAYER3"},
+		icon="face_3"
+
+	},
+	[10001]={
+		id=10001,
+		desc="俱乐部有兴趣",
+		responseType="ClubInterested",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBINTERESTED1","STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBINTERESTED2","STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBINTERESTED3"},
+		icon="face_2"
+
+	},
+	[10101]={
+		id=10101,
+		desc="俱乐部要求未达到",
+		responseType="ClubNotClaim",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBNOTCLAIM1","STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBNOTCLAIM2"},
+		icon="face_3"
+
+	},
+	[10102]={
+		id=10102,
+		desc="杯赛积分不足",
+		responseType="CupPointsShortage",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.CUPPOINTSSHORTAGE1","STRINGS.CONFIG.CONTRACT_ATTITUDE.CUPPOINTSSHORTAGE2"},
+		icon="face_3"
+
+	},
+	[10103]={
+		id=10103,
+		desc="俱乐部资金不足",
+		responseType="ClubMoneyShortage",
+		conversation={"STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBMONEYSHORTAGE1","STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBMONEYSHORTAGE2","STRINGS.CONFIG.CONTRACT_ATTITUDE.CLUBMONEYSHORTAGE3"},
+		icon="face_3"
+
+	}
+}
+
+CfgTransferCupPoints={
+	[3.8]={
+		star=3.8,
+		paramB=100,
+		paramA=10
+
+	},
+	[2.8]={
+		star=2.8,
+		paramB=50,
+		paramA=5
+
+	},
+	[1]={
+		star=1,
+		paramB=12,
+		paramA=2
+
+	}
+}
+
+

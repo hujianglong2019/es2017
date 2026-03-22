@@ -1,0 +1,1554 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e29a536e452cc4eb568d103abb9d76, type: 3}
+  m_Name: "NPC_26_\u5973\u4E3B\u64AD"
+  m_EditorClassIdentifier: 
+  ID: 26
+  _summary: "\u5973\u4E3B\u64AD-9826"
+  _roleData: {fileID: 11400000, guid: e11f49139a5bc0744a4316c4dd3e34c4, type: 2}
+  _hideInScene: 0
+  _relationTag: STRINGS.CAREER.ROLES.LIVE_STREAMER_GIRL.RELATION_NAME
+  _relationMax: 4
+  _relationTalent:
+  - _level: 1
+    _talent: {fileID: 11400000, guid: 19852b10312b880449b7ad0ca0660652, type: 2}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 2
+    _talent: {fileID: 0}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 81
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 2
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 3
+    _talent: {fileID: 11400000, guid: dce9834f91f0c2641ae5d0ccb914fed2, type: 2}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 0
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 4
+    _talent: {fileID: 0}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 22
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 5
+    _talent: {fileID: 11400000, guid: 77672bf6749290e4b85cb13905df0a9f, type: 2}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 6
+    _talent: {fileID: 0}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 71
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 2
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 7
+    _talent: {fileID: 11400000, guid: 252d6262db65752459e546cd7139c5e6, type: 2}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 8
+    _talent: {fileID: 0}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 81
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 2
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 9
+    _talent: {fileID: 0}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 71
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 2
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  - _level: 10
+    _talent: {fileID: 11400000, guid: 732fd880e0a3a4740a27fb80bd9c364d, type: 2}
+    _item:
+      _type: 0
+      _summary: 
+      _showDialog: 0
+      _item:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _openSceneID: 0
+      _npcGetItem: 0
+      _npcItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _teamItem:
+        _type: 0
+        _npc: 0
+        _relationEffect: 0
+        _npcRelationLevel: 0
+        _relationLevelEffect: 0
+        _item: 0
+        _skill:
+          _isCommon: 0
+          _hero: 1
+          _level: 1
+          _skillBase: {fileID: 0}
+          _skillEffect: {fileID: 0}
+          _character: 1
+        _effect: {fileID: 0}
+        _skillType: 3
+        _skillCommon: 0
+        _skillLevel: 2
+        _understand:
+          _isCommon: 0
+          _character: 1
+          _hero: 1
+        _talent: {fileID: 0}
+        _battleAbility: 0
+        _characterAbility: 0
+        _buff:
+          _timeType: 0
+          _time: 1
+          _type: 0
+          _ability: 4
+          _param: 0
+        _practiceTeam: {fileID: 0}
+        _trainPlan: {fileID: 0}
+        _fansRandom: 0
+        _addSNSNotice: 0
+        _SNSNoticeText: 
+        _useLocalVariable: 0
+        _localVariable: 
+        _itemCount: 1
+      _scene: 0
+      _sceneEffect: 0
+      _dialog: {fileID: 0}
+      _phoneNpcID: 0
+      _phoneDialog: {fileID: 0}
+      _trainDialog: {fileID: 0}
+      _trainAddHeroUnderstand: 0
+      _team: {fileID: 0}
+      _showTeam: {fileID: 0}
+      _practiceTeam: {fileID: 0}
+      _loseEndDialogue: {fileID: 0}
+      _bo: 3
+      _practiceOnce: 0
+      _store: 
+      _forceRefresh: 0
+      _npcRelation: 0
+      _ladderGoal: {fileID: 0}
+  _appointmentDialog: {fileID: 11400000, guid: 3ccd3dd64f62fed43a3bdf4a6f2d3f80, type: 2}
+  _activities:
+  - _summery: npc story 5.25
+    _conditions:
+    - _type: 102
+      _relationNPC: 0
+      _relationValueNPC: 0
+      _requiredTime: 
+      _requiredDate:
+        _year: 2018
+        _month: 5
+        _day: 25
+      _requiredWeekday: 1
+      _requiredWeekdayList: 
+      _requiredInDayIndex: 1
+      _requiredNpcID: 1
+      _gameAbility: 3
+      _characterAbilityLevel: 0
+      _characterAbilityValue: 0
+      _moenyShortageDialog: 0
+      _quantity: 0
+    _dialog: {fileID: 11400000, guid: 58dfbdb8554b7544f89e642870eb087e, type: 2}
+    _repeatList:
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 14
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 14
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+    - _details:
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0
+      - _scene: 0
+        _position:
+          x: 0
+          y: 0

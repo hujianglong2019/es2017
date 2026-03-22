@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_Story_10_Ask
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-5015.0,"y":-5057.0},"zoomFactor":0.9523149,"nodes":[{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1001"},"_position":{"x":5597.0,"y":5103.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1002"},"_position":{"x":5631.0,"y":5183.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1003"},"_position":{"x":5620.0,"y":5269.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"6"},{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1004"},"_position":{"x":5635.0,"y":5349.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"8"},{"availableChoices":[{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1005"}},{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1006"}}],"_position":{"x":5696.0,"y":5430.0},"$type":"NodeCanvas.DialogueTrees.MultipleChoiceNode","$id":"10"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1007"},"_position":{"x":5596.0,"y":5579.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"16"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1009"},"_position":{"x":5536.0,"y":5766.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"18"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1010"},"_position":{"x":5585.0,"y":5851.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"20"},{"_action":{"_dialog":1,"$type":"NodeCanvas.Tasks.Actions.DialogStart"},"_position":{"x":5595.0,"y":5919.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"22"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1008"},"_position":{"x":5835.0,"y":5577.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"24"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"24"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"18"},"_targetNode":{"$ref":"20"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"20"},"_targetNode":{"$ref":"22"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: c7435902e479a7343a4ae64b36f5cb1d, type: 2}
+  _deserializationFailed: 0
+  _actorParameters: []

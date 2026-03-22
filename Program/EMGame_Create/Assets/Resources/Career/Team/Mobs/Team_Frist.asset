@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c835a621353186f44b5de0d9e656a4df, type: 3}
+  m_Name: Team_Frist
+  m_EditorClassIdentifier: 
+  ID: 100
+  _name: STRINGS.CAREER.ENEMYTEAM.MOBS.TEAM_FRIST.TEAMNAME
+  _title: 
+  _imageIcon: {fileID: 21300000, guid: 665103120ad56534889d05fc1c651f70, type: 3}
+  _members:
+  - {fileID: 11400000, guid: 9e5a7a1d80ab2794d950b27e22fbd9cc, type: 2}
+  - {fileID: 11400000, guid: 81cc93c8686af52469626428d876b9f5, type: 2}
+  - {fileID: 11400000, guid: 25aedd27a4a76274a855d627238a7fd6, type: 2}
+  - {fileID: 11400000, guid: 91b854b264c48fe439da4104c94ac55e, type: 2}
+  - {fileID: 11400000, guid: 352ae236445fd54439032c287fc4af3c, type: 2}
+  _rewards: []

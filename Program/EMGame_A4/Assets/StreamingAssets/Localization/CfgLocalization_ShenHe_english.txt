@@ -1,0 +1,3696 @@
+Average
+Best
+{0:S} stars
+{0:S} stars / {1:S} stars
+Click here to learn more.\n\nThe level of knowledge in different areas affects the type of player the analyst can find.\n\nLow:  Usually found the current ability is better, but the future potential is poor player, can participate in the current league immediately.\n\nMiddle: Usually found the player who usually finds a balance between current capabilities and future potential.\n\nHigh: Usually found that players with poor current abilities but with high potential in the future need to be trained for a period of time.
+Usually found the current ability is better, but the future potential is poor player, can participate in the current league immediately.
+Usually found the player who usually finds a balance between current capabilities and future potential.
+Usually found that players with poor current abilities but with high potential in the future need to be trained for a period of time.
+Skill Research
+Konwledge Research
+Consume
+Hero Select
+Need select a hero.
+Hero's knowledge not enough.
+Hero's knowledge can be researched.
+Through the research of {0:D} days, we have successfully get a hero's skill, that will playing a role in the game.
+Through the research of {0:D} days, we have successfully get a hero's knowledge, that can be used in research new hero's skill.
+The hero's knowledge is been researched.
+Get new hero knowledge.
+Hero's skill leveled up.
+The hero has new skill, and only his own team knows the effect of this skill. Other teams cannot accurately judge the hero's proficiency, which will affect their BP decision.
+You must have found that the hero's proficiency plays an important role in winning the game,so let me explain briefly how to improve the hero's proficiency.\n\nThe hero's proficiency is mainly determined by the skill of the hero. For examples:
+The hero's skill is researched with the hero's knowledge. High level skills require high level hero's knowledge. Examples:
+The hero's knowledge can be get through the competition, the training of other teams, or the diplomatic negotiations.
+With enough hero's knowledge, click <sprite=\"icon_skill\" name=\"icon_skill\"> to open the skill interface and research skill.
+The skill research will take a different time, and when the skill research is successful, the result will be notified by email.
+Flexible use of hero skills will definitely help you win more games!
+Detail Guidance
+Click on to check how to improve the hero's proficiency.
+How to improve the hero's proficiency
+How to find a player
+Player Advise
+Staff Advise
+Club Advise
+Breakthroughing
+Map Proficiency
+Map Depth
+Map Proficiency Level
+Best Level
+Average Level
+Knowlegde
+Skill
+Forget Skill
+Map Skill
+Map Skill Research
+Map Knowlegde
+Skill Knowlegde
+Forget Skill
+Select Player
+Select Map Knowlegde
+Select Skill Knowlegde
+Select Map Skill
+Select All
+Forget
+Map Skill Research
+Select Player
+Select Map Knowlegde
+Select Map Skill To Research
+Need Skill Knowlegdes
+Select Coach
+Summary
+Start Research
+No map's knowledge,can't start research new map's skll.
+No map's knowledge.
+No skill's knowledge.
+No map's skill.
+Action Setp Info
+Move to the target position
+and aim to the target position
+and throw flashbang to the target position
+and throw smoke to the target position
+and throw grenade to the target position
+Edit Action Setp
+Ticks
+Beginner 
+Sliver
+Gold
+Master
+Legendary
+GlobalElite
+Map skill is been researched.
+Map knowledge is been researched.
+Through the research of {0:D} days, we have successfully get a map skill, that will playing a role in the game.
+Through the research of {0:D} days, we have successfully get a map knowledge, that can be used in research new map skill.
+Get new map skill.
+Map proficiency is level up.
+Skill knowledges been consumed.
+Get new map knowledgeFps.
+Map knowledges been consumed.
+The player's map skills have reached the upper limit,click the \"confrim\" to forget some skill frist,or click the \"cancel\" to give up this skill
+The player's map knowledge have reached the upper limit,click the \"confrim\" to forget some map knowledge frist,or click the \"cancel\" to give up this map knowledge
+Map Knowledge Research
+Player Select
+Map Select
+Map Knowledge Select
+Need Map Knowledge
+Start Research
+The number of tactics has reached the upper limit, please delete some tactics first.
+Are you sure to delete this tactic?
+Restore
+Save successly,you can click \" confirm \" to exit the tactical editor.
+Are you sure to restore this tactic?
+Are you sure to exit the tactical editor?
+Tactic Proficiency
+Tactic Win Rate
+Tactic Total Used
+Active
+Used In Pistol Round
+Used In Eco Round
+Used In ForceBuy Round
+Used In FullBuy Round
+Ban Map
+Pick Map
+Map B&P is done,you can start game when you ready.
+Please ban map
+Please pick map
+The opponent is baning the map.
+The opponent is picking the map.
+The match map is being selected at random.
+Left time
+Match Map
+Pick
+Ban
+You must have found that the hero's proficiency plays an important role in winning the game.
+The hero's proficiency is mainly determined by the skill of the hero.
+Next, I'll show you how to research the hero's skill.
+Click the \"skill\" button to enter the skill interface.
+The skill interface can be used to check and manage the skills and knowledges of heroes, as well as the skills and the knowledges research operations.
+Here is a list of ongoing research.
+Click here for the skill research.
+First, choose a player to research skill.
+Then select a hero to research skill.
+And then there is the use of knowledge.
+Don't forget to assign a coach.
+Finally click the ok button to start the research!
+A higher level hero's skill will bring higher level hero's proficiency, which will help the players win in the match. Remember to arrange the skill research regularly.
+Strong players are the key to winning the game, and analysts can help us find young people who want to be professional.
+Click \n\n to arrange the analyst to find the young players.
+The analyst's knowledge of the league determines what kind of player they can get. Examples:
+But for the same league level, there are different levels of knowledge. Examples:
+Some player have better current ablility, and some player have better future potential. Further scouting will help you make decision.
+When we don't know enough about a player, \n\nClick\n\n can arrange the analyst to scout the player.
+Can find players who are fit for the challenger league.
+Can find players who are fit for the super league.
+Last Training
+There is nothing to gain from this training. Please check the training foucs of the cooperative club.
+Are you sure you want to give away?
+This gift does not improve the relationship value, only the resources that the other party is interested in will bring about the improvement of the relationship value.
+Improved the value of the relationship with the {0:S} club by giving away successfully.
+Game {0:S}
+It looks like you don't have enough resource to finish the deal.
+Team Require
+Warning: Anger is a relationship which can not pull back.
+Warning: If you can't deal with the unsatisfaction between the players, it may cause anger between them. 
+Hint: If you sell the player, you may make other players unsatisfied, even lead to anger. Hire a better player or achieve good result in cups may reduce their unsatisfaction.
+Can only check the detail of the morale in your own team.
+Ingore
+Public Relation
+Refuse
+Full Auto
+Custom Auto
+BP Setting
+Current Morale
+Current Morale Value
+Fixed Effect
+Recent Change
+Ban Order
+Pick Order
+Morale of {0:S}
+Club favorability
+Fans favorability
+Media favorability
+Morale of the whole team
+Endurance of {0:S}
+Emotion of {0:S}
+Stop training of {0:S} 
+Stop training of {0:S} and recover endurance
+Followers of the whole team ADD
+Followers of the whole team REDUCE
+Training effect changes to {0:S} times
+Player complain that training is too tiring
+Player forced you to stop the training
+Player wants to increase the intensity of the training
+Player wants more crazy trainings
+Player wants to relax in the night club
+Player conflict with other people in the nightclub
+Player's emotional life was exposed by media
+Player update a new series of selfies
+Player brag a lot before the match to cheer up
+Player talk a lot of nonsense before the match which caused a siege by media
+Due to the current training arrangement, {0:S} feels really tired about it. He asks for stop the ongoing training and immediately ask for your advice.
+Because of personal reason.{0:S} does not want to continue this training. He had already interrupted the training by himslef!
+{0:S} indicates that he can invest more effort in this training, which is expected to produce a more than expected training effect!
+{0:S} thinks he can absolutely do the best in the current training, hope can let him take more effort in the training.
+{0:S} ask for getting relaxed in the new nightclub, he thinks it can inspire him.
+Last night,{0:S} secretly went to the nearby nightclub.He conflicted with many people when he was drunk. Some related videos have been spread online and caused some bad effects!
+Recently, information about {0:S}'s relationship problem is spreading online.{0:S} tells you there is a lot of fake aggressive information,wants the club help him clean some bad reputation.
+As the fashion insider in the club,{0:S} just sent a series of selfies online and got good reuptation.
+{0:S} leave messages on the Internet, saying they will easily win tomorrow's victory! Teammates are encouraged!
+{0:S} leave messages on the Internet, saying they will easily win tomorrow's victory! But his teammates and netizens didn't agree with him. Their thought he was too arrogant!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+No Ambition
+Normal Mind 
+Diligent
+Training Master
+Frigaround, not focused on special training.
+To treat as a job, work not really hard in the special traning.
+Have a strong desire to achieve something in career.
+Be good at training, has specticular effect in special training.
+NightClub Guest
+A man who lingers on NightClub.
+A Notorious Womanizer
+Sometimes have ridiculous fact in the relationships.
+Fashion Insider
+The player likes to selfie and chasing the trend.
+Bragger Of The Cup
+The player likes to talk a lot before the match. If there is more than one in your team, it may bring active influence.
+none
+none
+none
+none
+none
+none
+none
+none
+none
+none
+0123456789ABCDEFGHIJKLMNOPQRRSTUVWXYZabcdefghijklmnopqrstuvwxyz$%&'()*+,-.:;[{<=]}>^~?_·
+Аа Бб Вв Гг Дд Ее Ёё Жж Зз Ии Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Фф Хх Цц Чч Шш Щщ Ъъ Ыы Ьь Ээ Юю Яя
+Load Previously Game
+Continue
+New Game
+Save Game
+Load Game
+Settings
+Exit
+Calendar
+Sunday
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Pause
+Load
+Cancel
+Delete
+Save
+Confirm
+Yes
+Delete File
+No File Selected
+Game
+Video
+Audio
+Language
+Currency
+Auto Save
+Tutorial
+Every Day
+Every Week
+Every Two Week
+Every Month
+Every Year
+Resolution
+Graphic Quality
+Display Mode
+Full Screen
+Windowed
+Master Volume
+Music Volume
+SoundFX Volume
+Low
+Mid
+High
+USD
+CNY
+EUR
+GBP
+File Size
+Date Created
+Date Modified
+Resume
+Save Game As
+Exit To Start Screen
+Create Your Club
+Team
+Pre-Match
+Overview
+Tactics
+Map
+Media
+Media Prediction
+Past Recored
+Key Player
+Date of Establishment
+Nation
+Nationality
+Followers
+Rank Credits
+Player
+Number
+Recruit
+Facility
+Current Level
+Position
+Condition
+Club Facility
+In Use
+Use
+Level
+Region
+Reputation
+World Rank
+Year Founded
+Club Name
+Nick Name
+Continent
+Club Emblem
+Random
+Shape
+Texture
+Color1
+Color2
+Icon
+Icon Color
+Start Play
+Focus Game
+Poor
+Normal
+Rich
+Main Focus
+Minor Focus
+Arrange
+ID
+Name
+Age
+Value
+Style
+League
+Attributes
+Potential
+Club
+Email
+Email Content
+Latest Week
+Latest Month
+Latest Year
+Player Market
+Transfer Center
+Transfer History
+In History
+Out History
+Date
+From
+To
+Reset
+Conditions
+Search
+Find {0:D} players in total
+Follow
+And
+Or
+Contract Status
+Is Atleast
+Is Atmost
+Is Between
+Out of the range of 
+Is
+Is Not
+Contains
+Starts With
+Ends With
+No Limits
+Free Players
+Listed
+Contracted Players
+Only Show Followed Player
+First Team
+Bench
+Salary per month {0:S}\nEnds in {1:S}
+Player Contract
+Transfer Contract
+Transfer Status
+Ability
+Physical
+Mentality
+Spirit
+Technical
+Teamwork
+Negotiate
+Negotiate Contract
+Negotiate Transfer
+Listed Price
+Salary
+Bidding Clubs
+Immediately
+End Of Season
+Active Transfers
+All
+In
+Out
+Detail
+Finalize Deal
+Reject
+Renew Contract
+Season
+Contract
+Contract Length
+Contract Parties
+Penalty
+Contract Cost
+Player Listed
+Transfer Date
+Close Deal
+Transfer Player
+All Transaction
+Adjust each part on the pie chart to change budget distribution to run the club finance smoothly.
+Create Team
+Next Match(Relegation Game)
+Next Match(Promotion Game)
+Next Match
+Current League
+League Rank
+Cups
+Friendly Match
+Cup Sign Up
+Arrange Friendly
+Team World Rank
+Rank
+Instruction
+Gank
+Protect
+Push Tower
+Defend Tower
+Occasionally
+Normal
+Often
+Always
+Player Info
+Aggressive
+Defensive
+Normal
+Official
+All
+Favourites
+Email Type
+No Message
+Sponsor
+Transfer Window
+Must Respond
+{0:S} competition register
+SponsorMoney Per Season
+Contract Season
+League Promotion Bonus
+Sponsorship cooperation
+Investment
+Product Endorsement
+Income return
+The degree of exclusion of fans
+Return cycle
+Endorsement Days
+Investment Days
+ Weeks
+Player mental consumption
+Choose player of the Endorsement
+Little
+Few
+Very high
+The results of this promotion
+Audience
+Treadmill
+Product Investment&Endorsement Result
+Finish
+Match Detail
+Player Attribute
+Detail Level
+Event Type
+Default
+Detailed
+Very Detailed
+get {0:S} level cup top {1:D} 
+Cup Times
+League sponsorship
+If you do not take the initiative to choose the league sponsorship within three days, the system will automatically choose a sponsor for you.
+Please wait for the first day of next month to refresh.
+Adjust
+Running Match …
+Funds
+Events
+Terrorist
+Counter Terrorist
+Win
+used tactic
+installed C4 at
+picked up
+with
+ATTRIBUTES
+Training Plan
+Competition Result
+Competition Center
+Teams Count
+Prize Pool
+After Competition
+Club Exp Add
+New Fans
+Promoted
+Relegated
+Season Stars
+Best 5 of the season
+Recent Performance
+Forecast starting lineup
+Good at tactics
+Pre-competition analysis
+(Promotion Game)Pre-competition analysis
+(Relegation Game)Pre-competition analysis
+player {0:S} is in poor condition
+Temporarily adjusted
+Adjust Training
+Player Instruction
+Tactic Manager
+Proficiency
+Active
+Inactive
+Player Property
+Tempo
+Force Buy
+Clutch
+Very Fast
+Fast
+Slow
+Very Slow
+Never
+Occasionally
+Sometimes
+Often
+Always
+Very Conserved
+Conserved
+Balance
+Aggressive
+Very Aggressive
+Hold
+Mix
+Roaming
+Weapon
+Rifle
+AWP
+Assist
+Duty
+Kill
+Recon
+Stall
+Defensive
+Aggressive
+Fire Style
+Bursting 
+Spraying
+Push Style
+Rapid
+Medium
+Cautious
+Area
+AWP Hit Rate
+Crit Kill Rate
+Average Damage
+Team Created
+If not satisfied with the players,next week will remain,A new list of players will be available next week.
+Remain Next Week
+Whether to continue to be prompted next week?
+Club Level Up!
+Cheak and Using
+The player you choose to register less than 5, please re-pick
+The number of players you choose to register is not up to the maximum,Whether to register only selected people?
+{0:S} Competition Register
+League Detail
+Match Vedio
+Match Detail
+Player Selection
+Auto Pick
+Money
+Content
+Purpose
+Your teamMember {0:S} retired.
+Cost <color=red>Transaction Fee: {0:S}</color> & <color=red>Transfer Fee: {1:S}</color> To Sign This Player?
+Saving…
+Cost <color=red>{0:S}</color> To Renewal This Player?
+Empty
+come
+to
+price
+Sponsership bonus-{0:S} promotion
+Invalid File
+Today
+Current Fund
+Total
+You can`t create another team now.
+Create the second team need：\n1 The season is in transit\n2 The club facility level reaches level 3
+Unlock Requirements
+Club Level
+Cost
+no match now
+{0:D} seasons
+Tradable
+Traded
+Totle fans num
+Loading Match
+{0:D} days ago
+Seasons
+Contract extended to
+NoRegister Member Couldn't Play Regulation Game!
+No Register
+ days
+Unlock new facility
+Cost time
+Cost money
+Upgrade to level
+Not build
+Not available
+Running
+Building
+Upgrading
+Upgrade base
+To upgrade base, you must build all available facility.
+Financial Statements Report
+Capital season start
+Profit/loss
+Current capital
+Expenditure
+Upgrade
+Build
+Only one facility can be built or upgraded at the same time.
+Information
+Facility name
+State
+ day
+Effect
+To build this facility, you must upgrade your base to level {0:S}.
+Maintenance fee bill
+Confirmed
+Two Opposing
+Facility upgrade complete
+Facility construction complete
+Base
+Injury list
+Add Money
+No injuries.
+Speed up
+Injury
+Recovery time
+Style
+Overall
+Must build the facility health center!
+Treat
+Treated
+Endorsement
+This publicity program
+Platform selection
+Propaganda cycle
+Propaganda intensity
+There is no propaganda plan
+Platform
+Publicity progress
+Must build the facility media room!
+Settling
+No avaliable endorsement
+Avaliable traning plan
+Income
+∞
+Sponsoring
+EndorseProduct
+TransferIncome
+GameRevenue
+TournamentBonus
+Others
+PlayerWages
+MaintenanceCosts
+ConstructionCosts
+TransferExpenses
+MediaCosts
+Others
+Salary terms
+Bonus terms
+Sign on fee
+Win a match
+Season champion
+Offer
+ManagerMode
+NetWorkMode
+ChallengeMode
+Back
+Offer permitted
+Offer refused
+{0:S} permitted your offer.
+{0:S} resused your offer.
+The player is restricted in trading
+The player is already in your team
+Team is already full
+It has been offered today
+League level does not match
+Other
+Member has no interest to negotiate
+The salary terms are not certain
+{0:S} accepted the offer.
+{0:S} refused the offer.
+Negotiating with {0:S}
+Fail to fulfill the offer
+Transaction failed
+Transfer window closed
+Free Market
+Retired
+Will retire
+Team needs at least 5 players
+The player who has just traded cannot be able to sell for a short time
+Match bonus
+Season bonus
+Start date
+End date
+Contract detail
+The player has been selected!
+Investment&Endorsement Result
+Quick Save
+Locked
+Underfunded
+Time Format
+dd/mm/yyyy
+mm/dd/yyyy
+coming soon 
+Edit
+Player Edit
+First name
+Last name
+This promotion costs
+Team Edit
+Figure
+Cancel Listing
+Cancel {0:S} listing?
+Promotion match results
+Relegation match results
+Months
+Training time
+Training expenses
+Cancel training
+Cancellation of training will not return funds, are you sure to cancel the training?
+This training costs
+No training
+Verson
+On
+Off
+TeamManager
+TacticSetting
+Cloud Save
+The cloud saves space will not be able to synchronize the latest archive, please delete the old archive in time.
+Local Save
+Not renewed
+gived
+to
+Knife Fight
+Knife fight will start
+Knife fight started
+Opponent won the knife fight and choosed
+You win the knife fight. Now choose your side
+Tactic Select
+Buy Tendency In Next Round
+Buy Tendency
+Auto
+ECO
+Quasi-buy
+ForceBuy
+FullBuy
+Custom
+Buy the weapons according to the situation
+Save money for next round
+If the next round can full buy, Quasi-buy
+Try to buy as much as possible
+Buy the best weapon with armor and utility
+Custom purchase for players
+Position Setting
+Tactic Pause
+The tactic pause will be executed before the start of the next round
+Choose at least one tactic!
+Tactic Pause Called
+Tactic Options
+Only execute in next round
+Clear All
+{0:S} money total : {1:S}, spent : {2:S}, avaliable : {3:S} 
+Sniper Rifle
+Rifle
+SMG
+Pistol
+LMG
+Shot Gun
+Gear
+Grenade
+Inventory
+Store
+Weapons allocation and purchase
+The weapons in this round
+All the weapons of the team is here.If you need to allocation  weapons, can drag the weapon to the player's equipment item (except armor).
+Primary Weapons
+Secondary Weapons
+Utility
+Will reset all purchases and assignments to the initial state, are you sure want to continue?
+{0:S} not equipped with any weapons, please ensure that all players are equipped with weapons
+WARNING
+Instruction Setting
+TP Health
+Executor
+Execution start time
+Tactical in execution
+Subsequent instructions starting time must be later than the previous instruction time
+Subsequent instructions starting time must be later than the previous instruction time, please check your setting.
+After {0:S} you can adjust again
+Please drag the same number of champions into the empty box
+Blue team's turn to ban
+Red team's turn to ban
+Blue team's turn to pick
+Red team's turn to pick
+Choose a hero for each player
+Create a sequence
+Tactic Sequence
+Player & Champion
+Create
+Ban&Pick Setting
+Manual
+Automatic
+Champion Banned Order
+All Champions
+Pass
+You might cannot pay members' salary & bonus !
+Champion Selected Order
+Click on the flashing hero avatar box and select heros
+Close
+Output to heros
+Totle damage suffered
+Statistical
+Reports
+Records
+Economic
+Blue side in {0:S} minutes, leading the red side {1:D} economy
+Red side in {0:S} minutes, leading the blue side {1:D} economy
+Hero attribute
+Dragons
+Attack
+Appeal to cup sponsors
+Cup sponsorship
+Sponsorship request
+Tournament Level you are looking for
+CITY
+REGIONAL
+INTERCONTINENTAL
+WORLD
+Appeal to league sponsors
+Select Cup Sponser
+Requirement
+Bonus each time
+Decided by the team's past Cup results
+Decided by the league's past League results
+Change Of Fans Number
+Financial Settlement
+Sender
+Li.Xiao
+Club Secretary
+{0:S} Lose To {1:S} Team
+{0:S} Win Against {1:S} Team 
+Match Data Lost!
+Replay
+Statistics
+Match Result
+Time
+Score
+Result
+Points
+Final Result
+Amateur League
+Challenger League
+Major League
+Super League
+Champion
+Runner-up
+Third
+Semi-final
+Eight
+Sixteen
+Entry
+{0:S} Champion
+{0:S} Runner-up
+{0:S} Third
+{0:S} Semi-final
+CITY
+REGIONAL
+INTERCONTINENTAL
+WORLD
+Cup
+Championship Journey
+Optimal
+Recent
+Aggregate
+At least tick one type
+Level
+Rank
+Prize
+Level
+Prize
+Challenge
+Popularity
+Cup sign up
+Teams
+Avaliable Cups
+Sixteenth-finals
+Eighth-finals 
+Quarter-finals
+Semi-finals
+The Final
+Champion
+TBD
+{0:S} Offical
+{0:S} finished
+The place in this Tournament
+Best five in this Tournament
+Sure to finish cups signing up ?
+{0:S} starts
+The tournament starts
+The tournament finished
+Media Reports
+Format
+To be promoted
+Eliminated
+To be eliminated
+Sure to finish cups signing up without any operation?
+Group A
+Group B
+Group C
+Group D
+Group E
+Group F
+Group G
+Group H
+Group I
+Group J
+Round {0:S}
+Lower Bracket Round 1
+Lower Bracket Round 2
+Lower Bracket Round 3
+Lower Bracket Round 4
+Lower Bracket Round 5
+Lower Bracket Round 6
+Lower Bracket Round 7
+Cup Sponsor Select
+No Avaliable Cup Sponsor
+Record
+The sponsorship chosen is between the first match in the tournament. Can not be chosen in the tournament.
+Summary of {0:S}
+{0:S} Notification
+There are some available cups this month. Please choose what you want to join.
+Format Rule
+Qualifier
+No Qualifier
+CITY
+REGIONAL
+INTERCONTINENTAL
+WORLD
+Competition
+Home
+Schedule
+Stat
+About
+League Table
+POS
+TEAM
+W
+D
+L
+PTS
+WPCT
+Introduction
+Format
+Past Winners
+Past Awards
+Personal Stats
+Team Stats
+Ratings
+Kills
+Assists
+Deaths
+Win Ratio
+Round {0:D}
+Regular Stage
+Group Stage
+Elimination Stage
+Relegation Stage
+Promotion Stage
+Schedule
+1st stage
+2nd stage
+Playoffs stage
+Group stage
+Hurricane Cup
+The Pioneer Cup
+Singapore Open Tournament
+Cruise Challenge Cup
+Single plank bridge Cup
+The Crescent Cup
+The London Major
+Ferris Wheel Cup
+Charging Cup
+Golden Mouse Master 
+Castle Challenge Cup
+The Bee Cup
+The Sword Cup
+Sydney Open Tournament
+Star Master
+The Shark Cup
+Knight Cup
+Shanghai Major
+Food Cup
+Wine Cup
+Golden Keyboard Master 
+Rose Challenge
+Glory Cup
+Circus Cup
+Madrid Major
+Metro Cup
+Internet Cafes Cup
+Washington Open Tournament
+Chivalry Challenge
+The flying Cup
+Rush Cup
+Tokyo Open Tournament
+StarSeries Master
+Beauty Cup
+Lightning Cup
+New York Major
+Mid-Season Championship
+Global Champion League
+shortname1
+shortname2
+shortname3
+shortname4
+shortname5
+shortname6
+shortname7
+shortname8
+shortname9
+shortname10
+shortname11
+shortname12
+shortname13
+shortname14
+shortname15
+shortname16
+shortname17
+shortname18
+shortname19
+shortname20
+shortname21
+shortname22
+shortname23
+shortname24
+shortname25
+shortname26
+shortname27
+shortname28
+shortname29
+shortname30
+shortname31
+shortname32
+shortname33
+shortname34
+shortname35
+shortname36
+shortname37
+shortname38
+desc1
+desc2
+desc3
+desc4
+desc5
+desc6
+desc7
+desc8
+desc9
+desc10
+desc11
+desc12
+desc13
+desc14
+desc15
+desc16
+desc17
+desc18
+desc19
+desc20
+desc21
+desc22
+desc23
+desc24
+desc25
+desc26
+desc27
+desc28
+desc29
+desc30
+desc31
+desc32
+desc33
+desc34
+desc35
+desc36
+desc37
+desc38
+Four teams play in single round robin format BO1\n
+Four teams play in single-elimination bracket format BO1\n
+Eight teams play in single round robin format BO1\n
+Eight teams play in single-elimination bracket format BO1\n
+Eight teams play in single-elimination bracket format\n The first round is BO1. Other round are BO3.\n
+<b>Group stage：</b>\n Tow groups with four teams in each\n  A single round robin format Bo1\n Top two from each group move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo3 matches\n
+<b>Group stage：</b>\n Four groups with four teams in each\n  A single round robin format Bo1\n Top two from each group move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo3 matches\n
+<b>Group stage：</b>\n Tow groups with eight teams in each\n  A single round robin format Bo1\n Top four from each group move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo3 matches\n
+<b>Group stage：</b>\n One group with ten teams in each\n  A single round robin format Bo1\n Top four move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo5 matches\n
+<b>Group stage：</b>\n Four group with four teams in each\n  two round robin format Bo1\n Top tow move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo5 matches\n
+<sprite=\"cirle2\" name=\"cirle2\" color=\"#F0CE65\"> Sign up through the cup invitation email monthly
+<sprite=\"cirle2\" name=\"cirle2\" color=\"#F0CE65\"> Top 2 teams in each Super League Area will be directly invited
+<sprite=\"cirle2\" name=\"cirle2\" color=\"#F0CE65\"> Top 3 teams in each Super League Area will be directly invited
+London Super Champion Cup
+Shanghai Super Champion Cup
+Madrid Super Champion Cup
+New York Super Champion Cup
+<sprite=\"cirle2\" name=\"cirle2\" color=\"#F0CE65\"> Top 2 teams in each Super League Area will be directly invited
+<sprite=\"cirle2\" name=\"cirle2\" color=\"#F0CE65\"> Top 4 teams in each Super League Area will be directly invited
+<b>Group stage：</b>\n One group with eight teams in each\n  A single round robin format Bo1\n Top four move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo5 matches\n
+<b>Group stage：</b>\n Four group with four teams in each\n  two round robin format Bo1\n Top tow move on to the playoffs\n  <b>Playoffs：</b>\n Single-Elimination Bracket\n Bo5 matches\n
+Asia Super League FPS
+Europe Super League FPS
+North America and South America Super League FPS
+Africa And Middle East Super League FPS
+Asia Major League FPS
+Europe Major League FPS
+North America and South America Major League FPS
+Africa And Middle East Major League FPS
+Asia Challenger League FPS
+Europe Challenger League FPS
+North America and South America Challenger League FPS
+Africa And Middle East Challenger League FPS
+Asia Amateur League FPS
+Europe Amateur League FPS
+North America and South America Amateur League FPS
+Africa And Middle East Amateur League FPS
+China Super League MOBA
+Korea Super League MOBA
+Europe Super League MOBA
+North America Super League MOBA
+Wild Card Super League MOBA
+China Major League MOBA
+Korea Major League MOBA
+Europe Major League MOBA
+North America Major League MOBA
+Wild Card Major League MOBA
+China Challenger League MOBA
+Korea Challenger League MOBA
+Europe Challenger League MOBA
+North America Challenger League MOBA
+Wild Card Challenger League MOBA
+China Amateur League MOBA
+Korea Amateur League MOBA
+Europe Amateur League MOBA
+North America Amateur League MOBA
+Wild Card Amateur League MOBA
+Total 12 teams,Season duration 4 months, 2 seasons per year\n Winning Credits   3\nDraw Credit   1\nNumber of matches   22(double round-robin)\nPrize   1st place-{0:S}, 2nd place-{1:S}, 3rd place-{2:S}\nPromotion\n    1st team will be promoted into the higher league 1, 2nd will be qualified for the promotion match\nRelegation\n   Bottom team relegated to lower league, second to last will play the relegation match\nTransfer Window   2 windows per year, 1 month each
+Two seasons each year, namely the Spring Season and the Summer Season. At the end of the season, the top teams will be qualified for promotion match deciding whether to be promoted into the higher league. The bottom teams will participate in the relegation match to determine whether to stay in the current league.
+Are you sure you want to delete the file \"{0:S}\" ?
+You have not selected any files for deletion.\n Please select a file.
+Are you sure you want to cancel the setting? 
+Are you sure you want to exit the game? 
+Replace Existing File
+The file \"{0:S}\" already exists.\nAre you sure that you want to replace it?
+No more than 20 letters or 10 chinese characters
+The number of player is reached the team capacity. Please fire one player first.
+Exit to main menu ?
+Are you sure you want to arrange this friendly match? 
+Are you sure you want to cancel this friendly match? 
+Your gaming dynasty has begun
+In the game, you are able to create your own club, organize your teams, sign your favorite players, train them, set up tactics for them, and take part in all kinds of competitions. Meanwhile, you need to manage constructions and finance to make your club the best in the world. Join us now and start your legend in Esports Club!
+Several friendly competitions are near
+Wish your team have outstanding performance
+Wish you good luck
+Received the new league sponsor
+The following sponsors have sponsored the invitation,Please choose one of the sponsors.
+Signed a sponsorship contract with {0:S},Get {1:S}.
+Sponsorship for the new season, look forward to your team performance
+According to the contract we signed before, this is the sponsorship fee we provided this season, looking forward to your new season performance
+Congratulations on your team success
+Congratulations on your team success,this is league promotion bonus
+{0:S} sponsor promotion bonus
+{0:S} sponsorship fee
+{0:S} sponsor
+We have faith in your team and hope you can do better in this season.
+Cup sponsership reminder
+Congratulations, a new cup sponsor has sent us a cooperation invitation. Please go to the sponsor interface and choose the sponsor of cooperation.
+Sponsership
+Team player retired
+The season is over,{0:S}  has decided to end his career,He said he would miss the time in the club,Wish his future life smooth sailing.
+This season has ended, the following players have officially announced their retirement:
+This season has ended, the following players have officially announced their retirement:
+Player training report
+Your player training is finished, you can go on to the next round of training, the green part is training growth, the red part is the age ability attenuation.\n once the age older than 24, the response of player will generally decline, so as the age increases, the player ablilit will decline.
+The following is the club player's recent changes in the status
+Recent club player capacity report
+{0:S} is about to begin
+{0:S} Prize Money
+Sponsership {0:S} Prize
+The tournament is over
+The tournament is start
+New Player Joined
+Player {0:S} have officially joined your club,he said he would try his best in the new club,let us wait and see.
+New Staff Joined 
+Staff {0:S} have officially joined your club,he said he would try his best in the new club,let us wait and see.
+New Coach Joined 
+Coach {0:S} have officially joined your club,he said he would try his best in the new club,let us wait and see.
+New Observer Joined 
+Observer {0:S} have officially joined your club,he said he would try his best in the new club,let us wait and see.
+Listed player has been traded successfully
+{0:S} has been traded successfully，Hopefully they will have a better performance in the new team
+Staff recruitment results
+After a long time of recruitment, we have obtained information about the following staff. Please select the suitable staff for further negotiation.
+Are you sure you want to end this recruitment?
+End Recruitment
+Recent players trading market
+In recent period of time,{0:S} have {1:S} transactions。
+The player market observation
+According to our observation,the following {0:S} players in the near future have higher trading possibilities.
+Player seeking results
+After a series of searches, I found  {0:S} players had talent with professional potential
+The player investigate report
+This time, the contestants are successfully completed. Here is a list of the contestants. You can choose to see the latest results of the contestants
+The transfer period begins
+The transfer period begin, you can trade your players now.
+contract will be over soon.
+{0:S}'s contract will be over soon.Please complete the renewal in time.
+The player's contract will end tomorrow!
+Player {0:S} contract tomorrow, please complete the renewal in time.
+contract is over.
+{0:S}'s contract is over and leave the team,become a free player.
+We can recruit more {0:S}
+We can recruit more {0: S}!
+{0:S} recruitment channel unlocked
+{0:S} recruitment channel unlocked,you can recruit better {0:S}.
+Coaches can provide training programs and help the players to traning.Take care of the players' lives and maintain the relationships among the players.
+Analysts can help you analyze the data of players and seeking potential players.
+Facilities Maintenance Fee
+You can develop your club by building and upgrading the facilities. Each level of the facility unlocks a different function room. You can make them more effective by upgrading them. Some special options will be available at the higher level. \nPlease do not upgrade your facility too quickly. Each facility spends some money every day for maintenance. Especially the more advanced facilities will spend you more money.
+Players And Staffes Salary Report
+Maintaining a reasonable wage structure can avoid club bankruptcy.
+{0:S} team building succeed
+{0:S} team building failed
+{0:S} team building is over, the relationship between the players is closer than ever.
+{0:S} team building is failure, the relationship between the players is deteriorated.
+Improved
+Nochanged
+Worsen 
+Change of relationship
+Team building
+Organizer
+Participant
+{1:S}'s discontent emtion about {0:S} is eliminated.
+Eliminate
+{1:S} decide to wait and see about {0:S} for a more while.
+Wait-And-See
+{1:S} are now very angry about {0:S} .
+Angry
+Team building had a good effect,the player's morale has increased.
+Team building had a accident,the player's morale has down.
+{0:S} participate the team building too frequently,{0:S}'s morale growth is not obvious.
+Organizer
+Participant
+Before
+After
+A number of commodity manufacturers send you endorsement invitation, you can choose one of the endorsements.
+{0:S} endorsement for the following goods. Phase {1:S}:
+At {0:S} promotion media of {1:S},Result:
+{0:S}what ever,is 2:0,I can do better
+{0:S}Just a friendly match,take it easy
+Sorry, You are in financial crisis.If the debt reaches {0:S}, the game will end. Please fill in the vacancy as soon as possible.
+Financial crisis!
+Tip1:Construction facilities, unlock the surrounding room can bring you income.\nTip2:Reasonable transfer, control players wage.
+You are bankrupt.\n\nReturn to the main menu screen,Choose the previous save or restart the game.
+Game Over!
+The game is over because you have too much debt.
+This Round Result
+This Round Result:{0:S}
+{0:S} showed total domination over {1:S}.
+{0:S} easily defeated {1:S}.
+{0:S} won.
+{0:S} lose.
+{0:S} be easily defeated.
+{0:S} fans devastated after big lose.
+{0:S} now had {1:D} wining streak.
+{0:S} winning streak ends.
+{0:S} showed total domination over {1:S}.
+{0:S} narrowly defeat {1:S}.
+{0:S} won with {2:D}-{3:D}.
+{0:S} lose.
+{0:S} be easily defeated.
+{0:S} fans devastated after big lose.
+{0:S} now had {1:D} wining streak.
+{0:S} winning streak ends.
+In the {0:D} round, the situation was very intense.
+Season Summarize
+{0:S} The season is over
+We have played {0:D} league matches this season,winning {1:D} of them.\n\nThe MVP of this month is {2:S},who's got an average rating of {3:F} out of {4:D} matches.
+Next season will be promote, enter {0:S}
+Next season will be demote, enter {0:S}
+Congratulations to your team for a successful promotion,next season will enter {0:S}
+Unfortunately your team had been demoted, next season will enter {0:S}
+The season has ended,get the league rank{0:S}.
+Season Report
+You doing so so for this season, try harder next season!
+Congratulations on your championship this season! And promotion success!
+Congratulations on your second place in the season!
+Congratulations on your second place in the season!And promotion success!
+Congratulations on your third season of the season!And promotion success!
+Congratulations on your second place in the season!But the promotion failed!
+Congratulations on your third season of the season!But the promotion failed!
+Your team is at the bottom of the league this season, will be demoted!
+Your team is not doing well in the league this season, will be demoted!
+Your league record is bad this season! But avoid relegation!
+And promotion success!
+But the promotion failed!
+And the team demoted!
+Sadly, you are still bottom of the league at the lowest League.
+Congratulations on your winning the Super League
+and ranked last in the Challenger League
+and dominate the Super League
+But Avoid relegation!
+This season, you total played {0:D} games, won {1:D} games, winning percentage is {2:S}.
+{0:S} Per Match
+Start Match
+ThisWeek
+PreviousWeek
+ThisMonth
+Promotion Team
+Relegation Team
+No Promotion Team
+No Relegation Team
+The {0:S} {1:S} is going to start, This tournament will hold between {2:S} and {3:S}. There are {4:S} teams attend.
+{1:S} is going to start,{4:S}teams will play together in this highly competitive tournament between {2:S} and {3:S}！Let‘s  look forward to the new champion together!
+Eye-catching{1:S}is going to start, This is a 
+{1:S} is a tournament
+Appreciate for these medias' attention and report to this tournament
+I expected this tournament a lot.
+I feel the {3:S} can play well, and I wish I can see their wonderful perofrmance in this tournament.
+I think {2:S} performs well recently, and they will not let their fans down.
+{2:S}?Sorry, I think they will have no chance!
+The teams in {0:S} are pretty strong, I think this year's matches will be more fantastic!
+I don't know that {2:S} team will break through the first round.
+{2:S}, They all have a chance to win this tournament.
+Many fans followed this tournament, I believe all the teams will do their best!
+{0:S} is a tournament we all paid attention to!
+If is possible, I hope {0:S} can hold every day!
+{2:S} or {3:S}? I guess one of them will win the champion!
+Recently there are few attracting mathces,
+{3:S} plays well recently, this time may be better for them to get a champion!
+If {2:S} can't defeat {3:S}, they won't win the championship.
+I've heard that the coach of {3:S} has ordered their players must have a good grade this time.
+It is my first time to pay attention to {0:S},mainly because {3:S} also attended this tournament, I like them a lot!
+If {3:S} can prepare well, they can get a good result through it.
+{0:S} ignited the enthusiasm of the audience.Hope the players can all perfom well!
+I still remember {3:S}'s performance last time, which impressed me deeeply.
+Hope {3:S} can solve their own problems,or they can do nothing in this tournament.
+Through the competitive fights from {2:S} to {3:S},{6:S} qualified from all these teams, and won the champion!
+All the matches have ended  in the period {3:S} {0:S},and {6:S}successfully beated all the competitors and becamed the champion with no doubt!
+Exacting {0:S} {1:S} has ended, after Fierce competition, teams all over the world played 
+{1:S}，in {0:S}，on {3:S}，the tournamentended，after defeating {7:S}，{6:S} won this {1:S}champion.As the most competitive, most well-known tournaments! They are our champion!
+These players are counted into the best line-up in this tournament, They use their remarkable control to win the audience's heart. At the same time, their fighting spirit and strong emotions make our hearts touching
+Thanks for the following media's reports and attentions to this tournament
+It is a wonderfull tournament! All the teams performed very well!
+Despite{4:S}didn't win the champion, they also performed wonderfully.
+{2:S} is the strongest indeed, it is 
+{0:S} in this tournament really impressed us. We are long forward to their next performance.
+{2:S}?I think they don't deserve the champion.
+{7:S}'s performance is really unforgattable!
+It is pretty obvious for me that {6:S} will become a fantastic player!
+It is unfortunate for {4:S}, if they can deal with the details, they can win the champion
+It is a really brillant final between{2:S}and{3:S}, remarkable!
+{8:S} plays exact like a model!
+{9:S} shows his dominance is the matches
+{3:S} unfortunately lost,if that is not a mistake, they could win the champion!
+Thanks to {2:S} and {3:S}, they are the models to all the teams.
+Although I looked down on {2:S}， but they proved themselves that they are the best!
+{2:S} used the acutal actions to respond to all the doubts about them
+The final result seems brutal to {3:S},but the esports donesnt't believe tears.
+Unbelieve!{2:S} even had a such great performance!
+{2:S}!{2:S}!{2:S}!
+{0:S} will leave regrets every year,Take care!{4:S}
+I am looking forward
+I am really exacited! It is the day to attend {0:S}
+It is the top priority to our club,{0:S} will start soon, we will put all our effort into it!
+This is {0:S}!Only attending will make us exacited!
+It is our only first time to attend {0:S}.
+I feel a little nervous to attend {0:S}.
+I don’t believe  I have the chance to attend this tournament.
+{0:S} is going to start.
+{0:S} will， Are all teams ready to go?
+I believe we can do better than last time!
+there are a few teams which are very strong. I hope we can withstand the pressure,and do our best。
+Although the opponents are strong, but it is valuable to learn from playing with them
+We had bad luck,Some strong teams also attended,
+Some teams are really strong,they need to be paid attention to
+A few teams will bring us a lot of troubles, we need to play catiously
+There a number of strong teams, but I think we still have hope
+Opponents are not really strong,we hope we will get a good result.
+There is no threatening team, It's time for us to show our skills
+These Competitors.. It's possible for us to win a champion
+{0:S} ends, this time we are {1:S}.
+It is a fierce tournament, this {0:S} is also memorable, we won the {1:S}.
+Qualified for the top {1:S},This is our 
+It is really exacting for us ti win the {0:S} chamipon!
+Anyway,being the champion worth celebrating for ourselves
+{0:S} has ended, The champion is the best reward for us!
+Unbelieveble! Am I dreaming? We 
+{0:S} Champion!We are the champion!It feels so good that we will be well known! We are now a example to other teams!
+When we reached the victory at the last match, my tears 
+Getting such a bood grade at {0:S}，we are now also a world class team!
+{0:S} is over, we are the top {1:S} in the world!No one can look down on us any more!
+At {0:S},on the stage of the world, we are the top {1:S}!
+Ahhh….{0:S} is over? It is a regreting result, but we have tried!
+I feel shame for ourselves. If the team can prepare more, we can do much better in our result.
+{0:S} is full of Hidden Dragons Crouching Tigers, It is really hard to get a good result.
+Last time we are the top {2:S},we did worse than the last time.
+We are now relaxed now. Last time we perfomed much better.
+I missed the match last time, It seems we are stronger at that time.
+This time we perfomed better than last time.
+The effort we put during these time is valuable. Compare with last time, we had a huge progress.
+We got so much progress indeed!
+I wish we can keep moving!
+I hope next champion is still us！
+Now,let's moving to the next champion!
+I am looking forward to ournext performance
+We need to keep moving, and don’t let the fans down
+Room Item
+Add Room Item
+Add
+Level Up Item
+Level Up
+Unlock Function
+Room
+Room Function
+Training room
+Lounge
+Function room
+Reception desk
+Dining hall
+Gym
+Media room
+Recreation room
+Health center
+Peripherals room
+Training room can afford better training conditions for players
+Rest room can make a better condition for players to rest
+Entertainment room can let players do some entertaining activities which helps promote players' mood
+
+Media room can develop a promotion plan to have a better public impression. Having good impression with a different group of fans will bring different kinds of benefit for the club!
+Increase the recovery ability of the players when they are with low stamina
+Have probability that get additional morale after a victory
+Have probability that get extra fans increase
+Product endorsements are an important source of income for the club
+You can develop your club by building and upgrading the facilities. Each level of the facility unlocks a different function room. You can make them more effective by upgrading them. Some special options will be available at the higher level. Don't upgrade your facilities too quickly. Every facility will spend some money on maintenance every day. In particular, more advanced facilities will cost you more money.
+Club base lv1,contain Training room,Bedroom,Recreation room.
+Club base lv2,contain Training room,Bedroom,Recreation room,Peripherals room,Dining hall.
+Club base lv3,contain Training room,Bedroom,Recreation room,Peripherals room,Dining hall,Media room,Gym,Health center.
+Club Facility
+Club Facility Expense
+Offer more options for endorsements.
+Provide more available media outlets.
+The player has a {1:###%} probability to gain an additional {0:###%} increase when finished the training.
+The player has a {1:###%} probability to gain an additional {0:N0} point endurance
+Reduce the player angry probability {0:###%},when the teambuild want to improve the player's emotion  is failure.
+Open {0:N0} investment opportunity.
+The player has a {1:###%} probability to gain an additional {0:N0} point morale.
+The player has a {1:###%} probability to gain an additional {0:N0} point endurance recovery per day when they are with low stamina.
+The player has a {1:###%} probability to gain an additional {0:###%} fan growth after the game.
+Finance
+Budget
+Income
+Transfer
+Payroll
+Adjust Budgets
+Current Budget
+Spent
+Available
+Payroll Budget
+Transfer Budget
+Circulating Fund Remaining
+Short of circulating fund
+Circulating Fund
+Budgets
+Transfer Fee
+Total Expend
+Total Income
+Payroll Budget Remaining
+Transfer Budget Remaining
+Take advantage of covers to increase hit rate of the first shoot in combat
+When holding a position, headshot rate of the first shoot is increased
+Increase hit rate when fighting with unarmored enemy
+Increase headshot rate when behind enemy
+Increase headshot rate of the first shot
+Every kill in this round will boost player's condition
+Increase headshot rate according to the health point lost
+Increase hit rate during pushing forward on CT side
+Increase hit rate in close range when using AWP
+Enhance performance in clutches
+Specialized in breaking enmey's defense
+Firing up when the score is behind
+Master of using Desert Eagle
+Master of using AK-47
+Master of using USP
+Master of using Glock
+Master of using AWP
+Master of using M4
+Good at playing in force-buy round
+Could stand out in ECO round
+Under Cover
+Waiter
+Eco Killer
+Back Stabber
+Instinct
+Serial Killer
+Adrenaline
+Enforcer
+No-Scope
+Clutch King
+Breaker
+Tenacity
+Deagle Expert
+AK Expert
+USP Expert
+Glock Expert
+AWP Expert
+M4 Expert
+Force Buyer
+ECO King
+Marksmanship training effect increased by 20%
+Teamfight training effect increased by 20%
+Agility training effect increased by 20%
+Positioning training effect increased by 20%
+Perspicacity training effect increased by 20%
+Grenade ability training effect increased by 20%
+Attentiveness training effect increased by 20%
+Creativity training effect increased by 20%
+Determination training effect increased by 20%
+Leadership training effect increased by 20%
+Communication control training effect increased by 20%
+Response training effect increased by 20%
+Marksmanship training effect reduced by 10%
+Teamfight training effect reduced by 10%
+Agility training effect reduced by 10%
+Positioning training effect reduced by 10%
+Perspicacity training effect reduced by 10%
+Grenade ability training effect reduced by 10%
+Attentiveness training effect reduced by 10%
+Creativity training effect reduced by 10%
+Determination training effect reduced by 10%
+Leadership training effect reduced by 10%
+Communication control training effect reduced by 10%
+Response training effect reduced by 10%
+Classic rush B, quick and effective.
+Quick attack bombsite A through A long. Effective tac for teams with better aiming.
+Attack Mid then bombsite B, with help from B tunnel. Lurker holds rear.
+Quickly attack A Long and Catwalk, then crossfire Bombsite A.
+Clear Catwalk first, then attack bombsite A from both Catwalk and A Long.
+Attract enemy from Catwalk, then turn to attack Bombsite B from Mid and B Tunnel. 
+Fake attacking A from Catwalk, then quickly turn to attack Bombsite B through mid.
+4 player rush A Long with lurking hold rear.
+Rushing Bombsite A through Catwalk A.
+Split B through Mid and B Tunnel.
+Fake attacking A from Catwalk, then quickly turn to attack Bombsite B through mid by all.
+Attack Bombsite A from Catwalk, along with help from A long and Mid.
+Split A with lurker cutting defense connection between Bombsite A and B.
+Attack Bombsite B from Mid and B tunnel.
+Default defensive tactic. Static defending formation.
+Default defensive tactic. Static defending formation.
+Default defensive tactic. Static defending formation.
+Initiatively and offensively push and clear B Tunnel.
+Temporarily aggregate to block A Long Rush.
+Initiatively and offensively push and clear Lower Tunnel.
+Initiatively and offensively push and clear Mid.
+Initiatively and offensively push and clear Catwalk. 
+Total Damage
+Total Economic
+Head Shot%
+Accuracy
+AWP Accuracy
+Average Damage
+Tips: When you feel nothing to do, simply go next and wait for e-mails!
+Tips: Do not underestimate anyone. Anybody could become superstar someday!
+Tips: Sometime signing a player the team needs is better than signing an expensive superstar.
+Tips: Psychological and physical status could influence players' performance significantly. Take a rest can be benefitial for a tired player rather than training or competition.
+Tips: Decrease training workload and increase time of rest can help player recover from fatigue.
+Tips: Different training can bring growth to different status. Please carefully pick the training plan for your players.  
+Tips: If a player couldn't grow any further after a period of training, he may have reached his potential limit.
+Tips: Training is more effective for young players. The older player gets, the less training effect he gets.
+Tips: As a player grow older, there's a greater possibility for him to retire. Signing new players in advance could be helpful.
+Tips: Injuries and illness will seriously affect competition performance, as well as training effect.
+Tips: Player's playstyle can be crucial in matches.
+Tips: You can find detailed match arrangements in schedule page.
+Tips: When choosing sponsorship, do not only focus on the basic amount. Bonus and contract length are also important factors.
+Tips: Different promotions will bring different response from the audience. Their likes or dislikes could bring an assignable impact.
+Tips: Representing some products can bring a huge amount of money, but it also could lost fan base.
+Appeal to cup sponsors
+Decided by the team's past Cup results
+Appeal to league sponsors
+Decided by the league's past League results
+Tactical Selection Tendency
+Force Buy Tendency
+Clutch Mentality
+Depending on the tactical tempo of your choice, the game will give preference to this type of tempo.
+If in the next round can't full buy, this round  force buy or not.
+How to deal with in clutch ,saving or fight.
+The players are not good at the position, the ability value of the competition will be affected
+Player Mentality Options
+Player Fire Style Options
+Player Push Style Options
+Defensive：Hit rate of the frist shoot +10% ,Response speed -10% \nAggressive:Hit rate of the frist shoot -10% ,Response speed +10%
+Bursting:Headshoot rate +10%，Hit rate -10%\nSpraying:Headshoot rate -10%，Hit rate +10%
+Rapid:Response speed +10%,Headshoot rate of the frist shoot -5%,Hit rate with the AWP -5%\nCautious:Response speed -10%,Headshoot rate of the frist shoot +5%,Hit rate with the AWP +5%
+Defenseof the Esports
+E-league
+Esports Club
+Esports Daily column
+Esports Fantasy
+Esports world
+Gaming hero newspaper
+Gaming star
+Global Esports
+Kinggdom of Esport
+E-League
+Esports Fantasy
+Kingdom of Esports
+{0:S} is way stronger than {1:S} and they are going to get a big win today.
+{0:S} is in top form recently, while {1:S} is showing some confusion. {0:S} is obviously the favourite.
+{0:S} won’t even have to be at their best to see of {1:S}. {1:S} might suffer a sensational defeat tonight.
+{0:S} is on a winning streak and looking to continue it. {1:S} may bring some trouble but that's not enough to stop {1:S}.
+{0:S} is the hot side and they are heading victory tonight.
+Comparing with {1:S}, {0:S} has the bigger chance of winning the match today.
+Both teams are almost on the same level. {0:S} is going to win today but it's not gonna be easy.
+{0:S} should win today's match, but {1:S} will surely make a lot of trouble for them.
+I think {0:S} is going to barely win this match, but I won't feel surprise if the match goes other ways.
+{0:S} has the ability to make a difference today.
+{0:S} is the star player of the team.
+{0:S} is the most dangerous player of team-x.
+{0:S} is the most expensive player of team-x.
+{0:S} is going to show that his ability meets his market value.
+{0:S} is on fire recently.
+{0:S} is looking to continue his great performance.
+None
+Little
+High
+Disgusting
+Antipathy
+Disinterested
+Understanding
+Interested
+Favorable
+Crazy
+Disgusting
+Antipathy
+Disinterested
+Understanding
+Interested
+Favorable
+Crazy
+Media promotion program
+Parties attitude to the club presently
+Make a promotion plan
+This time promotion plan
+Promotion content
+Expected effect
+All sponsors show no interest in your club. They are only willing to give you the lowest offer on next contract.
+Most of sponsors dislike your club. Their next sponsorship offer won't be very tempting.
+Most sponsors are ignoring your club. Only few are willing to help.
+Sponsors are getting to know your club. More of them are willing to offer some help.
+Quite a few sponsors are interested in your club and willing to offer a better contract.
+Most of sponsors like your club. You've got a lot of contracts to choose from.
+You're very popular among most important sponsors who are willing to give top sponsorship contracts.
+All players are unwilling to join your club unless they get an irresistible salary.
+Most of players are reluctant to join your club. Their wage demand probably would be extremely high.
+Players have no special feeling about your club, but they might join you as long as they get a fair contract.
+Players are getting to know your club. They may make some concession on salary to join you.
+Quite a few players are interested in joining your club, even if they may get higher salary elsewhere.
+Most players want to join your club, even if their wage could be much lower.
+Players are eager to join your club. They would make heavy concession on salary to join your club.
+When you are negotiating with clubs about transfers, they may make a harsh fee demand.
+When you are negotiating with clubs about transfers, they may demand a high transfer fee.
+When you are negotiating with clubs about transfers, they will not make concession on fee.
+When you are negotiating with clubs about transfers, they probably will make a little concession on fee.
+When you are negotiating with clubs about transfers, they might give you a good discount.
+When you are negotiating with clubs about transfers, they would make you a special offer.
+When you are negotiating with clubs about transfers, they are willing to give you the best offer.
+All the audience dislike your club. You are losing fans quickly.
+Most of audience dislike your club, which may bring up heavy fan loss.
+The audience are ignoring your club. It's quite hard to attract fans.
+The audience are getting to know your club. It's not that hard to attract fans anymore.
+Lots of audience are interested in your club. They are likely to be turned to your fans.
+Most of audience like your club, which makes fans growth faster.
+The audience are very familiar with your club. Number of fans is growing real quick.
+Only a few extremely cheap endorsement contracts are offered.
+Most of endorsement contracts on your table are with very low return.
+Hardly any tempting endorsement contract.
+Occasionally one or two nice endorsement contract.
+Some endorsement contracts are quality contracts.
+Most of the endorsement contracts are quality contracts.
+Now your club is easy to get quality endorsement contracts.
+Dark
+Barthes.Sail
+Pock Hill
+Porter
+Gary Givis
+Fool
+Fitz
+Fernell
+Storm.7
+Gamma
+Gloria Hemim
+kilson
+King Gale
+Gabriel
+Gaga
+Kofala
+Kliffe
+Payne
+Qian mo
+Seljes
+EI Vickers
+Svibel
+Wickinson
+Xin.moon
+Singh Dorone
+Xin
+Xiu
+Yang
+Ilvina
+zhuo Yi
+Fighter
+Master
+Assassin
+Tank
+Shooter
+Support
+Equp Req
+Low
+Medium
+High
+Strong period
+EarlyTerm
+MidTerm
+LateTerm
+Survive Ability
+Attack Ability
+Operation Difficulty
+Recommend cooperate champions
+Advantage champions
+Disdvantage champions
+Overall: {0:D} \nHave both defense and damage ability
+Overall: {0:D} \nWith a strong burst damage
+Overall: {0:D} \nCutting into the enemy rear and threaten the mage and the shooter
+Overall: {0:D} \nPowerful defense capabilities
+Overall: {0:D} \nContinuous high damage output capability
+Overall: {0:D} \nSupport and protect DPS teammates
+Don't need many economies for this champion to be useful
+Need a certain amount of economies for this champion to be useful
+Need a huge amount of economies for this champion to be useful
+Play a bigger role at the early stages of the game
+Play a bigger role at the mid stages of the game
+Play a bigger role at the late stages of the game
+Measure the survivability of champions in the game
+Measure the output capacity of champions in the game
+Measure the champions operation difficulty, high operation difficulty champions need higher proficiency
+If the following champions are in the same team it can have good cooperation
+For the following champions in the game can be an advantage
+The following champions may suppress this champion in the game
+Are you sure to delete the tactic \"{0:S}\" ?
+New Tactic Name
+Reset Tactic
+No avaliable tactic
+Tactic
+You can use the tactic sample to create your own tactic,also you can use the original one for the match
+Ban&Pick Champion
+Ban：Forbid Heroes，the heroes which were banned can not be chosen.\n Pick: choose heroes. Chosen heroes can only particpate in the match.\nCustom Auto: You can set the sequence for banpick in advance. In the match, the system will atuomatically follow your settled order to ban&pick heroes.
+Swap Champion 
+Are you sure to reset to default tactic ?
+Very Passive
+Passive
+Normal
+Aggressive
+Very Agreesive
+Kill
+Kill Monster
+Push Lane
+Protect Tower
+Defense
+Tower Offense
+BigDragon
+Rift
+Dragon
+Top
+Jungle
+Mid
+ADC
+Support
+Any
+Top Out Tower
+Mid Out Tower
+Bot Out Tower
+Top In Tower
+Mid In Tower
+Bot In Tower
+Top Inhib Tower
+Mid Inhib Tower
+Bot Inhib Tower
+Nexus
+Any
+Top Lane
+Mid Lane
+Bot Lane
+default
+classic
+four and one aggressive
+four and one
+gank aggressive
+Tactic Name
+Tactic Template
+Select Tactic Template
+Task
+Target
+Save Tactic
+New Tactic
+Killed
+Assist By
+And
+Destroyed
+Top Lane Outer Tower
+Middle Lane Outer Tower
+Bottom Lane Outer Tower
+Top Lane Inner Tower
+Middle Lane Inner Tower
+Bottom Lane Inner Tower
+Top Lane Inhibitor Tower
+Middle Lane Inhibitor Tower
+Bottom Lane Inhibitor Tower
+Nexus
+Killing Spree
+Rampage
+Unstoppable
+Dominating
+Godlike
+Legendary
+First Blood
+Double Kill
+Trible Kill
+Quadra Kill
+Penta Kill
+Killing Spree
+Rampage
+Unstoppable
+Dominating
+Godlike
+Legendary
+First Blood
+Double Kill
+Trible Kill
+Quadra Kill
+Penta Kill
+TP
+HP
+Champion
+Priority
+Last Hit
+The champion's DPS increased by {1:P0} when the champion's HP is more than {0:P0}
+The champion's DPS reduced by 15% before reach level 12，increased by 10% when reached level 12
+The champion's growing speed reduced by 10% before reach level 12，increased by 10% when reached level 12
+After dodged,next attack deal 50% extra damage. It wont stack.
+After dodged,next attack deal 50% extra damage. It can stack 5 times.
+The agility increased by 10% when the champion's HP is less than 40%
+The champion's DPS increased by 10% when enemy is limited
+Fans accumulation speed increased by 30%
+Offense training effect increased by 20%
+Denfense training effect increased by 20%
+Lane Harry training effect increased by 20%
+Lane Resist training effect increased by 20%
+Tower Pushing training effect increased by 20%
+Tower Defence training effect increased by 20%
+Limit training effect increased by 20%
+Protect training effect increased by 20%
+Agility training effect increased by 20%
+Position training effect increased by 20%
+Vision training effect increased by 20%
+Teamfight training effect increased by 20%
+When players have physiological disease, recovery effect reduced by 10%
+When players have mental disease, recovery effect reduced by 10%
+Players physical consumption increased by 20%
+Players mental consumption increased by 20%
+Fans accumulation speed reduced by 30%
+Offense training effect reduced by 10%
+Defense training effect reduced by 10%
+Lane Harry training effect reduced by 10%
+Lane Resist training effect reduced by 10%
+Tower Pushing training effect reduced by 10%
+Tower Defence training effect reduced by 10%
+Limit training effect reduced by 10%
+Protect training effect reduced by 10%
+Agility training effect reduced by 10%
+Position training effect reduced by 10%
+Vision training effect reduced by 10%
+Teamfight training effect reduced by 10%
+When teammates is less than or equal to 2, and the defence 1.5 times higher than the target, damage increased by 10%
+When teammates is less than or equal to 2, and the champion's HP 1.5 times higher than the target, damage increased by 10%
+ADC's limit increased by 10% when the champion's HP more than 50% and teammates is less than or equal to 2
+MID's limit increased by 10% when the champion's HP more than 50% and teammates is less than or equal to 2
+the limit increased by 5% when the champion's HP more than 50% and teammates is less than or equal to 2
+the limit increased by 7% when the champion's HP more than 80% and teammates is less than or equal to 2
+ADC's limit increased by 10% when in team battles and the champion's HP more than 50%
+MID's limit increased by 10% when in team battles and the champion's HP more than 50% 
+the limit increased by 5% when in team battles and the champion's HP more than 50%
+the limit increased by 7% when in team battles and the champion's HP more than 80%
+ADC's protect increased by 10% when in team battles and the champion's HP more than 50%
+MID's protect increased by 10% when in team battles and the champion's HP more than 50% 
+the protect increased by 5% when in team battles and the champion's HP more than 50%
+the protect increased by 7% when in team battles and the champion's HP more than 80%
+The lane resist increased by 5% of the defense when consumeing enemy and the champion's HP more than 50%
+The lane resist increased by 5% of the offense when consumeing enemy and the champion's HP more than 50%
+The defense increased by 5% of the limit when consumeing enemy and the champion's HP more than 50%
+The defense increased by 5% of the tower push when consumeing enemy and the champion's HP more than 50%
+Can avoid battle when in pushing enemy's tower and the champion's HP more than 50%
+Pay extra attention to gank when siege tower alone.
+The offense increased by 10% of the defense when defense tower alone
+Pay extra attention to enemy's attack tower when defense tower alone
+The tower defense increased by 5% when under allies towers
+The offense increased by 5% when under allies towers
+The tower defense increased by 5% when under allies towers and the champion's HP more than 60%
+The offense increased by 5% when under allies towers and the champion's HP more than 60%
+The tower defense increased by 5% of the protect when under allies towers
+When nearby allies is less than 2, deal 10% extra damage to ADC、TOP
+When nearby allies is less than 2, deal 10% extra damage to ADC、JUG
+When nearby allies is less than 2, deal 10% extra damage to MID、SUP
+When nearby allies is less than 2, deal 10% extra damage to MID、JUG
+The position increased by 10% when be limited by enemy
+When nearby allies is greater than 3, deal 10% extra damage to ADC、TOP
+When nearby allies is greater than 3, deal 10% extra damage to ADC、JUG
+When nearby allies is greater than 3, deal 10% extra damage to MID、SUP
+When nearby allies is greater than 3, deal 10% extra damage to MID、JUG
+The lane harry increased by 10% when consumeing enemy and the enmey's HP less than 50%
+The lane harry increased by 10% when consumeing enemy and the defense more than 85% of the enemy
+The lane harry increased by 10% when consumeing enemy and the offense more than 90% of the enemy
+Deal extra 10% of damage to ADC、TOP when under enemy towers.
+Deal extra 10% of damage to ADC、JUG when under enemy towers.
+Deal extra 10% of damage to MID、SUP when under enemy towers.
+Deal extra 10% of damage to MID、JUG when under enemy towers.
+Deal extra 10% of damage to ADC、TOP when under allies towers.
+Deal extra 10% of damage to ADC、JUG when under allies towers.
+Deal extra 10% of damage to MID、SUP when under allies towers.
+Deal extra 10% of damage to MID、JUG when under allies towers.
+The champion's DPS increased by 20% when nearby allies is less than 2 and the champion's HP more than the enemy
+The champion's DPS increased by 20% when nearby allies is less than 2 and the vision more than enmey
+The offense increased by 10% of the limit when nearby allies is less than 2 
+Deal 5% more damage when under enemy jungle
+Deal 5% more damage when under allies jungle
+Deal 15% more damage when under enemy jungle and hero HP is less than 50%
+Deal 15% more damage when under allies jungle and hero HP is less than 50%
+Increase 5% siege tower status when under enemy tower
+Deal 5% more damage when under enemy towers
+the tower push increased by 10% when under enemy towers and the champion's HP more than 60%
+the offense increased by 10% when under enemy towers and the champion's HP more than 60%
+The tower push increased by 5% of the vision when under allies towers
+The tower defense increased by 5% of the vision when under enemy towers
+When nearby allies is less than 2, deal 15% extra damage to TOP
+When nearby allies is less than 2, deal 15% extra damage to JUG
+When nearby allies is less than 2, deal 15% extra damage to MID
+When nearby allies is less than 2, deal 15% extra damage to ADC
+When nearby allies is less than 2, deal 15% extra damage to SUP
+When nearby allies is greater than 3, deal 15% extra damage to TOP
+When nearby allies is greater than 3, deal 15% extra damage to TOP
+When nearby allies is greater than 3, deal 15% extra damage to TOP
+When nearby allies is greater than 3, deal 15% extra damage to TOP
+When nearby allies is greater than 3, deal 15% extra damage to TOP
+Deal 15% extra damage to TOP when under enemy towers
+Deal 15% extra damage to JUG when under enemy towers
+Deal 15% extra damage to MID when under enemy towers
+Deal 15% extra damage to ADC when under enemy towers
+Deal 15% extra damage to SUP when under enemy towers
+Deal 15% extra damage to TOP when under allies towers
+Deal 15% extra damage to JUG when under allies towers
+Deal 15% extra damage to MID when under allies towers
+Deal 15% extra damage to ADC when under allies towers
+Deal 15% extra damage to SUP when under allies towers
+The TOP and ADC champion's DPS increased by 20% when in samll team battles 
+The TOP and ADC champion's DPS increased by 30% when in samll team battles 
+Late damage
+Late growth
+Counter
+Bombard
+Warin
+Mire struggle
+Glare
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+HardWorking
+Faint
+Weak
+Body Weak
+Mental Weak
+Stranger
+Distract1
+Distract2
+Distract3
+Distract4
+Distract5
+Distract6
+Distract7
+Distract8
+Distract9
+Distract10
+Distract11
+Distract12
+Knight
+Guardian
+Darkness Fear
+Malicious Fear
+Demon Fear
+Absolute Fear
+Captivity
+Captivity
+Captivity
+Captivity
+Archer asylum
+Mage barrier
+Sunlight shelter
+Moonlight barrier
+Rock endurance
+Magma endurance
+Asylum armour
+Strike armour
+Wolves prowl
+Wolves sense
+Tough
+Sentinel alarm
+Homeland protector
+Homeland guardian
+Hall protector
+Hall guardian
+Stranded
+Secret rod
+Heat rod
+Frost rod
+Gale rod
+Dodge cloak
+Secret staff
+Heat staff
+Frost staff
+Gale staff
+Weak buzzer
+Plate buzzer
+Fist buzzer
+Secret helmet
+Heat helmet
+Frost helmet
+Gale helmet
+Secret clothes
+Heat clothes
+Frost clothes
+Gale clothes
+Knight gloves
+Protector gloves
+Asylum gloves
+Shuttle
+Shuttle
+Guerrilla
+Guerrilla
+Rush Will
+Rush Will
+Rush Will
+Rush Power
+Rush Wildfire
+Hall Wildfire
+Power blade
+Frost blade
+Secret blade
+Brave blade
+Resolute blade
+Power spear
+Frost spear
+Secret spear
+Brave spear
+Resolute spear
+Power bow
+Frost bow
+Secret bow
+Brave bow
+Resolute bow
+Power axe
+Frost axe
+Secret axe
+Brave axe
+Resolute axe
+Maul heavily
+Patience aim
+Warm halo
+Savage prisoner
+Gentleman asylum
+Critical roars
+Teammates's champion's DPS increased by 5% when champion's HP more than 50%
+The TOP and SUP limit increased by 10% when in team battles 
+The TOP and SUP protect increased by 10% when in team battles 
+Teammates's champion's DPS increased by 20% when in team battles and the champion's HP less than 30%
+Noisy movement
+order movement
+Noisy oath
+Order oath
+Teammates's lane harry increased by 5% when consumeing enemy 
+Teammates's lane resist increased by 5% when consumeing enemy
+Teammates's lane harry increased by 10% when consumeing enemy and the champion's HP more than 60%
+Teammates's lane resist increased by 10% when consumeing enemy and the champion's HP more than 60%
+Forward movement
+Roaring movement
+Forward oath
+Roaring oath
+Teammates's tower push increased by 5% when under enemy towers 
+Teammates's offense increased by 5% when under enemy towers
+Teammates's tower push increased by 10% when under opponent towers and the champion's HP more than 60%
+Teammates's offense increased by 10% when under opponent towers and the champion's HP more than 60%
+Guardian movement
+Knight movement
+Guardian oath
+Knight oath
+Teammates's tower defence increased by 5% when under allies towers
+Teammates's offense by 5% when under allies towers
+Teammates's tower defence increased by 10% when under allies towers and the champion's HP more than 60%
+Teammates's offense increased by 10% when under allies towers and the champion's HP more than 60%
+Afghanistan
+Argentina
+Australia
+Austria
+Belarus
+Belgium
+Bosnia and Herzegovina
+Brazil
+Canada
+Chile
+China
+Colombia
+Croatia
+Czech Republic
+Denmark
+Egypt
+Finland
+France
+Germany
+Greece
+China
+Hungary
+India
+Indonesia
+Ireland
+Israel
+Italy
+Japan
+Jordan
+Kazakhstan
+Korea DPR
+Korea Republic
+Mexico
+Mongolia
+Netherlands
+New Zealand
+Norway
+Peru
+Philippines
+Poland
+Portugal
+Romania
+Russia
+Saudi Arabia
+Slovakia
+Spain
+South Africa
+Singapore
+Sweden
+Switzerland
+Thailand
+China
+Tunisia
+Turkey
+Ukraine
+United Arab Emirates
+United Kingdom
+United States of America
+Uruguay
+Vietnam
+Africa
+Asia
+Europe
+Oceania
+NorthAmerica
+SouthAmerica
+Unknown
+Playing Time
+Required
+Patience
+First Team
+Bench
+None
+I don't care about this
+The more sincerity, the better
+This is important for me
+I want to play in the first team
+I prefer a shorter contract
+I prefer a longer contract
+I only play in the first team
+The player have discontent emtion
+The player have discontent emtion
+The player have discontent emtion
+Team morale down
+Team morale down
+Team conflicts
+Team conflicts
+The player is dissatisfied with their salary
+The player is dissatisfied with haven’t appeared enough time in the games
+The player is dissatisfied with transfer
+{0:S}'s discontent emtion still exist, and the discontent emtion influenced morale of the whole team
+{0:S}'s angry emtion still exist, and the angry emtion influenced morale of the whole team
+The relationship between {0:S} and {1:S} is indifference.Recently they come into some conflicts, because they don't have a sound understanding of each other.That influenced their morale.
+The relationship between {0:S} and {1:S} is bad.Recently they come into some conflicts, because they don't have a sound understanding of each other.That influenced their morale.
+Relationship
+Coach
+Potential
+Rating
+Future Potentials
+League
+Cup
+Team
+Club
+Player
+Statistics
+Match
+Simple
+LitSimple
+General
+LitDifficulty
+Difficulty
+HighDifficulty
+Characteristic
+EXP
+Player
+Your Player
+Target Player
+Relational Graph
+Emotion
+Close
+Friendly 
+Ordinary 
+Indifference
+Bad
+Team Building
+Team Building
+Choose Activity
+Relationship Required
+Player Limit
+Time
+Cost
+Effect
+Risk
+Organizer
+Participant
+You need to choose an activity first
+Summary
+Choose Player
+Unavailable
+In Activity
+Can improve the emotion of {0:S}.
+Can improve the morale of {0:S}.
+Can improve the relationship between {0:S}.
+Can influence the relationship between {0:S} and others in team.
+Staff Center
+Secretary
+Coach
+Analyst
+Search Coach
+Search Analyst
+Recruit
+Recruited
+Recruit Coach
+Recruit Analyst
+Target
+Choose Seeking Way
+Seeking Coach
+Seeking Analyst
+Seek Player
+Seek
+Choose Analyst
+Seeking
+Left {0:D} days
+Idle
+Scout Player
+Renewal
+Fire
+scout ability
+scout future potentials
+Division Knowledge
+Division
+Knowledge
+The ability of scout player's current ability
+The ability of scout player's future potentials
+The analyst is busing in seeking players,please choose other analyst
+Training Top
+Training Jungle
+Training Mid
+Training ADC
+Training Support
+Training Entryfragger
+Training Lurker
+Training IGL
+Training Sniper
+Training Plan
+No Player
+Scout Player
+Player Exp Increased 
+Emotion Changes
+Endurance Cost
+Dear Boss
+{0:D} Match，We defeated {1:D} team
+{0:D} Match，We win {1:D} team
+Staff Contract
+Excited
+Calm
+Downcast
+Sad
+Discontent
+Angry
+Excellent Morale
+Good Morale
+Ordinary Morale
+Low Morale
+Bad Morale
+Train Effect
+Last Week
+Last Month
+Last Year
+Choose Traning Plan
+Basic Traning Plan
+Age Range
+EXP Cost
+Endurance Cost
+Training Time
+Training Effect
+Choose Coach
+Choose Coach
+Cancel Training
+If you cancel the training,will get noting back,are you sure you want to cancel the traning?
+Endurance not enough
+EXP not enough
+Stop
+Tasking
+Idle
+Seek Players Task
+Recruit Players Task
+Knownledge
+Relationship Prediction
+Predict
+Contract Unknown
+Before
+After
+Coach Full
+Analyst Full
+Angry at {0:S}
+Wait-to-see {0:S}
+Disappointed with {0:S}
+Coach
+My salary is too low
+My month appearance rate is too low
+Some deals have disappointed me
+Some deals have disappointed me
+Promotion Higher League
+Win The Match
+Lose The Match
+The wage increase
+Friends leave team
+Get the {0:S} champion
+Need month appearance rate reach {0:S}
+Need knowledge level more than 50%
+Scouting
+Scout Player
+Scout Target
+A coach guide the more players the guide effect will be reduced
+Participants must have discontent emtion in wait-and-see mood
+Choose an organizer first
+No change
+Rivals are too weak,can't get the EXP
+Potential is full,can't get the EXP
+Endurance is not enough
+EXP is not enough
+No analyst
+Staff Editor
+Choose {0:S}
+Coach {0:S} guide
+{0:S}'s training effect will be reduced.
+Congratulations,now you can recruit more {0:S}.
+Remind about club's event
+There are something you can do in this month
+Player training
+Players who can arrange in training
+Arrange training
+Can improve players's relationship
+Arrange team building
+Idle analyst
+The player with low morale
+Player Morale
+Unlock
+Unlocked
+Guide count
+Basic Traning Plan
+Finished
+Failed
+Potential is full
+Potential is full. Need to break through the potential limit
+Determine to cancel seeking players?
+Determine to cancel scouting the player?
+Staff Left
+{0:S} has left.
+Coach Left
+You didn't renew contract with {0:S} in time,Coach {0:S} has left.
+Analyst Left
+You didn't renew contract with {0:S} in time,Analyst {0:S} has left.
+In Training
+Staff Renewed
+{0:S} has been renewed.
+Coach Renewed
+Coach {0:S} has been renewed.
+Analyst Renewed
+Analyst {0:S} has been renewed.
+Staff Contract Will Over
+{0:S}'s contract will over.
+Coach Contract Will Over
+Coach {0:S}'s contract will over.
+Analyst Contract Will Over
+Analyst {0:S}'s contract will over.
+Finish Train
+No Potential
+Appearance rate of current month : {0:S}
+Investigated
+Email
+Calendar
+Team
+Staff
+Transfer
+Training
+Finance
+Sponsor
+Skill
+Construction
+Diplomacy
+Business
+Run In Background
+Hero Pool
+Current Depth
+Beginner 
+Ordinary
+Semi
+Profession
+King
+Legend
+Collocation
+Hero Skill
+{0:S}'s hero pool
+Need select player
+Need select player's hero knowledge
+Need select 1 or 2 player's skill knowledge
+Need select coach
+Research will take {0:D} days
+Select Hero Knowledge
+Select Skill Knowledge
+Select Coach
+In Researching
+In Researching
+Need select player frist
+No hero knowledge can be used
+No skill knowledge can be used
+Need select one hero knowledge 
+Research Hero Skill
+Information Hero Skill
+Hero Knowledge
+Skill Knowledge
+Knowledge
+Skill
+Check player's hero pool
+Generic Skill
+Specific Hero Skill
+Skill Details
+Wait
+Credit
+Current Credit
+Credit not enough.
+Unlock Business Plan
+Business Plan
+No Business Plan
+{0:S} level {1:S} unlock
+Business
+Investment
+PublicRelations
+No available business plan,use the club credit to unlock the business plan you want to participate in.
+Fee Per Week
+Investment had been completed
+Cost club fund {0:S}
+Cost player's fans {0:S}
+Cost player's endurance {0:S}
+Cost player's moral {0:S}
+Player will be unhappy {0:S} days
+Club fund not enough
+Player's fans not enough
+Player's endurance not enough
+We advise that ban the heros which the opponent players most good at.
+Choose the hero your are good at.
+My hero's proficient level is more than the opponent, I can play better in the game
+The opponent hero's proficient level is more than me, try to change a hero with teammates.
+I have the same hero's proficient level with the opponent,try to choose a better hero skill.
+I'll try the best of the hero skills, and I'll get the opposite advantage.
+The opponent's hero skill is to counter my hero skill, so it's hard to play.
+I have the same hero's proficient level with the opponent, it's all depend on our ability at all.
+Ban suggestion
+Pick suggestion
+Hero skill can be used
+Blue team {0:S}'s turn to pick
+Red team {0:S}'s turn to pick
+Select the hero you want to be baned
+Select the hero you want to be picked
+Select hero skill
+Hero Proficiency
+Hero Kind
+Select
+Skill Counter Detail
+Counter
+Hero
+More
+The new hero skill already be researched completely
+Acquire Knowledge
+The player's hero skills have reached the upper limit,click the \"confrim\" to forget some skill frist,or click the \"cancel\" to give up this skill
+Depth
+Forget
+No Skill
+Conflict
+Counter
+Be Countered
+Forget Skill
+Select the hero knowledge which want to forget
+Select the skill knowledge which want to forget
+Select the hero skill which want to forget
+Different players or staffs have different preference for different contracts. \nUnsatisfaction on some terms can be fixed through another one or more satisfying terms.\nif the contract is overall meeting players' demands,the contract can be signed. \nAccording to your own club situation, choose and settle the terms in the contract is a very important step.
+Name cannot be empty
+Burst I
+Burst II
+Burst III
+Burst IV
+Ranged I
+Ranged II
+Ranged III
+Ranged IV
+Ranged V
+Melee I
+Melee II
+Melee III
+Melee IV
+Support I
+Support II
+Support III
+Support IV
+Normal I
+Normal II
+Normal III
+Normal IV
+Normal V
+Blink to enemy in {1:S} seconds，have burst damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\">
+Blink to enemy in {1:S} seconds，have burst damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\">
+Blink to enemy in {1:S} seconds，have burst damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\">，and disturb enemy's last hits(have {2:S}% chance to make enemy lose {3:S} to {4:S} creep's glod in each creep wave)
+Blink to enemy in {1:S} seconds，have burst damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\">，and harass enemy on the lane (have {2:S}% chance to make enemy lose {3:S} to {4:S} creep's glod and experience in each creep wave)
+Every attack have {0:S}% to give enemy extra {1:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> damage
+Every attack have {0:S}% to give enemy extra {1:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> damage
+Every attack have {0:S}% to give enemy extra {1:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> damage，and harass enemy on the lane (have {2:S}% chance to make enemy lose {3:S} to {4:S} creep's glod and experience in each creep wave)
+Every attack have {0:S}% to give enemy extra {1:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> damage，and harass enemy on the lane (have {2:S}% chance to make enemy lose {3:S} to {4:S} creep's glod and experience in each creep wave)
+Every attack have {0:S}% to give enemy extra {1:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> damage，and harass enemy on the lane (have {2:S}% chance to make enemy lose {3:S} to {4:S} creep's glod and experience in each creep wave)
+Fight in close range in {2:S} seconds,every attack will give enemy extra damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> in the following {1:S} attacks.
+Fight in close range in {2:S} seconds,every attack will give enemy extra damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> in the following {1:S} attacks.
+Fight in close range in {2:S} seconds,every attack will give enemy extra damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> in the following {1:S} attacks.and disturb enemy's last hits(have {3:S}% chance to make enemy lose {4:S} to {5:S} creep's glod in each creep wave)
+Fight in close range in {2:S} seconds,every attack will give enemy extra damage {0:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> in the following {1:S} attacks.and harass enemy on the lane (have {3:S}% chance to make enemy lose {4:S} to {5:S} creep's glod and experience in each creep wave)
+Let nearby {1:S} teammates(Highest ATK except yourself), every {2:S} times attack will give enemy extra damage {3:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> 
+Let nearby {1:S} enemys(Highest ATK), every {2:S} times attack will lose damage {3:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> 
+Let nearby {1:S} teammates(Highest ATK except yourself), every {2:S} times attack will give enemy extra damage {3:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> 
+Let nearby {1:S} enemys(Highest ATK), every {2:S} times attack will lose damage {3:S}<sprite=\"Knife2\" name=\"Knife2\" color=\"#FF0000\"> 
+Disturb enemy's last hits,have {0:S}% chance to make enemy lose {1:S} creep's experience in each creep wave
+Harass enemy on the lane,have {0:S}% chance to make enemy lose {1:S} creep's glod in each creep wave
+Disturb enemy's last hits,have {0:S}% chance to make enemy lose {1:S} to {2:S} creep's experience in each creep wave
+Harass enemy on the lane,have {0:S}% chance to make enemy lose {1:S} to {2:S} creep's glod in each creep wave
+Harass enemy on the lane,have {0:S}% chance to make enemy lose {1:S} to {2:S} creep's glod and experience in each creep wave
+Burst 
+Ranged  
+Melee 
+Support  
+Normal 
+There are three main kinds of hero skills : Burst ,Ranged and Melee .Any kind skill maybe counter or been countered by other kind skill.If the hero skill been countered in a game, the skill will lose effect. The ability of the player is also limited at the same time.
+Support hero skills only can produce the auxiliary effect to the teammate.Support hero skill will be countered by <sprite=\"Hero\" name=\"Dart\" color=\"#FFFFFF\"> <sprite=\"Hero\" name=\"RemotePoke\" color=\"#FFFFFF\"> <sprite=\"Hero\" name=\"MeleeAttack\" color=\"#FFFFFF\"> ，when the hero proficiency not higher than the opponent
+Normal hero skills could be limited by other kinds of skills.
+The hero kinds will limit the skill kinds which could be used. These hero skills decide the player's hero proficiency.Higher hero proficiency will make the opponent's hero skill lost effect.
+Melee Attack Knowledge 
+Burst Attack Knowledge 
+Remote Poke Knowledge
+Support Teamfight Knowledge
+Control Creep Knowledge
+Harry Lane Knowledge
+Specific Hero Knowledge 
+Common Hero Knowledge
+Melee Attack Knowledge ,can be used for research new hero skill.
+Burst Attack Knowledge  ,can be used for research new hero skill.
+Remote Poke Knowledge ,can be used for research new hero skill.
+Support Teamfight Knowledge ,can be used for research new hero skill.
+Control Creep Knowledge ,can be used for research new hero skill.
+Harry Lane Knowledge ,can be used for research new hero skill.
+Specific Hero Knowledge  ,can be used for research new specific hero skill.
+Common Hero Knowledge ,can be used for research new hero skill with the same kind.
+Description
+Mods
+Update Mod
+Sumbit Mod
+Create New Mod
+Select Update Mod
+Choosing the new mod will update itself. On the other hand, not choosing it will create a new file
+After opening, you can test the current production of the new Mod, please upload to the Creative Workshop after the test
+Subscribed
+My Published
+Search Category
+Manager Published
+Mod Detail
+Author
+Subscribe
+Ratings
+Unsubscribe
+Installed
+Installing
+Ratings
+Input MOD name..
+Input MOD description..
+Champions
+Leagues&Teams&Players
+Can not find useful mod file. Please Check have you put the mod file into Game Menu\\StreamingAssets\\Modding\\
+MOD successfully uploaded! Now you can share this mod in the steam workshop
+Mod Upload failed! Failing Code: {0:S}
+There are some errors in the MOD \"{0:S}\". Stop using the MOD or contact the author.
+The Steam link is abnormal, please check the network first.
+Negotiate
+My Offer
+Their Offer
+My Offer
+Their Offer
+Player's EXP
+Player's Knowledge
+Give
+Ask
+Offer Money
+The player who offer the knowledge
+Offer Player's Knowledge
+The player who get the knowledge
+No knowledge can be offered
+No player who can get the knowledge,need the players's position is same.
+The player who offer the EXP
+Offer EXP
+Offered EXP
+The player who get the EXP
+No EXP can be offered
+No player who can get the EXP,need the players's position is same.
+Are you sure want to implement this negotiate result?
+I can't accept your proposal! (try adding more in your offer)
+This is a good plan. Let's do this!
+It's impossible!
+I accept your kindness (give the things that the team interest can improve your relationship)
+Let's start talking about it.
+Diplomacy
+The rest of the week can negotiate with other teams {0:S} times
+It's not a cooperative relation between us. We don't accept your request for training.
+We were in the same cup, and before the end of the cup, we won't accept your request for training
+This season is coming to an end. We are in a very close place in the league, so we won't accept your request for training.
+We have a game in the league this month ,so we won't accept your request for training.
+We were in the same cup,so we can't negotiate before the end of the cup.
+This season is coming to an end. We are in a very close place in the league ,so we can't negotiate.
+We have a game in the league this month ,so we can't negotiate.
+The chance to negotiat is inadequate, can negotiate with you.
+Team Relations\nWhen negotiate with the team, give their interested things as a gift will improve your relationship. \nAttention: improve you and your teams' relationship will give damage to the relationship with you and other teams
+Team Plan \nTeam will plan differently and seperately for the training and development, which makes them start to be interested in different things.\nWhen is negotiating with the team, they will give higher price for what they are interested in. \nWill also make a plan for whether attend a comeptiton or not in that month. \nWhen a team is in the same tournament with you,they will reject to negotiate with you or train together until the tournament is finished.
+Negotiate
+Cooperative Training
+Training
+Training Foucs
+Relations with us
+Relations with other
+Team Plan
+Next Month
+Oppositional
+Cooperative
+This month will join in {0:S}
+Interested
+Uninterested
+The longer you train, the more experience your players have, but the greater your endurance cost.
+Training Time
+Select player who join in the training
+Heroes to use
+Player is busing in training
+The cooperative training ends
+The {1:S} days training with the {0:S} ended, and this is the result of this training.
+Acquire Knowledge
+The weekly training arrangements for the {0:S} position of the team
+The player get {1:S} experience.
+The output probability of the {0:S} hero's knowledge is {1:S}
+The output probability of the {0:S} skill's knowledge is {1:S}
+The benefits of the {0:S} players in your team are also affected by the team's training arrangements.
+more output
+general output
+less output
+Hero Proficiency and skills mutual forbearance relation
+Need
+Or same grade Generic Skill
+Other analogy
+The Hero position will limit the technique type the hero can use. Hero technique decide the hero proficiency which is for players. High Proficiency heroes can restrain low proficiency heroes and make them can not effecitvely play in the matches
+Researach on hero techniques
+Different understanding of heroes and different techniques combined together can get different hero techniques. Speical developed technqiues can only used by yourself.
+The gain of hero understanding
+When player reaches some high ratings,There's a chance to get when using the heroes with such Proficiency
+The understanding of heroes have different levels, high-level understanding can only develop high-level hero techniques. When the level reaches a high proficiency and player rating reaches a very high level, the players can only gain high level understanding of heroes after that
+And other understanding
+Or
+Determine the initial players and staff of team
+Select the league
+Teams
+Championship bonus
+Receive skill
+Tag
+Beacause of bad morale, my techinques can not effectively be used.
+Beacause of poor morale, my techinques level decreased.
+The position of analysts is still locked
+VS
+Next
+Create MOD team
+Create default team
+Team select
+Choose the map you are willing to edit
+Edit Tactic
+Edit Map
+Editing the tactics after editing the map at first
+Map Display Setting
+Show the area which can be seen
+Show the movement path
+Show Block
+Show Cover
+Show HotPoint,the enemy coming point
+Show A site
+Show B site
+Show CT Start
+Show T Start
+Exit
+Map Brush
+Path
+Block
+Cover
+HotPoint
+A site
+B site
+CT Start
+T Start
+FPS Tactic Editor
+Edit Tactic
+Name
+Role
+Description
+Step Info
+Step Name
+Step Position
+Quit
+Save Tactic
+Step Setting
+Step Name
+Step Position
+Step Stay Time
+Step Action
+Ticks
+Save Step
+None
+Aim
+Throw Flash
+Throw Grenade
+Throw Smoke
+Recently,I feel confused that my ability was no longer growing by playing and training.
+Recently,I feel confused that my ability was no longer growing by playing and training.
+I think you should break through your potential ceiling. I will help you as much as I can
+You can do better, as long as you try harder
+It's normal. You've worked hard enough
+Thank you, I understand. I will set some goals for myself to break through the potential ceiling
+I'll keep trying
+Whatever, I'll try my best to do what I can
+The player find the new target,the challenge is {1:s}.
+The player's potential get the growth of {0:s} star.
+The player's potential can't grow anymore.
+Great,i have found my direction of growth, my future is very promising.
+The player finished the challenge: {1:s},the player's potential get the growth of {0:s} star.
+I am not satisfied with my salary {0:S} now. I hope I can get my salary raise to {1:S}.
+Agreed to raise salary
+Let's wait and see for a while
+I need to think about it. We'll talk about it next time
+Thank you. That's exciting.
+Well, let's wait and see for a while
+My discontent emtion still exist.
+The player's discontent emtion be eliminated and gets exciting emtion.
+You can try to eliminate the player's discontent emtion or reduce the salary increase by teambuilding.
+The player's discontent emtion still exist, and the discontent will slowly influence the whole team
+Recently，I haven’t appeared enough time in the games, I hope u can increase my appearance rate
+I will try to arrange your appearance next month. I hope you can play well
+I need to think about it. We'll talk about it next time
+Ok, thank you for your trust. I am looking forward to the competition
+Well, I hope I don't have to wait too long
+The player's discontent emtion chang to wait-and-see state. If you arrange the player enough appearance,the player's discontent emtion will be eliminated, or player's emtion will turn into angry emotion
+The player's discontent emtion still exist, and the discontent will slowly influence the whole team
+I am very dissatisfied with {0: s}'s leave . My requirement is {1: s}.
+We are looking for better players to join us
+He is not important to our team
+I need to think about it. We'll talk about it next time
+Ok, I hope to improve the ability of this position as soon as possible
+Well, I hope to prove that we can get good grades, and I won't have any such dissatisfaction
+Okay, but I really don't want that
+A player who buys a player who meets the requirements of the contestant within a month can relieve the dissatisfaction. The contestant's request: {1:s}\n will be turned into an angry emotion
+A cup winner with {2:s} can be relieved
+The players remain dissatisfied, and the mood of discontent will slowly infect and affect the whole team, which will affect the morale of the team
+Reach the potential limit
+Break through the potential limit
+Get discontent emotion
+Fail to break through the potential limit
+Eliminate discontent emotion
+Wait and see change to angry
+Discontent change to angry
+Unfortunately, I have not been able to break through my potential ceiling. I am afraid that my ability will not grow up in the future
+The player's potential breakthrough failed, the potential cannot grow anymore
+It's great. You can do this. I'm very satisfied.
+The player's discontent emtion is eliminated
+I've been wait-and-see state about {1:s} for so long. But you haven't fulfilled your promise, which makes me very angry.
+{0:s}'s emotion changed:wait-and-see state translates into anger,the player's emotion can't be reconciled anymore.
+I'm really disappointed that I have expressed my dissatisfaction about {1:s} for such a long time and you still have nothing to do with it
+{0:s}'s emotion changed:discontent translates into anger,the player's emotion can't be reconciled anymore.
+Team's nation must be {0:S}
+Have {1:S} {0:S} players in team
+Club facility {0:S} level {1:S}
+Have {0:S} {1:S} star coach in team
+Have {0:S} {2:S} player with {1:S} star in team
+Don't want to leave my team
+Team finish {0:S} matches
+Team get {0:S} wins in matches
+Get {0:S} top {1:S}
+Get {0:S} top {1:S} in recent {2:S} seasons
+Get {0:S} level cup {1:S} top {2:S}
+Get {0:S} level cup {1:S} top {2:S} in recent {3:S} months
+Get {0:S} level cup {1:S} top {2:S}
+Get {0:S} level cup {1:S} top {2:S} in next {3:S} months
+Get {0:S} kills in matches
+Get {0:S} kills in next {1:S} day
+Get {0:S} assists in matches
+Get {0:S} assists in next {1:S} day
+Get {0:S} appearances in matches
+Get {0:S} appearances in next {1:S} day
+Get {0:S} wins in matches
+Get {0:S} wins in next {1:S} day
+Get {0:S} KDA statistics top {1:S}
+Get {0:S} kill statistics top {1:S}
+Get {0:S} assist statistics top {1:S}
+Get {0:S} appearances in matches,and deads less than {1:S}
+Get {0:S} appearances,and deads less than {1:S} in next {1:S} day
+Player's fans more than {0:S}
+ZERE
+SEPTWOIVES
+UNLQIO
+H$M
+Iee
+CXC
+PlayMan
+Jeck&Jones
+GAIP
+Lavi's
+StealSeries
+Charry
+Rezar
+Raft Pirate
+LOGI
+RABOO
+AND
+Intal
+ASOS
+Mstar
+DANONA
+Orio
+MasterKang
+Kreft
+RLTZ
+Hainz
+ConAgre
+Nestie
+Sera Lee
+WL
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Offense
+Defence
+Lane Harry
+Lane Resist
+Tower Pushing
+Tower Defence
+Limit
+Protect
+Agility
+Position
+Vision
+Teamfight
+Affect the damage given when 1v1
+Affect the damage taken when 1v1
+Impact the enemy's harassment effect when laning
+Impact on when the ability of farming when facing harassment
+Impact on tower pushing efficiency and performance under enemy towers
+impact the tower defense and performance under allies tower
+Limit the damage output of the enemy in battles
+Protect allies damage output in battles
+Impact on who reacts first when facing enemy
+Impact on dodging enemy damage and the ability to escape when in danger during 1 on 1
+Impact on faster reaction to the enemy's attack
+Timing and Position choice(affect damage in a fight)
+Marksmanship
+Teamfight
+Agility
+Position
+Perspicacity
+Grenade Ability
+Attentiveness
+Creativity
+Determination
+Leadership
+Communication
+Response
+Represents the player's ability to aim target and control the gun
+Had a great influence in who shot frist
+Determine the participation rate and success rate of  teamfight
+Good agility players are harder  to be killed and exposed
+Familiarity with maps and take advantage of covers to improve player's headshot rate
+Good perspicacity ability can make up for the lack of player response and marksmanship
+Use of utility, improve tactical performance
+Influence the upper limit of the player's marksmanship
+The ability to use a good gun at a good position has a chance of making a bizarre performance
+Affects the player's ability to kill, while breaking through the defensive line
+Influence the ability of  IGL (in game leader), and the fluctuation of tactical proficiency
+To influence the growth of tactical proficiency
+Sell Player
+Set player's listed price
+Listing player will raise clubs' interests.
+Terminate Contract
+Terminating contract costs {0:S}. Are you sure?
+Temporarily renewed
+Renewal Contract
+Break Clause
+No extra team can choose, waiting for next week to refresh
+This is the contract i would like.
+It sounds good.
+I am a little interested in it.
+That's great!
+What a solid contract .
+I can't wait to be a big one!
+Just so so.
+I will think about it.
+Let's sit down and talk about it.
+I think you can make a better offer.
+It makes me a bit unacceptable.
+I don't want to talk about it. Let my agent decide it.
+The contract you provided is no sincerity and there is no need for further consultation.
+Shut up!
+I think I can leave.
+I'm interested to talk.
+I wouldn't join lower league.
+It's great to join higher league.
+How can I go back when I was expelled from the team?
+Don't always come to me.
+I'm going to retire.
+Your team doesn't look good…
+Come to me when you can meet my demands.
+These demands must been meet
+I have no patience to talk any more.
+Don't always come to me.
+The contract you provided is no sincerity and there is no negotiation between you and me.
+The fame of our team seems not like good, do more media publicity to improve the player's favorability
+I have lost the interest to continue to stay, I want to join the better team
+I don't want to talk about renewal.
+It's too early to make decision,I want to wait and see.
+It's too early to renewal contract.
+I have no mood to talk about contarct with you now.
+Wait for a while,I have no mood to talk about the renewal.
+I have bad moods recently,Idon't want talk about it.
+Are you sure you have money to pay my salary?
+Did not you have money?
+I don't want follow a pauper.
+I have just started a new contract.
+I only focus on my new team in this monment.
+I have no ideal on trading to new team.
+I dont want to deal with a dishonored man
+You break the contract straightforwardly before.You should sense of shame to find me now.
+I dont want to deal with a dishonored man
+How can I go back when I was expelled from the team?
+I don't want to go back to you team.
+I want to try a new environment.
+Great. I can't wait to start the new journey.
+Good. Let's try to work hard.
+I'm satisfied. Please look forward to my performance.
+I'm interested to talk.
+Please considering it carefully before you decide to offer the contract. My patience is not unlimite.
+Sure!I want to join your team,let us talk about the contract firstly.
+You should be more sincere.
+NO,NO,NO,It makes me a bit unacceptable.
+I'm not satisfied with the previous offer，you should be more sincere.
+EntryFragger
+Support
+Lurker
+IGL
+Sniper
+EntryFragger is a player who is first to enter the bombsite during the attack,runs non-stop as far as he can
+Support is a player who throws grenades and trades entry-fragger when entering bombsite.
+Lurker is a player who acts alone, aside from the other members of his team
+Sniper is a player with AWP
+IGL is a leader player who is responsible for tactical decision and coordination of the players during the match
+Top
+Mid
+ADC
+Jungle
+Support
+Top
+Mid
+ADC
+Jungle
+Support
+Top
+Mid
+ADC
+Jug
+Sup
+Superb
+Good
+Okay
+Poor
+Abysmal
+Superb
+Good
+Okay
+Tired
+Weak
+Player feels awful. Please stop any training or match to avoid potential harms
+Player feels bad. Please reduce training and matches immediately to avoid potential harms
+Player is in simple mental condition. Please reduce training load and matches to avoid potential harms
+Player is in good mental condition, doing well in training and competitions
+Player is in perfect mental condition, showing top performance in training and competitions
+Player feels awful. Please avoid all trainings or matches
+Player feels exhausted and needs rest.  Please reduce training and matches to avoid further injuries or diseases
+Player feels a little tired. Please reduce training load and matches to avoid further injuries and diseases
+Player is in good physical condition, doing well in training and competitions
+Player is in perfect physical condition, showing top performance in training and competitions
+Player {0:S} gets injured:{1:S},Please adjust the player's training plan and stop attend to matches, so that the player can be cured.The rehabilitation center in the construction can quickly treat the player's injury.\nNote that if the player in a long-term injury may cause the player retires ealier than normal
+Player {0:S} has recovered injury by:{1:S},Now he is confident of the next game.
+Player {0:S} is in poor status, which may affect the normal play of the game, it is recommended to view and adjust the training program And the construction system have the lounge and the entertainment room can correspond to speed up the physiological and psychological recovery effect.\nNote that if the player in the poor condition for a long time, there will be a higher risk of having a disease that has serious impacts on the player's race and training.
+Player get injured
+Player has recovered from injury
+Player is in poor condition
+Wrist injured
+FingerInjured
+Neck Injured 
+Lumbar Spine Injured 
+Resfrio
+Food Poisoning
+Stomach flu
+Overfatigue
+Depression
+Anxiety Disorder
+Neurasthenia
+Phobia
+Feeling blue
+Lose Self-confidence
+Depressed
+Be Stressed Out
+Min Q
+StealSeries
+Charry
+Rezar
+Raft Pirate
+LOGI
+Samsong
+OMG Food inc
+Lao Gan Nai
+GL
+GQQGLE
+Marcohard
+SQNY
+Caco-cola
+Pepci
+Green Bull
+MaDonald
+Linovo
+HQ
+InviDia
+AND
+Intal
+ASOS
+Mstar
+Gigga
+Adiking
+Iron Hook
+Recruit MOBA analyst (CITY)
+Recruit MOBA analyst (REGIONAL)
+Recruit MOBA analyst (WORLD)
+Recruit FPS analyst (CITY)
+Recruit FPS analyst (REGIONAL)
+Recruit FPS analyst (WORLD)
+Recruit MOBA coach (CITY)
+Recruit MOBA coach (REGIONAL)
+Recruit MOBA coach (WORLD)
+Recruit FPS coach (CITY)
+Recruit FPS coach (REGIONAL)
+Recruit FPS coach (WORLD)
+Post analyst recruitment information in the local cities，you can find some employees
+Post analyst recruitment information in the local regional，you can find some experienced employees
+Post analyst recruitment information in the whole world，you can find the employees with best talent
+Post coach recruitment information in the local cities，you can find some employees
+Post coach recruitment information in the local regional，you can find some experienced employees
+Post coach recruitment information in the whole world，you can find the employees with best talent
+Play PUBG
+Go Climbing
+Outdoors Adventure
+Watch Movie
+Watch IMAX 3D Movie
+Beef Noodles Lunch
+Kiosk Lunch
+Hot Pot Lunch
+Goto Musical Pub
+Goto Concert
+Private Party
+Private Yacht Party
+Share Dissatisfaction
+Talk About Dreams
+Talk About Life
+Friend's Advice
+Heart-To-Heart Talk
+Encourage I
+Encourage II
+Encourage III
+Share Objective With Friends I
+Share Objective With Friends II
+Group Motivation I
+Group Motivation II
+Group Motivation Between Friends I
+Group Motivation Between Friends II
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+Let players communicate with each other more at lunch,There is a chance to improve the relationship between the players
+Let players communicate with each other more at lunch,There is a chance to improve the relationship between the players
+Let players communicate with each other more at lunch,There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to improve the relationship between the players
+There is a chance to prolong the player's wait-and-see time and even eliminate the discontent emotion of the players
+There is a chance to prolong the player's wait-and-see time and even eliminate the discontent emotion of the players
+There is a chance to prolong the player's wait-and-see time and even eliminate the discontent emotion of the players
+There is a chance to prolong the player's wait-and-see time and even eliminate the discontent emotion of the players
+There is a chance to prolong the player's wait-and-see time and even eliminate the discontent emotion of the players
+Let players encourage each other,There is a chance to improve the morale of the players
+Let players encourage each other,There is a chance to improve the morale of the players
+Let players encourage each other,There is a chance to improve the morale of the players
+There is a chance to improve the morale of the players
+There is a chance to improve the morale of the players
+There is a chance to improve the morale of the players
+There is a chance to improve the morale of the players
+There is a chance to improve the morale of the players
+There is a chance to improve the morale of the players
+Training
+Training Intensity
+Recovery Plan
+Training Report
+Fundamental Training
+Intermediate Training
+Advanced Training
+No Training Plan
+Cancel Training Plan
+Add Training Plan
+Change Training Plan
+Physical
+Mental
+Basic Skills Training
+Position Training
+Vision Training
+Tower Training
+SOLO Training
+Lane Training
+Lane Pressure Training
+Pre-emptive Training
+Teamfight Training
+Overall training to improve players' abilities in all aspects
+Improve the player's Position skill
+Improve the player's Vision skill
+Improve the player's Tower skill
+Improve the player's independent fighting Skill
+Improve the player's Lane Skill
+Improve the player's Lane Pressure Skill
+Improve the player's team fight skill.
+Improve the player's ability to support team fight.
+Aiming Training
+Agility Training
+Mental Training
+Reaction Training
+2V2 Teamwork Training
+Watching Match Video
+Grenade Ability Training
+Teamwork Training
+Tactic Training
+The training of aiming focuses on the marksmanship to improve the player's shooting rate and headshot rate
+The training of agility focuses on the player's movement and reduces the chance of the player being killed
+The training of mental can improve player's psychological quality, allow the player be more decisive and self-confidence in the competition.
+The training of response can improve the player's ability to react, can be better handling sudden situation.
+The 2v2 teamwork  training improve player's small range coordination ability, improve the player's ability to have the last hit
+Watching match video allows players to learn from other excellent players and teams, making them more inspirational in the game
+The training of grenade ability focuses on the ability to use props.
+Teamwork training can improve the player's leadership and communication skills in the competition.
+The training of tactic can improve players' ability to choose position and execute tactics in the game, and be more effective.
+TOP Routine Training I
+JUG Routine Training I
+MID Routine Training I
+ADC Routine Training I
+SUP Routine Training I
+TOP(Older) Routine Training I
+JUG(Older) Routine Training I
+MID(Older) Routine Training I
+ADC(Older) Routine Training I
+SUP(Older) Routine Training I
+TOP(short-term) Routine Training I
+JUG(short-term) Routine Training I
+MID(short-term) Routine Training I
+ADC(short-term) Routine Training I
+SUP(short-term) Routine Training I
+TOP Routine Training II
+JUG Routine Training II
+MID Routine Training II
+ADC Routine Training II
+SUP Routine Training II
+TOP(Older) Routine Training II
+JUG(Older) Routine Training II
+MID(Older) Routine Training II
+ADC(Older) Routine Training II
+SUP(Older) Routine Training II
+TOP(short-term) Routine Training II
+JUG(short-term) Routine Training II
+MID(short-term) Routine Training II
+ADC(short-term) Routine Training II
+SUP(short-term) Routine Training II
+TOP Routine Training III
+JUG Routine Training III
+MID Routine Training III
+ADC Routine Training III
+SUP Routine Training III
+TOP(Older) Routine Training III
+JUG(Older) Routine Training III
+MID(Older) Routine Training III
+ADC(Older) Routine Training III
+SUP(Older) Routine Training III
+TOP(short-term) Routine Training III
+JUG(short-term) Routine Training III
+MID(short-term) Routine Training III
+ADC(short-term) Routine Training III
+SUP(short-term) Routine Training III
+TOP Gank Training I
+JUG Gank Training I
+MID Gank Training I
+ADC Gank Training I
+SUP Gank Training I
+TOP(Older) Gank Training I
+JUG(Older) Gank Training I
+MID(Older) Gank Training I
+ADC(Older) Gank Training I
+SUP(Older) Gank Training I
+TOP(short-term) Gank Training I
+JUG(short-term) Gank Training I
+MID(short-term) Gank Training I
+ADC(short-term) Gank Training I
+SUP(short-term) Gank Training I
+TOP Gank Training II
+JUG Gank Training II
+MID Gank Training II
+ADC Gank Training II
+SUP Gank Training II
+TOP(Older) Gank Training II
+JUG(Older) Gank Training II
+MID(Older) Gank Training II
+ADC(Older) Gank Training II
+SUP(Older) Gank Training II
+TOP(short-term) Gank Training II
+JUG(short-term) Gank Training II
+MID(short-term) Gank Training II
+ADC(short-term) Gank Training II
+SUP(short-term) Gank Training II
+TOP Gank Training III
+JUG Gank Training III
+MID Gank Training III
+ADC Gank Training III
+SUP Gank Training III
+TOP(Older) Gank Training III
+JUG(Older) Gank Training III
+MID(Older) Gank Training III
+ADC(Older) Gank Training III
+SUP(Older) Gank Training III
+TOP(short-term) Gank Training III
+JUG(short-term) Gank Training III
+MID(short-term) Gank Training III
+ADC(short-term) Gank Training III
+SUP(short-term) Gank Training III
+TOP Teamfight Training I
+JUG Teamfight Training I
+MID Teamfight Training I
+ADC Teamfight Training I
+SUP Teamfight Training I
+TOP(Older) Teamfight Training I
+JUG(Older) Teamfight Training I
+MID(Older) Teamfight Training I
+ADC(Older) Teamfight Training I
+SUP(Older) Teamfight Training I
+TOP(short-term) Teamfight Training I
+JUG(short-term) Teamfight Training I
+MID(short-term) Teamfight Training I
+ADC(short-term) Teamfight Training I
+SUP(short-term) Teamfight Training I
+TOP Teamfight Training II
+JUG Teamfight Training II
+MID Teamfight Training II
+ADC Teamfight Training II
+SUP Teamfight Training II
+TOP(Older) Teamfight Training II
+JUG(Older) Teamfight Training II
+MID(Older) Teamfight Training II
+ADC(Older) Teamfight Training II
+SUP(Older) Teamfight Training II
+TOP(short-term) Teamfight Training II
+JUG(short-term) Teamfight Training II
+MID(short-term) Teamfight Training II
+ADC(short-term) Teamfight Training II
+SUP(short-term) Teamfight Training II
+TOP Teamfight Training III
+JUG Teamfight Training III
+MID Teamfight Training III
+ADC Teamfight Training III
+SUP Teamfight Training III
+TOP(Older) Teamfight Training III
+JUG(Older) Teamfight Training III
+MID(Older) Teamfight Training III
+ADC(Older) Teamfight Training III
+SUP(Older) Teamfight Training III
+TOP(short-term) Teamfight Training III
+JUG(short-term) Teamfight Training III
+MID(short-term) Teamfight Training III
+ADC(short-term) Teamfight Training III
+SUP(short-term) Teamfight Training III
+TOP Lane Training I
+JUG Lane Training I
+MID Lane Training I
+ADC Lane Training I
+SUP Lane Training I
+TOP(Older) Lane Training I
+JUG(Older) Lane Training I
+MID(Older) Lane Training I
+ADC(Older) Lane Training I
+SUP(Older) Lane Training I
+TOP(short-term) Lane Training I
+JUG(short-term) Lane Training I
+MID(short-term) Lane Training I
+ADC(short-term) Lane Training I
+SUP(short-term) Lane Training I
+TOP Lane Training II
+JUG Lane Training II
+MID Lane Training II
+ADC Lane Training II
+SUP Lane Training II
+TOP(Older) Lane Training II
+JUG(Older) Lane Training II
+MID(Older) Lane Training II
+ADC(Older) Lane Training II
+SUP(Older) Lane Training II
+TOP(short-term) Lane Training II
+JUG(short-term) Lane Training II
+MID(short-term) Lane Training II
+ADC(short-term) Lane Training II
+SUP(short-term) Lane Training II
+TOP Lane Training III
+JUG Lane Training III
+MID Lane Training III
+ADC Lane Training III
+SUP Lane Training III
+TOP(Older) Lane Training III
+JUG(Older) Lane Training III
+MID(Older) Lane Training III
+ADC(Older) Lane Training III
+SUP(Older) Lane Training III
+TOP(short-term) Lane Training III
+JUG(short-term) Lane Training III
+MID(short-term) Lane Training III
+ADC(short-term) Lane Training III
+SUP(short-term) Lane Training III
+TOP PushTower Training I
+JUG PushTower Training I
+MID PushTower Training I
+ADC PushTower Training I
+SUP PushTower Training I
+TOP(Older) PushTower Training I
+JUG(Older) PushTower Training I
+MID(Older) PushTower Training I
+ADC(Older) PushTower Training I
+SUP(Older) PushTower Training I
+TOP(short-term) PushTower Training I
+JUG(short-term) PushTower Training I
+MID(short-term) PushTower Training I
+ADC(short-term) PushTower Training I
+SUP(short-term) PushTower Training I
+TOP PushTower Training II
+JUG PushTower Training II
+MID PushTower Training II
+ADC PushTower Training II
+SUP PushTower Training II
+TOP(Older) PushTower Training II
+JUG(Older) PushTower Training II
+MID(Older) PushTower Training II
+ADC(Older) PushTower Training II
+SUP(Older) PushTower Training II
+TOP(short-term) PushTower Training II
+JUG(short-term) PushTower Training II
+MID(short-term) PushTower Training II
+ADC(short-term) PushTower Training II
+SUP(short-term) PushTower Training II
+TOP PushTower Training III
+JUG PushTower Training III
+MID PushTower Training III
+ADC PushTower Training III
+SUP PushTower Training III
+TOP(Older) PushTower Training III
+JUG(Older) PushTower Training III
+MID(Older) PushTower Training III
+ADC(Older) PushTower Training III
+SUP(Older) PushTower Training III
+TOP(short-term) PushTower Training III
+JUG(short-term) PushTower Training III
+MID(short-term) PushTower Training III
+ADC(short-term) PushTower Training III
+SUP(short-term) PushTower Training III
+TOP Defense Training I
+JUG Defense Training I
+MID Defense Training I
+ADC Defense Training I
+SUP Defense Training I
+TOP(Older) Defense Training I
+JUG(Older) Defense Training I
+MID(Older) Defense Training I
+ADC(Older) Defense Training I
+SUP(Older) Defense Training I
+TOP(short-term) Defense Training I
+JUG(short-term) Defense Training I
+MID(short-term) Defense Training I
+ADC(short-term) Defense Training I
+SUP(short-term) Defense Training I
+TOP Defense Training II
+JUG Defense Training II
+MID Defense Training II
+ADC Defense Training II
+SUP Defense Training II
+TOP(Older) Defense Training II
+JUG(Older) Defense Training II
+MID(Older) Defense Training II
+ADC(Older) Defense Training II
+SUP(Older) Defense Training II
+TOP(short-term) Defense Training II
+JUG(short-term) Defense Training II
+MID(short-term) Defense Training II
+ADC(short-term) Defense Training II
+SUP(short-term) Defense Training II
+TOP Defense Training III
+JUG Defense Training III
+MID Defense Training III
+ADC Defense Training III
+SUP Defense Training III
+TOP(Older) Defense Training III
+JUG(Older) Defense Training III
+MID(Older) Defense Training III
+ADC(Older) Defense Training III
+SUP(Older) Defense Training III
+TOP(short-term) Defense Training III
+JUG(short-term) Defense Training III
+MID(short-term) Defense Training III
+ADC(short-term) Defense Training III
+SUP(short-term) Defense Training III
+Entryfragger Aim Training I
+Support Aim Training I
+IGL Aim Training I
+Lurker Aim Training I
+Sniper Aim Training I
+Entryfragger(Older) Aim Training I
+Support(Older) Aim Training I
+IGL(Older) Aim Training I
+Lurker(Older) Aim Training I
+Sniper(Older) Aim Training I
+Entryfragger(short-term) Aim Training I
+Support(short-term) Aim Training I
+IGL(short-term) Aim Training I
+Lurker(short-term) Aim Training I
+Sniper(short-term) Aim Training I
+Entryfragger Aim Training II
+Support Aim Training II
+IGL Aim Training II
+Lurker Aim Training II
+Sniper Aim Training II
+Entryfragger(Older) Aim Training II
+Support(Older) Aim Training II
+IGL(Older) Aim Training II
+Lurker(Older) Aim Training II
+Sniper(Older) Aim Training II
+Entryfragger(short-term) Aim Training II
+Support(short-term) Aim Training II
+IGL(short-term) Aim Training II
+Lurker(short-term) Aim Training II
+Sniper(short-term) Aim Training II
+Entryfragger Aim Training III
+Support Aim Training III
+IGL Aim Training III
+Lurker Aim Training III
+Sniper Aim Training III
+Entryfragger(Older) Aim Training III
+Support(Older) Aim Training III
+IGL(Older) Aim Training III
+Lurker(Older) Aim Training III
+Sniper(Older) Aim Training III
+Entryfragger(short-term) Aim Training III
+Support(short-term) Aim Training III
+IGL(short-term) Aim Training III
+Lurker(short-term) Aim Training III
+Sniper(short-term) Aim Training III
+Entryfragger Teamfight Training I
+Support Teamfight Training I
+IGL Teamfight Training I
+Lurker Teamfight Training I
+Sniper Teamfight Training I
+Entryfragger(Older) Teamfight Training I
+Support(Older) Teamfight Training I
+IGL(Older) Teamfight Training I
+Lurker(Older) Teamfight Training I
+Sniper(Older) Teamfight Training I
+Entryfragger(short-term) Teamfight Training I
+Support(short-term) Teamfight Training I
+IGL(short-term) Teamfight Training I
+Lurker(short-term) Teamfight Training I
+Sniper(short-term) Teamfight Training I
+Entryfragger Teamfight Training II
+Support Teamfight Training II
+IGL Teamfight Training II
+Lurker Teamfight Training II
+Sniper Teamfight Training II
+Entryfragger(Older) Teamfight Training II
+Support(Older) Teamfight Training II
+IGL(Older) Teamfight Training II
+Lurker(Older) Teamfight Training II
+Sniper(Older) Teamfight Training II
+Entryfragger(short-term) Teamfight Training II
+Support(short-term) Teamfight Training II
+IGL(short-term) Teamfight Training II
+Lurker(short-term) Teamfight Training II
+Sniper(short-term) Teamfight Training II
+Entryfragger Teamfight Training III
+Support Teamfight Training III
+IGL Teamfight Training III
+Lurker Teamfight Training III
+Sniper Teamfight Training III
+Entryfragger(Older) Teamfight Training III
+Support(Older) Teamfight Training III
+IGL(Older) Teamfight Training III
+Lurker(Older) Teamfight Training III
+Sniper(Older) Teamfight Training III
+Entryfragger(short-term) Teamfight Training III
+Support(short-term) Teamfight Training III
+IGL(short-term) Teamfight Training III
+Lurker(short-term) Teamfight Training III
+Sniper(short-term) Teamfight Training III
+Email
+This is the Email list, it can be displayed by selecting mail types.
+Email
+By clicking on the emails on the left shows the corresponding message content.  You will receive a variety of email everyday that includes the reminders, sponsorship, pregame analysis, financial expenditure, and player market observation.
+Schedule
+Check the match schedule for the team. During the transfer period, you can negotiate a transfer with other club players or sell your own players.
+Team Member
+The basic information of the player.
+The player's contract information, you can put the player on sale, firing and renewal.
+Players' attributes, physical and mental status have a great impact on players abilities, and maintaining a good condition is important for the competition and training.
+The player's training schedule.
+Team
+The basic information of the team.
+Team can recruit up to 10 players.
+The team's current ranking in the league, which can qualify for a promotion or demotion.
+The team's next game, and the most recent record.
+You can switch to the tactical panel by the Tab button.
+Tactic
+Tactical options.
+The overall setting of the team.
+Player Settings.
+The overall setting of the team.
+Player Settings.
+Training
+Player's information.
+Training
+Training intensity, reasonable arrangement of training intensity, do not overconsume the player's physiological status, adjust the player's physical status and mental status recovery ratio.
+Training
+Arrange training plans.
+Training
+Training report, player's recent ability value change.
+Trade
+You can set the search filter and find the player you want.
+Trade
+The free market, it has high potential young players, also have valuable older players transfer center, in the transfer period club players will appear in the center if they are on sale, you can add your favorite players to your observation list.
+Trade
+The Player list, you can negotiate with players to transfer by the transfer button.
+Facility
+You can develop your club by building and upgrading the facilities. Each level of the facility unlocks a different function room. You can make them more effective by upgrading them. Some special options will be available at the higher level. \nPlease do not upgrade your facility too quickly. Each facility spends some money every day for maintenance. Especially the more advanced facilities will spend you more money.
+Facility
+The detailed introduction to every rooms, includes the function introduction, building, and upgrading of the room.
+Finance
+You can check the financial situation of the past season.
+Finance
+The financial situation for this season, includes all expenditure and income. Reasonable player wage, upgrade club facilities, create endorsement income, ensure good financial situation can avoid club bankruptcy.
+Welcome
+Welcome to your {0: S} club, we will give you a brief overview of club management.
+Main
+Let's start with the main interface.
+Main
+This is the top functional area, which includes club information, current capital, current date, navigation and setting button.
+Main
+This is the bottom functional area, which includes mail, schedule, team, training, transfer, construction and finance.
+Main
+This is Continue button,the game will run day by day.

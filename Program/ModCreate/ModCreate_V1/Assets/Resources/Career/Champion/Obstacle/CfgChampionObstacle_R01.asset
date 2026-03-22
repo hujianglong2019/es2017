@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3e474d2ab50bde84786c4caf8ffe0b3f, type: 3}
+  m_Name: CfgChampionObstacle_R01
+  m_EditorClassIdentifier: 
+  _weight: 1
+  _canFlipHorizontal: 1
+  _mapWidth: 12
+  _mapHeight: 7
+  _obstacles:
+  - _randomPlace: 1
+    _randomPlaceCountMin: 0
+    _randomPlaceCountMax: 0
+    _isBorder: 0
+    _positions:
+    - x: 0
+      y: 0
+    - x: 1
+      y: 0
+  - _randomPlace: 1
+    _randomPlaceCountMin: 3
+    _randomPlaceCountMax: 6
+    _isBorder: 0
+    _positions:
+    - x: 5
+      y: 0

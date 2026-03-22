@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22e2bc9f6b542c84ea73e638dee1d3a2, type: 3}
+  m_Name: ModChampionDistributionManager
+  m_EditorClassIdentifier: 
+  _ChampionDistributions:
+  - {fileID: 11400000, guid: 332185ea5361a0e439c7c277b507d453, type: 2}
+  - {fileID: 11400000, guid: 68f615703783f0941b06ca66321f485e, type: 2}
+  - {fileID: 11400000, guid: d9a1c0b4e82287543a59a51c6d764e19, type: 2}
+  - {fileID: 11400000, guid: fe7ea49294a473d469666806e47f4b0e, type: 2}
+  - {fileID: 11400000, guid: 8fcb3ff41ea4e2448b5bf39c10560f80, type: 2}

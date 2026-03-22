@@ -1,0 +1,391 @@
+fileFormatVersion: 2
+guid: abeea89ee4c912044b4f1f0744fd432f
+timeCreated: 1510109302
+licenseType: Pro
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: icon_assassin
+    21300002: icon_interference1
+    21300004: icon_interference2
+    21300006: icon_output1
+    21300008: icon_output2
+    21300010: icon_poke
+    21300012: icon_striker
+    21300014: icon_support
+    21300016: icon_supporter
+    21300018: icon_tanks
+    21300020: icon_The-mage
+    21300022: icon_warrior
+    21300024: icon_character_Assassin
+    21300026: icon_character_Fighters
+    21300028: icon_character_Master
+    21300030: icon_character_Shooter
+    21300032: icon_character_Support
+    21300034: icon_character_Tank
+    21300036: icon_skill_Creeps
+    21300038: icon_skill_Harry
+    21300040: icon_skill_MeleeBurst
+    21300042: icon_skill_MeleeContinuous
+    21300044: icon_skill_RemotePoke
+    21300046: icon_skill_Support
+    21300048: icon_skill_common
+    21300050: icon_skill_Common
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: 16
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: icon_character_Assassin
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 385
+        width: 115
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5217391, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -56, y: 63}
+        - {x: -56, y: -1}
+        - {x: -53, y: -6}
+        - {x: -46, y: -4}
+        - {x: -34, y: -63}
+        - {x: 27, y: -63}
+        - {x: 55, y: -42}
+        - {x: 55, y: 63}
+    - name: icon_character_Fighters
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 383
+        width: 111
+        height: 128
+      alignment: 9
+      pivot: {x: 0.46846846, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 41, y: 7}
+        - {x: 43, y: 36}
+        - {x: 21, y: 64}
+        - {x: -21, y: 64}
+        - {x: -52, y: 38}
+        - {x: -52, y: 36}
+        - {x: -37, y: 20}
+        - {x: -26, y: 13}
+        - {x: -23, y: 13}
+        - {x: -20, y: 14}
+        - {x: -20, y: 15}
+        - {x: -24, y: 11}
+        - {x: -22, y: 5}
+        - {x: -48, y: 10}
+        - {x: -52, y: 9}
+        - {x: -52, y: -39}
+        - {x: -42, y: -64}
+        - {x: 42, y: -64}
+        - {x: 52, y: -49}
+        - {x: 52, y: 9}
+        - {x: 48, y: 9}
+    - name: icon_character_Master
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 253
+        width: 82
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 4, y: 64}
+        - {x: -5, y: 64}
+        - {x: -21, y: 25}
+        - {x: -23, y: 30}
+        - {x: -26, y: 33}
+        - {x: -41, y: 21}
+        - {x: -41, y: -59}
+        - {x: -35, y: -64}
+        - {x: 34, y: -64}
+        - {x: 41, y: -63}
+        - {x: 41, y: 14}
+        - {x: 18, y: 58}
+    - name: icon_character_Shooter
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1
+        width: 121
+        height: 122
+      alignment: 9
+      pivot: {x: 0.49586776, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 61, y: 61}
+        - {x: 6, y: 61}
+        - {x: -3, y: 59}
+        - {x: -18, y: 50}
+        - {x: -22, y: 48}
+        - {x: -60, y: 51}
+        - {x: -60, y: 39}
+        - {x: -41, y: -10}
+        - {x: -20, y: -50}
+        - {x: -14, y: -58}
+        - {x: -10, y: -61}
+        - {x: -5, y: -61}
+        - {x: -5, y: -60}
+        - {x: 46, y: -10}
+        - {x: 61, y: 25}
+    - name: icon_character_Support
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 10
+        width: 128
+        height: 111
+      alignment: 9
+      pivot: {x: 0.5, y: 0.46846846}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -63, y: 52}
+        - {x: -64, y: 49}
+        - {x: -64, y: -24}
+        - {x: -32, y: -52}
+        - {x: 29, y: -52}
+        - {x: 64, y: -31}
+        - {x: 64, y: 52}
+      - - {x: -17, y: 44}
+        - {x: -20, y: 38}
+        - {x: -20, y: 30}
+        - {x: -15, y: 27}
+        - {x: 18, y: 27}
+        - {x: 20, y: 31}
+        - {x: 20, y: 41}
+        - {x: 13, y: 44}
+    - name: icon_character_Tank
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 385
+        width: 123
+        height: 126
+      alignment: 9
+      pivot: {x: 0.5203252, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -41, y: 63}
+        - {x: -57, y: 55}
+        - {x: -57, y: -63}
+        - {x: 19, y: -63}
+        - {x: 45, y: -53}
+        - {x: 58, y: -20}
+        - {x: 58, y: 28}
+        - {x: 46, y: 63}
+    - name: icon_skill_Common
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 383
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -19, y: 64}
+        - {x: -58, y: 44}
+        - {x: -58, y: -36}
+        - {x: -26, y: -64}
+        - {x: 19, y: -64}
+        - {x: 58, y: -46}
+        - {x: 58, y: 37}
+        - {x: 27, y: 64}
+      - - {x: -21, y: 2}
+        - {x: -26, y: 8}
+        - {x: -31, y: 8}
+        - {x: -31, y: -10}
+        - {x: -28, y: -23}
+        - {x: -16, y: -23}
+        - {x: -16, y: -10}
+        - {x: -18, y: -5}
+      - - {x: 31, y: 7}
+        - {x: 30, y: 8}
+        - {x: 25, y: 8}
+        - {x: 17, y: -3}
+        - {x: 17, y: -21}
+        - {x: 19, y: -23}
+        - {x: 22, y: -23}
+        - {x: 25, y: -17}
+        - {x: 31, y: -4}
+    - name: icon_skill_Creeps
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 253
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 64}
+        - {x: -13, y: 64}
+        - {x: -58, y: 42}
+        - {x: -58, y: -45}
+        - {x: -16, y: -64}
+        - {x: 27, y: -64}
+        - {x: 57, y: -47}
+        - {x: 58, y: -40}
+        - {x: 58, y: 45}
+    - name: icon_skill_Harry
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 123
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 64}
+        - {x: -13, y: 64}
+        - {x: -58, y: 42}
+        - {x: -58, y: -45}
+        - {x: -16, y: -64}
+        - {x: 27, y: -64}
+        - {x: 57, y: -47}
+        - {x: 58, y: -40}
+        - {x: 58, y: 45}
+      - - {x: 35, y: 11}
+        - {x: 18, y: 2}
+        - {x: 18, y: -16}
+        - {x: 19, y: -19}
+        - {x: 34, y: -19}
+        - {x: 49, y: -1}
+        - {x: 49, y: 11}
+    - name: icon_skill_MeleeBurst
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 255
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 64}
+        - {x: -13, y: 64}
+        - {x: -58, y: 42}
+        - {x: -58, y: -45}
+        - {x: -16, y: -64}
+        - {x: 27, y: -64}
+        - {x: 57, y: -47}
+        - {x: 58, y: -40}
+        - {x: 58, y: 45}
+    - name: icon_skill_MeleeContinuous
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 125
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 64}
+        - {x: -13, y: 64}
+        - {x: -58, y: 42}
+        - {x: -58, y: -45}
+        - {x: -16, y: -64}
+        - {x: 27, y: -64}
+        - {x: 57, y: -47}
+        - {x: 58, y: -40}
+        - {x: 58, y: 45}
+    - name: icon_skill_RemotePoke
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 255
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 64}
+        - {x: -13, y: 64}
+        - {x: -58, y: 42}
+        - {x: -58, y: -45}
+        - {x: -16, y: -64}
+        - {x: 27, y: -64}
+        - {x: 57, y: -47}
+        - {x: 58, y: -40}
+        - {x: 58, y: 45}
+    - name: icon_skill_Support
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 125
+        width: 116
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: 26, y: 64}
+        - {x: -13, y: 64}
+        - {x: -58, y: 42}
+        - {x: -58, y: -45}
+        - {x: -16, y: -64}
+        - {x: 27, y: -64}
+        - {x: 57, y: -47}
+        - {x: 58, y: -40}
+        - {x: 58, y: 45}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

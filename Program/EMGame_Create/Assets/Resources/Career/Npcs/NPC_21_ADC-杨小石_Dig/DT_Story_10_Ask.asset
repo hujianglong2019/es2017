@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_Story_10_Ask
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-3844.0,"y":-3637.0},"zoomFactor":0.7500056,"nodes":[{"statement":{"_npc":21,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1010"},"_position":{"x":5760.0,"y":5073.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1020"},"_position":{"x":5771.0,"y":5156.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"availableChoices":[{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1030"}},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1040"}}],"_position":{"x":5836.0,"y":5267.0},"$type":"NodeCanvas.DialogueTrees.MultipleChoiceNode","$id":"6"},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1060"},"_position":{"x":5603.0,"y":5589.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"12"},{"statement":{"_npc":21,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1070"},"_position":{"x":5631.0,"y":5689.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"14"},{"_action":{"_dialog":1,"$type":"NodeCanvas.Tasks.Actions.DialogStart"},"_position":{"x":5702.0,"y":5790.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"16"},{"statement":{"_npc":21,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_05.COMMON_DIG.STORY_10.ASK.DAY_STORY_WORD_1050"},"_position":{"x":5947.0,"y":5470.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"18"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"12"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"12"},"_targetNode":{"$ref":"14"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"14"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: b30d73c94291bef438cae6036649247e, type: 2}
+  _deserializationFailed: 0
+  _actorParameters: []

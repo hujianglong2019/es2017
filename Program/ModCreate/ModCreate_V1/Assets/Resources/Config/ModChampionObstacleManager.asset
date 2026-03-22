@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9e23e10d3ac6a034783de5c6a8aa9e74, type: 3}
+  m_Name: ModChampionObstacleManager
+  m_EditorClassIdentifier: 
+  _ChampionObstacles:
+  - {fileID: 11400000, guid: e096bef5a56a2894788e8e269c1edab0, type: 2}
+  - {fileID: 11400000, guid: 0ca1c126062aefe43ab285107e302eb9, type: 2}
+  - {fileID: 11400000, guid: bd9275f78f0a4a241baa6e25ff449005, type: 2}
+  - {fileID: 11400000, guid: e4248fd6b18209c4c88a410d05677b02, type: 2}

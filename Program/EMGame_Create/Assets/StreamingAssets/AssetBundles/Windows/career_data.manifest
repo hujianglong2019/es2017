@@ -1,0 +1,106 @@
+ManifestFileVersion: 0
+CRC: 2732164516
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 615c6aa0784a5e5d83b412f9062e12ec
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: a1bdc597f29f1b3cea0a37f22c8e4271
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 61
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: c835a621353186f44b5de0d9e656a4df, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: c8ef26b14e2560b4685713bcecdde63f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2b5fd1e232c10014c8cfd907b840d03c, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: b8e29a536e452cc4eb568d103abb9d76, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 7a5becb3aebdc534880e3341253e5849, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a1f70204c5e980948be84d61876f9e09, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 26f31414bc86f034095324525c154d3a, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a653d5244763e5043910a678b6a8798f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 6f6931a4bda413448ba3bd79609ddd51, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 22fcdb05fd598a74d82189ca2a4df7ea, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 791cb6a5df4a8ee4daead51ab5b180e7, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: f508b7a52d8a23a4eb08b63fcb2b4d04, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cf998be5ec604b746a93aaa46059e214, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 8a15be86b0a5c554f87e7f5e412935c2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: fd7798960558a8f4b9599107a3ee56cb, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4d4589b64f2c27a4d83360f273053c51, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2b66f55963cc0d941ad0dcfe4e857cd9, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: affce9d90bf30f04dabd99e169e5e550, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 4323570a9cac3ee4fbfed2921e99e16e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 3e474d2ab50bde84786c4caf8ffe0b3f, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: d5a8118ad9d18ef409612603e5228a73, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2a03ab9a42ce00849946416edd036dc4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a0660f9b0b1f1774698aa0149f5a13e4, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1e60d32c594e7414ea7e24ba8ced9536, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 9e23e10d3ac6a034783de5c6a8aa9e74, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: cf9e6efd43a91054bb00bca3c817aff6, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 22e2bc9f6b542c84ea73e638dee1d3a2, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 1e45fcbfca74cce4287efecc92a04254, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 212
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+Assets:
+- Assets/Resources/Config/ModTalentManager.asset
+- Assets/Resources/Config/ModStoreManager.asset
+- Assets/Resources/Config/ModGoodsManager.asset
+- Assets/Resources/Config/ModChampionDistributionManager.asset
+- Assets/Resources/Config/ModNPCManager.asset
+- Assets/Resources/Config/ModTalentSkillEffectManager.asset
+- Assets/Resources/Config/ModChampionObstacleManager.asset
+- Assets/Resources/Config/ModTrainPlanManager.asset
+- Assets/Resources/Config/ModSceneManager.asset
+- Assets/Resources/Config/ModLadderGoalManager.asset
+- Assets/Resources/Config/ModTeamManager.asset
+- Assets/Resources/Config/ModScheduleManager.asset
+- Assets/Resources/Config/ModPlayerManager.asset
+- Assets/Resources/Config/ModRoleManager.asset
+- Assets/Resources/Config/ModTalentSkillManager.asset
+Dependencies: []

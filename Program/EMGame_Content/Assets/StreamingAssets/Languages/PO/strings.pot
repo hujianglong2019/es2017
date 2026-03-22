@@ -1,0 +1,190 @@
+﻿"Application: MyGame
+"
+"POT Version: 2.0
+"
+
+#. STRINGS.ITEM.BUILDING.GARSSDOOR
+msgctxt "STRINGS.ITEM.BUILDING.GARSSDOOR"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.BUILDING.GARSSDOOR
+msgctxt "STRINGS.ITEM.BUILDING.GARSSDOOR"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.BUILDING.ROOMWALL_STONE_1
+msgctxt "STRINGS.ITEM.BUILDING.ROOMWALL_STONE_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.BUILDING.ROOMWALL_STONE_1
+msgctxt "STRINGS.ITEM.BUILDING.ROOMWALL_STONE_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.BUILDING.WORKSTATION_1
+msgctxt "STRINGS.ITEM.BUILDING.WORKSTATION_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.BUILDING.WORKSTATION_1
+msgctxt "STRINGS.ITEM.BUILDING.WORKSTATION_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.GARSSBED
+msgctxt "STRINGS.ITEM.GARSSBED"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.GARSSBED
+msgctxt "STRINGS.ITEM.GARSSBED"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.MAILBOX
+msgctxt "STRINGS.ITEM.MAILBOX"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.MAILBOX
+msgctxt "STRINGS.ITEM.MAILBOX"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.MATERIALS.GRASS_1
+msgctxt "STRINGS.ITEM.MATERIALS.GRASS_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.MATERIALS.GRASS_1
+msgctxt "STRINGS.ITEM.MATERIALS.GRASS_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.MATERIALS.WOOD_1
+msgctxt "STRINGS.ITEM.MATERIALS.WOOD_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.MATERIALS.WOOD_1
+msgctxt "STRINGS.ITEM.MATERIALS.WOOD_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.RESOURCES.GRASS_1_RESOURCE
+msgctxt "STRINGS.ITEM.RESOURCES.GRASS_1_RESOURCE"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.RESOURCES.GRASS_1_RESOURCE
+msgctxt "STRINGS.ITEM.RESOURCES.GRASS_1_RESOURCE"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.RESOURCES.STONE_1_RESOURCE
+msgctxt "STRINGS.ITEM.RESOURCES.STONE_1_RESOURCE"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.RESOURCES.STONE_1_RESOURCE
+msgctxt "STRINGS.ITEM.RESOURCES.STONE_1_RESOURCE"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.RESOURCES.TREE_1
+msgctxt "STRINGS.ITEM.RESOURCES.TREE_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.RESOURCES.TREE_1
+msgctxt "STRINGS.ITEM.RESOURCES.TREE_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.ROOMBLUEPRINT_INN
+msgctxt "STRINGS.ITEM.ROOMBLUEPRINT_INN"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.ROOMBLUEPRINT_INN
+msgctxt "STRINGS.ITEM.ROOMBLUEPRINT_INN"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.ROOMBLUEPRINT_RATHAUS
+msgctxt "STRINGS.ITEM.ROOMBLUEPRINT_RATHAUS"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.ROOMBLUEPRINT_RATHAUS
+msgctxt "STRINGS.ITEM.ROOMBLUEPRINT_RATHAUS"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.TOOLS.AXE_1
+msgctxt "STRINGS.ITEM.TOOLS.AXE_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.TOOLS.AXE_1
+msgctxt "STRINGS.ITEM.TOOLS.AXE_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.TOOLS.PICKAXE_1
+msgctxt "STRINGS.ITEM.TOOLS.PICKAXE_1"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.TOOLS.PICKAXE_1
+msgctxt "STRINGS.ITEM.TOOLS.PICKAXE_1"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.TORCH
+msgctxt "STRINGS.ITEM.TORCH"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.TORCH
+msgctxt "STRINGS.ITEM.TORCH"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.ITEM.WOODTABLE
+msgctxt "STRINGS.ITEM.WOODTABLE"
+msgid "desc"
+msgstr ""
+
+#. STRINGS.ITEM.WOODTABLE
+msgctxt "STRINGS.ITEM.WOODTABLE"
+msgid "itemname"
+msgstr ""
+
+#. STRINGS.NEW_CATEGORY_1
+msgctxt "STRINGS.NEW_CATEGORY_1"
+msgid "new_content_0"
+msgstr ""
+
+#. STRINGS.NEW_CATEGORY_2
+msgctxt "STRINGS.NEW_CATEGORY_2"
+msgid "new_content_0"
+msgstr ""
+
+#. STRINGS.NEW_CATEGORY_3
+msgctxt "STRINGS.NEW_CATEGORY_3"
+msgid "new_content_0"
+msgstr ""
+
+#. STRINGS.ROOM.INN
+msgctxt "STRINGS.ROOM.INN"
+msgid "name"
+msgstr ""
+
+#. STRINGS.ROOM.RATHAUS
+msgctxt "STRINGS.ROOM.RATHAUS"
+msgid "name"
+msgstr ""
+

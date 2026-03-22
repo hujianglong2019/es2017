@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_Story_06_Ask
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-2366.0,"y":-2538.0},"zoomFactor":0.5093151,"nodes":[{"statement":{"_npc":17,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1001"},"_position":{"x":5499.0,"y":5477.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_npc":17,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1002"},"_position":{"x":5488.0,"y":5570.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1003"},"_position":{"x":5458.0,"y":5667.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"6"},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1004"},"_position":{"x":5446.0,"y":5755.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"8"},{"availableChoices":[{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1005"}},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1006"}}],"_position":{"x":5487.0,"y":5888.0},"$type":"NodeCanvas.DialogueTrees.MultipleChoiceNode","$id":"10"},{"statement":{"_npc":17,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1007"},"_position":{"x":5345.0,"y":6102.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"16"},{"statement":{"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1009"},"_position":{"x":5308.0,"y":6313.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"18"},{"statement":{"_npc":17,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1010"},"_position":{"x":5355.0,"y":6409.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"20"},{"_action":{"_dialog":1,"$type":"NodeCanvas.Tasks.Actions.DialogStart"},"_position":{"x":5365.0,"y":6500.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"22"},{"statement":{"_npc":17,"_text":"STRINGS.CAREER.ROLES.PLAYERTEAM_MATE_01.STORY_EVENT_DIG.STORY_06.ASK.NPC_STORY_WORD_1008"},"_position":{"x":5636.0,"y":6105.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"24"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"24"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"18"},"_targetNode":{"$ref":"20"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"20"},"_targetNode":{"$ref":"22"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 0f43e22a0b8513e4caacf11ea6e78117, type: 2}
+  _deserializationFailed: 0
+  _actorParameters: []

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_Story_07_Ask
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-5268.0,"y":-5944.0},"nodes":[{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1001"},"_position":{"x":5554.0,"y":5914.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1002"},"_position":{"x":5588.0,"y":5994.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1003"},"_position":{"x":5577.0,"y":6080.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"6"},{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1004"},"_position":{"x":5592.0,"y":6160.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"8"},{"availableChoices":[{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1005"}},{"statement":{"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1006"}}],"_position":{"x":5653.0,"y":6241.0},"$type":"NodeCanvas.DialogueTrees.MultipleChoiceNode","$id":"10"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1007"},"_position":{"x":5553.0,"y":6390.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"16"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1009"},"_position":{"x":5493.0,"y":6577.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"18"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1010"},"_position":{"x":5543.0,"y":6653.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"20"},{"_action":{"_dialog":1,"$type":"NodeCanvas.Tasks.Actions.DialogStart"},"_position":{"x":5548.0,"y":6730.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"22"},{"statement":{"_npc":12,"_text":"STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.COMMON_DIG.STORY_07.ASK.DAY_STORY_WORD_1008"},"_position":{"x":5792.0,"y":6388.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"24"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"24"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"18"},"_targetNode":{"$ref":"20"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"20"},"_targetNode":{"$ref":"22"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences:
+  - {fileID: 0}
+  - {fileID: 11400000, guid: 66c3da1fae1dd344cb5832c930237b53, type: 2}
+  _deserializationFailed: 0
+  _actorParameters: []

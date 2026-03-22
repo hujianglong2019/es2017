@@ -1,0 +1,55 @@
+--[[
+	引导配置表 
+]]
+
+
+
+CfgTutorialUI={
+	["GameMain"]={
+		name="GameMain",
+		description="主界面"
+
+	},
+	["Email"]={
+		name="Email",
+		description="邮件"
+
+	},
+	["Calendar"]={
+		name="Calendar",
+		description="日程"
+
+	},
+	["Team"]={
+		name="Team",
+		description="战队"
+
+	},
+	["Training"]={
+		name="Training",
+		description="训练"
+
+	},
+	["Transfer"]={
+		name="Transfer",
+		description="交易"
+
+	},
+	["Facility"]={
+		name="Facility",
+		description="建设"
+
+	},
+	["FinanceReport"]={
+		name="FinanceReport",
+		description="财报"
+
+	},
+	["TeamMember"]={
+		name="TeamMember",
+		description="选手"
+
+	}
+}
+
+

@@ -1,0 +1,150 @@
+--[[
+	FPS 战术
+]]
+
+
+
+CfgFpsTactic={
+	[1]={
+		id=1,
+		name="RUSH B",
+		description="sent.fpstactic1",
+		tempo=0
+
+	},
+	[2]={
+		id=2,
+		name="RUSH A LONG",
+		description="sent.fpstactic2",
+		tempo=0
+
+	},
+	[3]={
+		id=3,
+		name="131MID2B",
+		description="sent.fpstactic3",
+		tempo=0
+
+	},
+	[4]={
+		id=4,
+		name="Split A",
+		description="sent.fpstactic4",
+		tempo=3
+
+	},
+	[5]={
+		id=5,
+		name="Split A-2",
+		description="sent.fpstactic5",
+		tempo=2
+
+	},
+	[6]={
+		id=6,
+		name="Fake A Split B",
+		description="sent.fpstactic6",
+		tempo=4
+
+	},
+	[7]={
+		id=7,
+		name="4 Rush A Long",
+		description="sent.fpstactic7",
+		tempo=0
+
+	},
+	[8]={
+		id=8,
+		name="Catwalk Rush",
+		description="sent.fpstactic8",
+		tempo=1
+
+	},
+	[9]={
+		id=9,
+		name="2-3 Split B",
+		description="sent.fpstactic9",
+		tempo=3
+
+	},
+	[10]={
+		id=10,
+		name="Fake A Mid2B",
+		description="sent.fpstactic10",
+		tempo=4
+
+	},
+	[11]={
+		id=11,
+		name="131Catwalk",
+		description="sent.fpstactic11",
+		tempo=0
+
+	},
+	[12]={
+		id=12,
+		name="122Split A",
+		description="sent.fpstactic12",
+		tempo=3
+
+	},
+	[10001]={
+		id=10001,
+		name="Default 212",
+		description="sent.fpstactic10001",
+		tempo=4
+
+	},
+	[10002]={
+		id=10002,
+		name="Default 311",
+		description="sent.fpstactic10002",
+		tempo=4
+
+	},
+	[10003]={
+		id=10003,
+		name="Default 221",
+		description="sent.fpstactic10003",
+		tempo=4
+
+	},
+	[10004]={
+		id=10004,
+		name="B Tunnel Push",
+		description="sent.fpstactic10004",
+		tempo=1
+
+	},
+	[10005]={
+		id=10005,
+		name="3 A Long Anti-Rush",
+		description="sent.fpstactic10005",
+		tempo=1
+
+	},
+	[10006]={
+		id=10006,
+		name="Lower Push",
+		description="sent.fpstactic10006",
+		tempo=2
+
+	},
+	[10007]={
+		id=10007,
+		name="Mid Push",
+		description="sent.fpstactic10007",
+		tempo=0
+
+	},
+	[10008]={
+		id=10008,
+		name="Catwalk Push Pistol",
+		description="sent.fpstactic10008",
+		tempo=3
+
+	}
+}
+
+

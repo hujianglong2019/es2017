@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &143804
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 402180}
+  - component: {fileID: 11447768}
+  m_Layer: 0
+  m_Name: AutoTestManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!4 &402180
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 143804}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &11447768
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 143804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fa32315eb2c5d941b6259d1a08e135b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _deltaTime: 0.1
+  _commonEvents:
+  - _enable: 1
+    _ui: 8
+    _actions:
+    - _actionTarget: MaintenanceFee/Btn
+      _actionType: 0
+      _emailType: 24
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk
+      _actionType: 0
+      _emailType: 4
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 6
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk
+      _actionType: 0
+      _emailType: 26
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: btnOK (1)
+      _actionType: 0
+      _emailType: 29
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 25
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 10
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 23
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 0
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: btnOK (2)
+      _actionType: 0
+      _emailType: 16
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: btnOK (1)
+      _actionType: 0
+      _emailType: 18
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: btnOK (1)
+      _actionType: 0
+      _emailType: 27
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 12
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 15
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk
+      _actionType: 0
+      _emailType: 28
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk (1)
+      _actionType: 0
+      _emailType: 32
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: CupList/BtnAuto
+      _actionType: 0
+      _emailType: 2
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk
+      _actionType: 0
+      _emailType: 2
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk
+      _actionType: 0
+      _emailType: 30
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: BtnOk
+      _actionType: 0
+      _emailType: 31
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn
+      _actionType: 0
+      _emailType: 34
+      _buttonTarget: {fileID: 0}
+  - _enable: 1
+    _ui: 22
+    _actions:
+    - _actionTarget: Btn_StartMatch
+      _actionType: 0
+      _emailType: 0
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Btn_StartMatch
+      _actionType: 0
+      _emailType: 0
+      _buttonTarget: {fileID: 0}
+  - _enable: 1
+    _ui: 2
+    _actions:
+    - _actionTarget: Btn_Next
+      _actionType: 0
+      _emailType: 0
+      _buttonTarget: {fileID: 0}
+  - _enable: 1
+    _ui: 52
+    _actions:
+    - _actionTarget: Pass
+      _actionType: 0
+      _emailType: 0
+      _buttonTarget: {fileID: 0}
+    - _actionTarget: Pass
+      _actionType: 0
+      _emailType: 0
+      _buttonTarget: {fileID: 0}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 143804}
+  m_IsPrefabParent: 1

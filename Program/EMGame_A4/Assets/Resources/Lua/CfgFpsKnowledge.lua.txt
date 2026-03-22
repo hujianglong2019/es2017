@@ -1,0 +1,903 @@
+--[[
+	设施配置表 
+	
+	
+	
+	
+]]
+
+
+
+
+
+
+
+CfgPlayerFpsKnowledge={
+	[1]={
+		id=1,
+		type="MapKnowledge",
+		name="MapKnowledge",
+		icon="",
+		desc="FpsKnowledge.MapKnowledge_Des"
+
+	},
+	[2]={
+		id=2,
+		type="WeaponKnowledge",
+		name="WeaponKnowledge_Desert",
+		icon="icon_desert.png",
+		desc="FpsKnowledge.WeaponKnowledge_Desert_Des"
+
+	},
+	[3]={
+		id=3,
+		type="WeaponKnowledge",
+		name="WeaponKnowledge_AK",
+		icon="icon_ak.png",
+		desc="FpsKnowledge.WeaponKnowledge_AK_Des"
+
+	},
+	[4]={
+		id=4,
+		type="WeaponKnowledge",
+		name="WeaponKnowledge_M4",
+		icon="icon_m4.png",
+		desc="FpsKnowledge.WeaponKnowledge_M4_Des"
+
+	},
+	[5]={
+		id=5,
+		type="WeaponKnowledge",
+		name="WeaponKnowledge_AWP",
+		icon="icom_awp.png",
+		desc="FpsKnowledge.WeaponKnowledge_AWP_Des"
+
+	},
+	[6]={
+		id=6,
+		type="CooperateKnowledge",
+		name="CooperateKnowledge_Crossfire",
+		icon="icon_crossfire.png",
+		desc="FpsKnowledge.CooperateKnowledge_Crossfire_Des"
+
+	},
+	[7]={
+		id=7,
+		type="CooperateKnowledge",
+		name="CooperateKnowledge_Camp",
+		icon="icon_camp.png",
+		desc="FpsKnowledge.CooperateKnowledge_Camp_Des"
+
+	},
+	[8]={
+		id=8,
+		type="CooperateKnowledge",
+		name="CooperateKnowledge_Peek",
+		icon="icon_peek.png",
+		desc="FpsKnowledge.CooperateKnowledge_Peek_Des"
+
+	},
+	[9]={
+		id=9,
+		type="CooperateKnowledge",
+		name="CooperateKnowledge_Push",
+		icon="icon_push.png",
+		desc="FpsKnowledge.CooperateKnowledge_Push_Des"
+
+	},
+	[10]={
+		id=10,
+		type="CooperateKnowledge",
+		name="CooperateKnowledge_Utility",
+		icon="icon_utility.png",
+		desc="FpsKnowledge.CooperateKnowledge_Utility_Des"
+
+	}
+}
+
+CfgPlayerFpsSkill={
+	[1]={
+		id=1,
+		name="枪械·M4之王",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_m4-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高10%"
+
+	},
+	[2]={
+		id=2,
+		name="枪械·M4之王",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_m4-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高15%"
+
+	},
+	[3]={
+		id=3,
+		name="枪械·M4之王",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_m4-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高20%"
+
+	},
+	[4]={
+		id=4,
+		name="枪械·M4之王",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_m4-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高25%"
+
+	},
+	[5]={
+		id=5,
+		name="枪械·M4之王",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_m4-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高30%"
+
+	},
+	[6]={
+		id=6,
+		name="枪械·AK之王",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_ak-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高10%"
+
+	},
+	[7]={
+		id=7,
+		name="枪械·AK之王",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_ak-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高15%"
+
+	},
+	[8]={
+		id=8,
+		name="枪械·AK之王",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_ak-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高20%"
+
+	},
+	[9]={
+		id=9,
+		name="枪械·AK之王",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_ak-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高25%"
+
+	},
+	[10]={
+		id=10,
+		name="枪械·AK之王",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_ak-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高30%"
+
+	},
+	[11]={
+		id=11,
+		name="枪械·AWP之王",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icom_awp-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高10%"
+
+	},
+	[12]={
+		id=12,
+		name="枪械·AWP之王",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icom_awp-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高15%"
+
+	},
+	[13]={
+		id=13,
+		name="枪械·AWP之王",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icom_awp-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高20%"
+
+	},
+	[14]={
+		id=14,
+		name="枪械·AWP之王",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icom_awp-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高25%"
+
+	},
+	[15]={
+		id=15,
+		name="枪械·AWP之王",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icom_awp-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高30%"
+
+	},
+	[16]={
+		id=16,
+		name="枪械·沙鹰之王",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_desert-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高10%"
+
+	},
+	[17]={
+		id=17,
+		name="枪械·沙鹰之王",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_desert-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高15%"
+
+	},
+	[18]={
+		id=18,
+		name="枪械·沙鹰之王",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_desert-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高20%"
+
+	},
+	[19]={
+		id=19,
+		name="枪械·沙鹰之王",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_desert-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高25%"
+
+	},
+	[20]={
+		id=20,
+		name="枪械·沙鹰之王",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_desert-king.png",
+		desc="枪械·M4之王,在使用M4时爆头率提高30%"
+
+	},
+	[21]={
+		id=21,
+		name="防守·无敌架枪",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_Invincible-frame-grab.png",
+		desc="当处于架枪状态，第一枪爆头率提高5%"
+
+	},
+	[22]={
+		id=22,
+		name="防守·无敌架枪",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_Invincible-frame-grab.png",
+		desc="当处于架枪状态，第一枪爆头率提高5%"
+
+	},
+	[23]={
+		id=23,
+		name="防守·无敌架枪",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_Invincible-frame-grab.png",
+		desc="当处于架枪状态，第一枪爆头率提高5%"
+
+	},
+	[24]={
+		id=24,
+		name="防守·无敌架枪",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_Invincible-frame-grab.png",
+		desc="当处于架枪状态，第一枪爆头率提高5%"
+
+	},
+	[25]={
+		id=25,
+		name="防守·无敌架枪",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_Invincible-frame-grab.png",
+		desc="当处于架枪状态，第一枪爆头率提高5%"
+
+	},
+	[26]={
+		id=26,
+		name="防守·交叉火力",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_crossfire-king.png",
+		desc="当与队友形成交叉火力，第一枪爆头率提高5%"
+
+	},
+	[27]={
+		id=27,
+		name="防守·交叉火力",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_crossfire-king.png",
+		desc="当与队友形成交叉火力，第一枪爆头率提高5%"
+
+	},
+	[28]={
+		id=28,
+		name="防守·交叉火力",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_crossfire-king.png",
+		desc="当与队友形成交叉火力，第一枪爆头率提高5%"
+
+	},
+	[29]={
+		id=29,
+		name="防守·交叉火力",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_crossfire-king.png",
+		desc="当与队友形成交叉火力，第一枪爆头率提高5%"
+
+	},
+	[30]={
+		id=30,
+		name="防守·交叉火力",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_crossfire-king.png",
+		desc="当与队友形成交叉火力，第一枪爆头率提高5%"
+
+	},
+	[31]={
+		id=31,
+		name="防守·致命射击",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_deadly-shooting.png",
+		desc="第一枪爆头率提高5%"
+
+	},
+	[32]={
+		id=32,
+		name="防守·致命射击",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_deadly-shooting.png",
+		desc="第一枪爆头率提高5%"
+
+	},
+	[33]={
+		id=33,
+		name="防守·致命射击",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_deadly-shooting.png",
+		desc="第一枪爆头率提高5%"
+
+	},
+	[34]={
+		id=34,
+		name="防守·致命射击",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_deadly-shooting.png",
+		desc="第一枪爆头率提高5%"
+
+	},
+	[35]={
+		id=35,
+		name="防守·致命射击",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_deadly-shooting.png",
+		desc="第一枪爆头率提高5%"
+
+	},
+	[36]={
+		id=36,
+		name="进攻·血性钢枪",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_Hemorrhagic-steel.png",
+		desc="本局内每次击杀都会让自己更加强大,每杀一个人命中率提高2%"
+
+	},
+	[37]={
+		id=37,
+		name="进攻·血性钢枪",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_Hemorrhagic-steel.png",
+		desc="本局内每次击杀都会让自己更加强大,每杀一个人命中率提高2%"
+
+	},
+	[38]={
+		id=38,
+		name="进攻·血性钢枪",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_Hemorrhagic-steel.png",
+		desc="本局内每次击杀都会让自己更加强大,每杀一个人命中率提高2%"
+
+	},
+	[39]={
+		id=39,
+		name="进攻·血性钢枪",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_Hemorrhagic-steel.png",
+		desc="本局内每次击杀都会让自己更加强大,每杀一个人命中率提高2%"
+
+	},
+	[40]={
+		id=40,
+		name="进攻·血性钢枪",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_Hemorrhagic-steel.png",
+		desc="本局内每次击杀都会让自己更加强大,每杀一个人命中率提高2%"
+
+	},
+	[41]={
+		id=41,
+		name="进攻·神经表现",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_nerve.png",
+		desc="有一定概率打出神级表现"
+
+	},
+	[42]={
+		id=42,
+		name="进攻·神经表现",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_nerve.png",
+		desc="有一定概率打出神级表现"
+
+	},
+	[43]={
+		id=43,
+		name="进攻·神经表现",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_nerve.png",
+		desc="有一定概率打出神级表现"
+
+	},
+	[44]={
+		id=44,
+		name="进攻·神经表现",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_nerve.png",
+		desc="有一定概率打出神级表现"
+
+	},
+	[45]={
+		id=45,
+		name="进攻·神经表现",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_nerve.png",
+		desc="有一定概率打出神级表现"
+
+	},
+	[46]={
+		id=46,
+		name="进攻·经济局之王",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_money-king.png",
+		desc="经济局中常有惊艳的发挥"
+
+	},
+	[47]={
+		id=47,
+		name="进攻·经济局之王",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_money-king.png",
+		desc="经济局中常有惊艳的发挥"
+
+	},
+	[48]={
+		id=48,
+		name="进攻·经济局之王",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_money-king.png",
+		desc="经济局中常有惊艳的发挥"
+
+	},
+	[49]={
+		id=49,
+		name="进攻·经济局之王",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_money-king.png",
+		desc="经济局中常有惊艳的发挥"
+
+	},
+	[50]={
+		id=50,
+		name="进攻·经济局之王",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_money-king.png",
+		desc="经济局中常有惊艳的发挥"
+
+	},
+	[51]={
+		id=51,
+		name="进攻·顽强抵抗",
+		level=1,
+		needKnowlegdes={"MapKnowledge,1","WeaponKnowledge_M4,2","CooperateKnowledge_Peek,2"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.1"},
+		target="Player",
+		icon="icon_resistance.png",
+		desc="比分落后时，选手斗志会被激发"
+
+	},
+	[52]={
+		id=52,
+		name="进攻·顽强抵抗",
+		level=2,
+		needKnowlegdes={"MapKnowledge,2","WeaponKnowledge_M4,4","CooperateKnowledge_Peek,4"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.15"},
+		target="Player",
+		icon="icon_resistance.png",
+		desc="比分落后时，选手斗志会被激发"
+
+	},
+	[53]={
+		id=53,
+		name="进攻·顽强抵抗",
+		level=3,
+		needKnowlegdes={"MapKnowledge,3","WeaponKnowledge_M4,8","CooperateKnowledge_Peek,8"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.20"},
+		target="Player",
+		icon="icon_resistance.png",
+		desc="比分落后时，选手斗志会被激发"
+
+	},
+	[54]={
+		id=54,
+		name="进攻·顽强抵抗",
+		level=4,
+		needKnowlegdes={"MapKnowledge,4","WeaponKnowledge_M4,16","CooperateKnowledge_Peek,16"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.25"},
+		target="Player",
+		icon="icon_resistance.png",
+		desc="比分落后时，选手斗志会被激发"
+
+	},
+	[55]={
+		id=55,
+		name="进攻·顽强抵抗",
+		level=5,
+		needKnowlegdes={"MapKnowledge,5","WeaponKnowledge_M4,32","CooperateKnowledge_Peek,32"},
+		conditions={"WithGun_202"},
+		effects={"CritChanceAdd_0.30"},
+		target="Player",
+		icon="icon_resistance.png",
+		desc="比分落后时，选手斗志会被激发"
+
+	}
+}
+
+CfgFpsKnowledgeMatchOutput={
+	[1]={
+		id=1,
+		star=4.6,
+		mapKnowledgeLevel=5,
+		weight0={30,0,70},
+		weight1={25,5,70},
+		weight2={22,8,70},
+		weight3={20,10,70},
+		weight4={18,12,70},
+		weight5={15,15,70},
+		mapKnowledge=0.1,
+		mapKnowledgeNum={1,1},
+		skillKnowledge=0.9,
+		skillKnowledgeNum={1,6}
+
+	},
+	[2]={
+		id=2,
+		star=3.4,
+		mapKnowledgeLevel=4,
+		weight0={30,0,70},
+		weight1={25,5,70},
+		weight2={22,8,70},
+		weight3={20,10,70},
+		weight4={18,12,70},
+		weight5={15,15,70},
+		mapKnowledge=0.1,
+		mapKnowledgeNum={1,1},
+		skillKnowledge=0.8,
+		skillKnowledgeNum={1,5}
+
+	},
+	[3]={
+		id=3,
+		star=2.3,
+		mapKnowledgeLevel=3,
+		weight0={30,0,70},
+		weight1={25,5,70},
+		weight2={22,8,70},
+		weight3={20,10,70},
+		weight4={18,12,70},
+		weight5={15,15,70},
+		mapKnowledge=0.1,
+		mapKnowledgeNum={1,1},
+		skillKnowledge=0.7,
+		skillKnowledgeNum={1,4}
+
+	},
+	[4]={
+		id=4,
+		star=2,
+		mapKnowledgeLevel=2,
+		weight0={30,0,70},
+		weight1={25,5,70},
+		weight2={22,8,70},
+		weight3={20,10,70},
+		weight4={18,12,70},
+		weight5={15,15,70},
+		mapKnowledge=0.1,
+		mapKnowledgeNum={1,1},
+		skillKnowledge=0.6,
+		skillKnowledgeNum={1,3}
+
+	},
+	[5]={
+		id=5,
+		star=1,
+		mapKnowledgeLevel=1,
+		weight0={30,0,70},
+		weight1={25,5,70},
+		weight2={22,8,70},
+		weight3={20,10,70},
+		weight4={18,12,70},
+		weight5={15,15,70},
+		mapKnowledge=0.1,
+		mapKnowledgeNum={1,1},
+		skillKnowledge=0.5,
+		skillKnowledgeNum={1,2}
+
+	}
+}
+
+CfgFpsSkillCost={
+	[1]={
+		level=1,
+		cost=2
+
+	},
+	[2]={
+		level=2,
+		cost=3
+
+	},
+	[3]={
+		level=3,
+		cost=5
+
+	},
+	[4]={
+		level=4,
+		cost=10
+
+	},
+	[5]={
+		level=5,
+		cost=20
+
+	}
+}
+
+CfgMapKnowledgeLevelUp={
+	[2]={
+		level=2,
+		costLevel=1,
+		costCount=15,
+		costDays=7
+
+	},
+	[3]={
+		level=3,
+		costLevel=2,
+		costCount=15,
+		costDays=7
+
+	},
+	[4]={
+		level=4,
+		costLevel=3,
+		costCount=15,
+		costDays=7
+
+	},
+	[5]={
+		level=5,
+		costLevel=4,
+		costCount=15,
+		costDays=7
+
+	}
+}
+
+

@@ -1,0 +1,286 @@
+--[[
+	媒体配置表 
+	
+	
+	
+]]
+
+
+
+
+
+
+CfgMediaPublicity={
+	[1]={
+		id=1,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA1",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA1DESC",
+		lockLevel=0,
+		cost=3000,
+		userFactor ={0.1,0.2,0.2,0.1},
+		profit={1,5},
+		icon="Defenseof the Esports"
+
+	},
+	[2]={
+		id=2,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA2",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA2DESC",
+		lockLevel=1,
+		cost=8000,
+		userFactor ={0.2,0.1,0.1,0.6},
+		profit={1,5},
+		icon="E-league"
+
+	},
+	[3]={
+		id=3,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA3",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA3DESC",
+		lockLevel=1,
+		cost=8000,
+		userFactor ={0.2,0.1,0.6,0.1},
+		profit={1,5},
+		icon="Esports Club"
+
+	},
+	[4]={
+		id=4,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA4",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA4DESC",
+		lockLevel=2,
+		cost=23000,
+		userFactor ={0.3,0.7,0.8,0.1},
+		profit={3,5},
+		icon="Esports Daily column"
+
+	},
+	[5]={
+		id=5,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA5",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA5DESC",
+		lockLevel=2,
+		cost=23000,
+		userFactor ={0.1,0.2,0.8,0.9},
+		profit={3,5},
+		icon="Esports Fantasy"
+
+	},
+	[6]={
+		id=6,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA6",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA6DESC",
+		lockLevel=3,
+		cost=48000,
+		userFactor ={0.7,0.3,0.9,0.6},
+		profit={3,7},
+		icon="Esports world"
+
+	},
+	[7]={
+		id=7,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA7",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA7DESC",
+		lockLevel=3,
+		cost=48000,
+		userFactor ={0.7,0.8,0.9,0.3},
+		profit={3,7},
+		icon="Gaming hero newspaper"
+
+	},
+	[8]={
+		id=8,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA8",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA8DESC",
+		lockLevel=4,
+		cost=83000,
+		userFactor ={0.3,0.8,0.5,0.9},
+		profit={4,7},
+		icon="Gaming star"
+
+	},
+	[9]={
+		id=9,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA9",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA9DESC",
+		lockLevel=4,
+		cost=83000,
+		userFactor ={0.2,0.8,0.9,0.6},
+		profit={4,7},
+		icon="Global Esports"
+
+	},
+	[10]={
+		id=10,
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA10",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.MEDIA10DESC",
+		lockLevel=5,
+		cost=128000,
+		userFactor ={1,1,1,1},
+		profit={5,7},
+		icon="Kinggdom of Esport"
+
+	}
+}
+
+CfgImpressionLevel={
+	[1]={
+		impressionLevel=1,
+		value={-50,-26},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL1",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC1",
+		sponsorConut=3,
+		bonusAdd=0,
+		lowContractWeight=100,
+		salaryAdd=1.3,
+		transferAdd=1.3,
+		followAdd=0.8,
+		productAdd=-100,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC1","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC1","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC1","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC1","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC1"}
+
+	},
+	[2]={
+		impressionLevel=2,
+		value={-25,-1},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL2",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC2",
+		sponsorConut=3,
+		bonusAdd=0,
+		lowContractWeight=100,
+		salaryAdd=1.15,
+		transferAdd=1.15,
+		followAdd=0.9,
+		productAdd=-50,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC2","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC2","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC2","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC2","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC2"}
+
+	},
+	[3]={
+		impressionLevel=3,
+		value={0,9},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL3",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC3",
+		sponsorConut=3,
+		bonusAdd=0,
+		lowContractWeight=0,
+		salaryAdd=1,
+		transferAdd=1,
+		followAdd=1,
+		productAdd=20,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC3","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC3","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC3","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC3","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC3"}
+
+	},
+	[4]={
+		impressionLevel=4,
+		value={10,29},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL4",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC4",
+		sponsorConut=4,
+		bonusAdd=0,
+		lowContractWeight=0,
+		salaryAdd=0.95,
+		transferAdd=0.95,
+		followAdd=1.05,
+		productAdd=40,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC4","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC4","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC4","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC4","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC4"}
+
+	},
+	[5]={
+		impressionLevel=5,
+		value={30,59},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL5",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC5",
+		sponsorConut=5,
+		bonusAdd=0,
+		lowContractWeight=0,
+		salaryAdd=0.925,
+		transferAdd=0.925,
+		followAdd=1.75,
+		productAdd=60,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC5","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC5","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC5","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC5","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC5"}
+
+	},
+	[6]={
+		impressionLevel=6,
+		value={60,99},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL6",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC6",
+		sponsorConut=6,
+		bonusAdd=0,
+		lowContractWeight=0,
+		salaryAdd=0.9,
+		transferAdd=0.9,
+		followAdd=2.1,
+		productAdd=80,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC6","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC6","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC6","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC6","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC6"}
+
+	},
+	[7]={
+		impressionLevel=7,
+		value={100,124},
+		name="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVEL7",
+		description="STRINGS.CONFIG.MEDIAPUBLICITY.IMPRESSIONLEVELDESC7",
+		sponsorConut=6,
+		bonusAdd=0.1,
+		lowContractWeight=0,
+		salaryAdd=0.875,
+		transferAdd=0.875,
+		followAdd=2.125,
+		productAdd=100,
+		effectDescArray={"STRINGS.CONFIG.MEDIAPUBLICITY.NAME1EFFECTDESC7","STRINGS.CONFIG.MEDIAPUBLICITY.NAME2EFFECTDESC7","STRINGS.CONFIG.MEDIAPUBLICITY.NAME3EFFECTDESC7","STRINGS.CONFIG.MEDIAPUBLICITY.NAME4EFFECTDESC7","STRINGS.CONFIG.MEDIAPUBLICITY.NAME5EFFECTDESC7"}
+
+	}
+}
+
+CfgProfit={
+	[1]={
+		id=1,
+		profitMin=0,
+		profitMax=0,
+		description="word.ad_effect01"
+
+	},
+	[2]={
+		id=2,
+		profitMin=1,
+		profitMax=5,
+		description="word.ad_effect02"
+
+	},
+	[3]={
+		id=3,
+		profitMin=6,
+		profitMax=9,
+		description="word.ad_effect03"
+
+	}
+}
+
+CfgProfitDebuf={
+	[1]={
+		id=1,
+		value=1
+
+	},
+	[2]={
+		id=2,
+		value=0.8
+
+	},
+	[3]={
+		id=3,
+		value=0.7
+
+	},
+	[4]={
+		id=4,
+		value=0.6
+
+	},
+	[5]={
+		id=5,
+		value=0.5
+
+	}
+}
+
+

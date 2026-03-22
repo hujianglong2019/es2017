@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf998be5ec604b746a93aaa46059e214, type: 3}
+  m_Name: Goods_MMP_P_02
+  m_EditorClassIdentifier: 
+  _id: 90002
+  _name: STRINGS.CAREER.FUNC_CONTENT.MONTHLY_MOST_POPULAR_PROGAMEPLAYER.WORD_9902
+  _costType: 0
+  _cost: 0
+  _description: STRINGS.CAREER.FUNC_CONTENT.MONTHLY_MOST_POPULAR_PROGAMEPLAYER.WORD_9902_01
+  _type: 1
+  _icon: {fileID: 21300000, guid: 3a05b43b5731fbb43883870a29c08efe, type: 3}
+  _useImmediately: 0
+  _useOnce: 0
+  _useType: 2
+  _effect: []

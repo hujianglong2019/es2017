@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26f31414bc86f034095324525c154d3a, type: 3}
+  m_Name: TSE_Effect_40403013
+  m_EditorClassIdentifier: 
+  ID: 40403013
+  _name: STRINGS.CAREER.TALENT.SKILLEFFECT_GAME.REMOTE_POKE.NAME40403013
+  _talentType: 1
+  _tag: 1
+  _heroRequire: 
+  _imageIcon: {fileID: 0}
+  _cost: 0
+  _range: 0
+  _cross: 0
+  _target: 1
+  _targetCount: 0
+  _area: 0
+  _successRateDesc: 
+  _successRate:
+  - _type: 0
+    _opposite: 0
+    _value: 1
+    _percent: 0.1
+    _ability: 5
+    _character: 1
+    _targetAbility: 5
+    _targetCharacter: 1
+    _championAbility: 0
+    _targetChampionAbility: 0
+  _effects:
+  - _type: 12
+    _damageType: 0
+    _championAbility: 3
+    _targetChampionAbility: 0
+    _championAbilityTemp: 5
+    _targetChampionAbilityTemp: 0
+    _championAbilityPercent: 0
+    _championAbilityAfterAction: 0
+    _burstCD: 3
+    _inBurstCoef: 3
+    _outBurstCoef: 0.3
+    _transferAbility: 0
+    _targetAbility: 0
+    _targetAbilityPercent: 0
+    _selfChampionAbilityPercentTemp: 0
+    _targetChampionAbilityPercentTemp: 0
+    _entry: 1
+    _entryTime:
+    - _type: 0
+      _opposite: 0
+      _value: 3
+      _percent: 0.1
+      _ability: 5
+      _character: 1
+      _targetAbility: 5
+      _targetCharacter: 1
+      _championAbility: 0
+      _targetChampionAbility: 0
+    _valueDesc: 
+    _value:
+    - _type: 1
+      _opposite: 0
+      _value: 1
+      _percent: 5
+      _ability: 5
+      _character: 1
+      _targetAbility: 5
+      _targetCharacter: 1
+      _championAbility: 0
+      _targetChampionAbility: 0
+  _haveSpecialEffect: 0
+  _specialEffects: []
+  _skillTypeRequired: 03000000
+  _type: 2
+  _showTypeDesc: 0
+  _condition: 12
+  _playerAbility: 4
+  _playerType: 1
+  _playerCountRange: 1
+  _abilityDiffPlayer: 4
+  _abilityDiffEnemy: 4
+  _targetSkillType: 1
+  _conditionCompare: 4
+  _conditionValue: 50

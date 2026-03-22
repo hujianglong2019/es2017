@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c835a621353186f44b5de0d9e656a4df, type: 3}
+  m_Name: Team_B006
+  m_EditorClassIdentifier: 
+  ID: 9906
+  _name: STRINGS.CAREER.TEAMS.TEAM5.NAME
+  _title: STRINGS.CAREER.DEMO_DIG.DEMO_TITLE.WORD_1007
+  _imageIcon: {fileID: 21300000, guid: 893e916c19f206d4282ee3d4a102851e, type: 3}
+  _members:
+  - {fileID: 11400000, guid: 6ce2a2b509701584db9a6483e11ae585, type: 2}
+  - {fileID: 11400000, guid: a5f1280baa4a9c74486ca577549a9bfe, type: 2}
+  - {fileID: 11400000, guid: d840134a60f18fa4a91f5647fe537d07, type: 2}
+  - {fileID: 11400000, guid: d58e7f861b229044f8445586f6aa8253, type: 2}
+  - {fileID: 11400000, guid: a180eab71886acd4cbc10d5d40a47915, type: 2}
+  _rewards: []

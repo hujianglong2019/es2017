@@ -1,0 +1,202 @@
+
+boy22.png
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+images/body/Abdomen
+  rotate: false
+  xy: 476, 242
+  size: 273, 185
+  orig: 273, 185
+  offset: 0, 0
+  index: -1
+images/body/Eye-Closed
+  rotate: true
+  xy: 2000, 1936
+  size: 110, 31
+  orig: 110, 31
+  offset: 0, 0
+  index: -1
+images/body/Eye-Closedb
+  rotate: false
+  xy: 2, 42
+  size: 111, 33
+  orig: 111, 33
+  offset: 0, 0
+  index: -1
+images/body/Foot
+  rotate: true
+  xy: 1534, 662
+  size: 217, 132
+  orig: 217, 132
+  offset: 0, 0
+  index: -1
+images/body/Footc
+  rotate: false
+  xy: 1007, 278
+  size: 132, 149
+  orig: 132, 149
+  offset: 0, 0
+  index: -1
+images/body/Footd
+  rotate: false
+  xy: 476, 92
+  size: 197, 148
+  orig: 197, 148
+  offset: 0, 0
+  index: -1
+images/body/Hand
+  rotate: false
+  xy: 1942, 1183
+  size: 104, 173
+  orig: 104, 173
+  offset: 0, 0
+  index: -1
+images/body/Hand-L
+  rotate: false
+  xy: 751, 258
+  size: 126, 169
+  orig: 126, 169
+  offset: 0, 0
+  index: -1
+images/body/Hand-L-Closed
+  rotate: false
+  xy: 1360, 551
+  size: 86, 101
+  orig: 86, 101
+  offset: 0, 0
+  index: -1
+images/body/Hand-R-Closed
+  rotate: false
+  xy: 1942, 904
+  size: 104, 102
+  orig: 104, 102
+  offset: 0, 0
+  index: -1
+images/body/Handb
+  rotate: true
+  xy: 1139, 465
+  size: 83, 177
+  orig: 83, 177
+  offset: 0, 0
+  index: -1
+images/body/Handb-L
+  rotate: false
+  xy: 1942, 1008
+  size: 104, 173
+  orig: 104, 173
+  offset: 0, 0
+  index: -1
+images/body/Handbb
+  rotate: false
+  xy: 879, 258
+  size: 126, 169
+  orig: 126, 169
+  offset: 0, 0
+  index: -1
+images/body/Head
+  rotate: false
+  xy: 2, 77
+  size: 236, 291
+  orig: 236, 291
+  offset: 0, 0
+  index: -1
+images/body/Headb
+  rotate: false
+  xy: 240, 83
+  size: 234, 285
+  orig: 234, 285
+  offset: 0, 0
+  index: -1
+images/body/Upperarm-L
+  rotate: false
+  xy: 1534, 881
+  size: 150, 511
+  orig: 150, 511
+  offset: 0, 0
+  index: -1
+images/body/Upperarm-R
+  rotate: false
+  xy: 1686, 867
+  size: 126, 489
+  orig: 126, 489
+  offset: 0, 0
+  index: -1
+images/body/Upperarmb-R
+  rotate: false
+  xy: 1814, 867
+  size: 126, 489
+  orig: 126, 489
+  offset: 0, 0
+  index: -1
+images/body/Upperbody
+  rotate: false
+  xy: 1338, 1394
+  size: 365, 652
+  orig: 365, 652
+  offset: 0, 0
+  index: -1
+images/body/Upperbodyb
+  rotate: false
+  xy: 1705, 1358
+  size: 293, 688
+  orig: 293, 688
+  offset: 0, 0
+  index: -1
+images/body/boy2
+  rotate: false
+  xy: 2, 370
+  size: 420, 1676
+  orig: 420, 1676
+  offset: 0, 0
+  index: -1
+images/body/leg-L
+  rotate: false
+  xy: 1360, 654
+  size: 172, 738
+  orig: 172, 738
+  offset: 0, 0
+  index: -1
+images/body/leg-R
+  rotate: false
+  xy: 1139, 550
+  size: 219, 717
+  orig: 219, 717
+  offset: 0, 0
+  index: -1
+images/body/mouth-open
+  rotate: false
+  xy: 1942, 869
+  size: 59, 33
+  orig: 59, 33
+  offset: 0, 0
+  index: -1
+images/body/mouth-openb
+  rotate: false
+  xy: 675, 201
+  size: 66, 39
+  orig: 66, 39
+  offset: 0, 0
+  index: -1
+images/body/mouth-smile
+  rotate: false
+  xy: 2, 2
+  size: 67, 38
+  orig: 67, 38
+  offset: 0, 0
+  index: -1
+images/body/桌子子
+  rotate: false
+  xy: 424, 1269
+  size: 912, 777
+  orig: 912, 777
+  offset: 0, 0
+  index: -1
+images/body/椅子
+  rotate: false
+  xy: 424, 429
+  size: 713, 838
+  orig: 713, 838
+  offset: 0, 0
+  index: -1

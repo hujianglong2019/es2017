@@ -1,0 +1,1033 @@
+fileFormatVersion: 2
+guid: 88a0ec9a31cbc02478ea705ab42d4f35
+timeCreated: 1530675457
+licenseType: Pro
+TextureImporter:
+  fileIDToRecycleName:
+    21300000: afg
+    21300002: arg
+    21300004: aus
+    21300006: aut
+    21300008: bel
+    21300010: bih
+    21300012: blr
+    21300014: bra
+    21300016: can
+    21300018: chi
+    21300020: chn
+    21300022: col
+    21300024: cro
+    21300026: cze
+    21300028: den
+    21300030: egy
+    21300032: esp
+    21300034: fin
+    21300036: fra
+    21300038: ger
+    21300040: gre
+    21300042: hkg
+    21300044: hun
+    21300046: idn
+    21300048: ind
+    21300050: ire
+    21300052: isr
+    21300054: ita
+    21300056: jor
+    21300058: jpn
+    21300060: kaz
+    21300062: kor
+    21300064: ksa
+    21300066: mex
+    21300068: mgl
+    21300070: ned
+    21300072: nor
+    21300074: nzl
+    21300076: per
+    21300078: phi
+    21300080: pol
+    21300082: por
+    21300084: prk
+    21300086: rou
+    21300088: rsa
+    21300090: rus
+    21300092: sin
+    21300094: sui
+    21300096: svk
+    21300098: swe
+    21300100: tha
+    21300102: tpe
+    21300104: tun
+    21300106: tur
+    21300108: tw
+    21300110: uae
+    21300112: uk
+    21300114: ukr
+    21300116: uru
+    21300118: usa
+    21300120: vie
+  serializedVersion: 2
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    linearTexture: 0
+    correctGamma: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 0
+  cubemapConvolution: 0
+  cubemapConvolutionSteps: 7
+  cubemapConvolutionExponent: 1.5
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    filterMode: -1
+    aniso: -1
+    mipBias: -1
+    wrapMode: 1
+  nPOTScale: 0
+  lightmap: 0
+  rGBM: 0
+  compressionQuality: 50
+  allowsAlphaSplitting: 0
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spritePixelsToUnits: 100
+  alphaIsTransparency: 1
+  textureType: 8
+  buildTargetSettings: []
+  spriteSheet:
+    sprites:
+    - name: afg
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 969
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: arg
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 969
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: aus
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 969
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: aut
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 969
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: bel
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 969
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: bih
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 913
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: blr
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 913
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: bra
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 913
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: can
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 913
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: chi
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 913
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: chn
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: col
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: cro
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: cze
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: den
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: egy
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 801
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: esp
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 801
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: fin
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 801
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: fra
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 801
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ger
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 801
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: gre
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 745
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: hkg
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: hun
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 745
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: idn
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 745
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ind
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 745
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ire
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 745
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: isr
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 689
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ita
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 689
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: jor
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 689
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: jpn
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 689
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: kaz
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 689
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: kor
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 633
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ksa
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 633
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: mex
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 633
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: mgl
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 633
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ned
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 633
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: nor
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 577
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: nzl
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 577
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: per
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 577
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: phi
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 577
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: pol
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 577
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: por
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 521
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: prk
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 521
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: rou
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 521
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: rsa
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 521
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: rus
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 521
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: sin
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 465
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: sui
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 465
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: svk
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 465
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: swe
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 465
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: tha
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 465
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: tpe
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 857
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: tun
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 409
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: tur
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 409
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: tw
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 409
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: uae
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 409
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: uk
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 409
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: ukr
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 353
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: uru
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 297
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: usa
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 241
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    - name: vie
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 185
+        width: 95
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline:
+      - - {x: -47.5, y: 27}
+        - {x: -47.5, y: -27}
+        - {x: 47.5, y: -27}
+        - {x: 47.5, y: 27}
+    outline: []
+  spritePackingTag: 
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

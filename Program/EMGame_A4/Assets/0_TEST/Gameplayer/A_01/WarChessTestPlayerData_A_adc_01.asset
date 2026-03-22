@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01e26181e425dcd40a7a62f8373fab30, type: 3}
+  m_Name: WarChessTestPlayerData_A_adc_01
+  m_EditorClassIdentifier: 
+  position: 3
+  hero: 23
+  ability:
+  - 4
+  - 6
+  - 6
+  - 5
+  - 4
+  skillType: 3
+  skillLevel: 0
+  skillAttack: {fileID: 11400000, guid: 0b9c195e61cbc8a4eb525fa4b725d1a8, type: 2}
+  talents:
+  - {fileID: 11400000, guid: c70f3a195a33be7498a303f405bcb978, type: 2}

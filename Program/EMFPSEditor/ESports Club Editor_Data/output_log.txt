@@ -1,0 +1,76 @@
+Initialize engine version: 5.3.5f1 (960ebf59018a)
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.0]
+    Renderer: Intel(R) HD Graphics 530 (ID=0x1912)
+    Vendor:   Intel
+    VRAM:     1008 MB
+Begin MonoManager ReloadAssembly
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Assembly-CSharp-firstpass.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Assembly-CSharp-firstpass.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Assembly-CSharp.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Assembly-CSharp.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.UI.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.UI.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.Networking.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.Networking.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\BehaviorDesignerRuntime.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\BehaviorDesignerRuntime.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Debugger.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Debugger.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.CrashLog.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\UnityEngine.CrashLog.dll into Unity Child Domain
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Ionic.Zlib.CF.dll (this message is harmless)
+Loading E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\Ionic.Zlib.CF.dll into Unity Child Domain
+- Completed reload, in  0.057 seconds
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\System.Core.dll (this message is harmless)
+Platform assembly: E:\EM\Program\EMFPSEditor\ESports Club Editor_Data\Managed\System.dll (this message is harmless)
+<RI> Initializing input.
+<RI> Input initialized.
+desktop: 1920x1080 60Hz; virtual: 1920x1080 at 0,0
+<RI> Initialized touch support.
+The referenced script on this Behaviour (Game Object 'Label') is missing!
+ 
+(Filename:  Line: 1655)
+
+The referenced script on this Behaviour (Game Object 'Label') is missing!
+ 
+(Filename:  Line: 1655)
+
+The referenced script on this Behaviour (Game Object 'Label') is missing!
+ 
+(Filename:  Line: 1655)
+
+The referenced script on this Behaviour (Game Object 'Label') is missing!
+ 
+(Filename:  Line: 1655)
+
+UnloadTime: 6.709247 ms
+9:11:3.798-0: LuaState start
+ 
+(Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 37)
+
+9:11:3.929-0: jit opt to 3
+ 
+(Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 37)
+
+9:11:3.930-0: jit    true    CMOV    SSE2    SSE3    SSE4.1    fold    cse    dce    fwd    dse    narrow    loop    abc    sink    fuse
+ 
+(Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 37)
+
+9:11:3.930-0: os: Windows, arch: x86
+ 
+(Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 37)
+
+9:11:5.892-1: Lua table CfgLocalization_english not exists
+ 
+(Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 37)
+
+Setting up 1 worker threads for Enlighten.
+  Thread -> id: f198 -> priority: 1 
+9:11:41.355-666: LuaState quit
+ 
+(Filename: C:/buildslave/unity/build/artifacts/generated/common/runtime/UnityEngineDebugBindings.gen.cpp Line: 37)
+

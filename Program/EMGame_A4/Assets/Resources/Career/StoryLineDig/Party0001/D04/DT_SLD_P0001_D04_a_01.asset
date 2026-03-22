@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_SLD_P0001_D04_a_01
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-4944.0,"y":-5168.0},"nodes":[{"statement":{"_npc":17,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_04.DAY_STORY_WORD_1001"},"_position":{"x":5557.0,"y":5151.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_npc":21,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_04.DAY_STORY_WORD_1002"},"_position":{"x":5542.0,"y":5253.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"statement":{"_npc":17,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_04.DAY_STORY_WORD_1003"},"_position":{"x":5546.0,"y":5357.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"6"},{"statement":{"_npc":16,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_04.DAY_STORY_WORD_1004"},"_position":{"x":5510.0,"y":5463.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"8"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences: []
+  _deserializationFailed: 0
+  _actorParameters: []

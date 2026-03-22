@@ -1,0 +1,272 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &105448
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 460408}
+  - component: {fileID: 11435184}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &460408
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 105448}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &11435184
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 105448}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32751510bed00be4d994aa5234b7898e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _allAudioSource:
+  - name: bg1
+    audioSources:
+    - name: 0
+      audioClip: {fileID: 8300000, guid: d92597ff52108e14bae9f9af45d5bae8, type: 3}
+    - name: 30000
+      audioClip: {fileID: 8300000, guid: 80998557b911367479d047e36f7c73ef, type: 3}
+  - name: click1
+    audioSources:
+    - name: 1
+      audioClip: {fileID: 8300000, guid: b1dac48d742fe8b428ef0701a2a7adee, type: 3}
+  - name: logo
+    audioSources:
+    - name: 2
+      audioClip: {fileID: 8300000, guid: 60141c9cd5d53ad4a9e6d21058760eae, type: 3}
+    - name: 3
+      audioClip: {fileID: 8300000, guid: 40dc1da9e33a3d248b53ca23b574c013, type: 3}
+  - name: audio
+    audioSources:
+    - name: 4
+      audioClip: {fileID: 8300000, guid: 976185be36bc0f14fa41452e89795d94, type: 3}
+    - name: 5
+      audioClip: {fileID: 8300000, guid: 786ab818ba73bd8498d5f3cb829d14bb, type: 3}
+    - name: 6
+      audioClip: {fileID: 8300000, guid: 093c7c435f5d44d42be820cc0c5e61d4, type: 3}
+  - name: fps_shoot
+    audioSources:
+    - name: 101
+      audioClip: {fileID: 8300000, guid: 1492c62de5615d44698a0f0025c92395, type: 3}
+    - name: 102
+      audioClip: {fileID: 8300000, guid: ae10ba89180099e418cb9ced8b4ccca4, type: 3}
+    - name: 103
+      audioClip: {fileID: 8300000, guid: 924bae2df51c97847a95f0e898506a18, type: 3}
+    - name: 104
+      audioClip: {fileID: 8300000, guid: ae10ba89180099e418cb9ced8b4ccca4, type: 3}
+    - name: 201
+      audioClip: {fileID: 8300000, guid: e7e29d908daedd640a4088e05322730b, type: 3}
+    - name: 202
+      audioClip: {fileID: 8300000, guid: c0f6118607be570498bbd4c9f59d80a5, type: 3}
+    - name: 203
+      audioClip: {fileID: 8300000, guid: 697dd18de401bc6409be57e1fd38033b, type: 3}
+    - name: 204
+      audioClip: {fileID: 8300000, guid: 6ab8427c4c5390c49913ce66af75da3b, type: 3}
+    - name: 205
+      audioClip: {fileID: 8300000, guid: f78314d8478fe654e9d648d7cfe1c95c, type: 3}
+    - name: 206
+      audioClip: {fileID: 8300000, guid: ae10ba89180099e418cb9ced8b4ccca4, type: 3}
+    - name: 301
+      audioClip: {fileID: 8300000, guid: 64bfb1458d9302248bee61e85cc18d70, type: 3}
+    - name: 302
+      audioClip: {fileID: 8300000, guid: 4e1b5156dcf43544494dc45f9927046b, type: 3}
+    - name: 303
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 304
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 305
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 306
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 401
+      audioClip: {fileID: 8300000, guid: dff853d621c9bba44a79e29c5c93f7dd, type: 3}
+    - name: 402
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 403
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 404
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 405
+      audioClip: {fileID: 8300000, guid: 619bc6be6cf50d645a16182fd40f43b7, type: 3}
+    - name: 406
+      audioClip: {fileID: 8300000, guid: 7e4a1b58a7c602646bfa175b8e73c6cd, type: 3}
+    - name: 407
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 408
+      audioClip: {fileID: 8300000, guid: f21f293c60171434f9fdf41cd9f02d8f, type: 3}
+    - name: 409
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 410
+      audioClip: {fileID: 8300000, guid: 5764c50153ca52545aea6f56216ae2e5, type: 3}
+    - name: 501
+      audioClip: {fileID: 8300000, guid: c4fc300a1f84f434488f74cd4f94a6c1, type: 3}
+    - name: 502
+      audioClip: {fileID: 8300000, guid: c4fc300a1f84f434488f74cd4f94a6c1, type: 3}
+    - name: 503
+      audioClip: {fileID: 8300000, guid: c4fc300a1f84f434488f74cd4f94a6c1, type: 3}
+    - name: 504
+      audioClip: {fileID: 8300000, guid: c4fc300a1f84f434488f74cd4f94a6c1, type: 3}
+    - name: 601
+      audioClip: {fileID: 8300000, guid: fdde504073512004bbfc00b16a7a9fa0, type: 3}
+    - name: 602
+      audioClip: {fileID: 8300000, guid: c4fc300a1f84f434488f74cd4f94a6c1, type: 3}
+  - name: fps_environment
+    audioSources:
+    - name: 11
+      audioClip: {fileID: 8300000, guid: 2719705c77c8c8541a2645ecd18ffcef, type: 3}
+    - name: 12
+      audioClip: {fileID: 8300000, guid: f06edb9d243242d4fa87aa3a067acc16, type: 3}
+    - name: 13
+      audioClip: {fileID: 8300000, guid: 3c08d77a658605c4f8af1ff1f23ac102, type: 3}
+    - name: 14
+      audioClip: {fileID: 8300000, guid: 7d94ade258241d8479383c734fc58202, type: 3}
+    - name: 15
+      audioClip: {fileID: 8300000, guid: cde883ffb778ee2418c61de63c0e5182, type: 3}
+    - name: 16
+      audioClip: {fileID: 8300000, guid: 6fd9e635dac435d478f0181361743552, type: 3}
+    - name: 17
+      audioClip: {fileID: 8300000, guid: 65d529a3be541884687cba15d019ad3c, type: 3}
+    - name: 7
+      audioClip: {fileID: 8300000, guid: cfcdbfe1fe5cf9d48baf9e1e1bb6f603, type: 3}
+    - name: 10001
+      audioClip: {fileID: 8300000, guid: 1d379692e0ed1ca4b9f3d7faa1274487, type: 3}
+    - name: 10002
+      audioClip: {fileID: 8300000, guid: 940e8f73076f99d47b83bf82ce6cfb94, type: 3}
+    - name: 10003
+      audioClip: {fileID: 8300000, guid: 35417a62b595a6e499ac273ead1f7a55, type: 3}
+    - name: 8
+      audioClip: {fileID: 8300000, guid: 316a588c7f5dc794582a70b59ff88f52, type: 3}
+    - name: 9
+      audioClip: {fileID: 8300000, guid: d6c2f3b639d236b4d9121ee65f26ea75, type: 3}
+    - name: 10
+      audioClip: {fileID: 8300000, guid: e55d646950e2dd4479ef734300f51a9d, type: 3}
+    - name: 20000
+      audioClip: {fileID: 8300000, guid: 6531997dc6878464d861c96d5b9339d5, type: 3}
+    - name: 20001
+      audioClip: {fileID: 8300000, guid: 3f039a357f79ad1458b832de4c6d14df, type: 3}
+    - name: 100
+      audioClip: {fileID: 8300000, guid: c978744a345564b4197667e0b40cd988, type: 3}
+  - name: career_ui
+    audioSources:
+    - name: 100001
+      audioClip: {fileID: 8300000, guid: bc2087bae034c9943979e33f36d78cde, type: 3}
+    - name: 100002
+      audioClip: {fileID: 8300000, guid: 38eade8de9dace24ea1358e791d6e2dd, type: 3}
+    - name: 100003
+      audioClip: {fileID: 8300000, guid: ef74abec6ce5ba84da0eb32944615ce9, type: 3}
+    - name: 100005
+      audioClip: {fileID: 8300000, guid: 2ec890d596e19b344954d2c4a6a630eb, type: 3}
+    - name: 100006
+      audioClip: {fileID: 8300000, guid: be5208c7fc8c03b4a817683478fac342, type: 3}
+    - name: 100007
+      audioClip: {fileID: 8300000, guid: 1e217e389670faa409680aaee5fc3874, type: 3}
+    - name: 100008
+      audioClip: {fileID: 8300000, guid: c8dc2c098847d214295680e8502a6493, type: 3}
+    - name: 100009
+      audioClip: {fileID: 8300000, guid: 1d8dcc0baa2b8b147824d657d08f0dd4, type: 3}
+    - name: 100010
+      audioClip: {fileID: 8300000, guid: 64bea71803077004da82eb028cc3c403, type: 3}
+    - name: 100011
+      audioClip: {fileID: 8300000, guid: f4c71c3e90949114da725312a18bcf30, type: 3}
+    - name: 100012
+      audioClip: {fileID: 8300000, guid: a2559c0a11d35534aadc64bea7a690fa, type: 3}
+    - name: 100013
+      audioClip: {fileID: 8300000, guid: b9d1cac3f627e224ab2fd6092e48b905, type: 3}
+    - name: 100014
+      audioClip: {fileID: 8300000, guid: b820c1d1765746345934c641fbf152b8, type: 3}
+    - name: 100015
+      audioClip: {fileID: 8300000, guid: 6306ed8056cceda4ebfdce5192c9a99b, type: 3}
+    - name: 100016
+      audioClip: {fileID: 8300000, guid: 8479398719e6cd842a87e3056a1b239a, type: 3}
+    - name: 100017
+      audioClip: {fileID: 8300000, guid: 0f7a39f70c2688946a5a8095351f16da, type: 3}
+    - name: 100018
+      audioClip: {fileID: 8300000, guid: 88dcdc4f1ff562e469eb33036b0e99f5, type: 3}
+    - name: 100019
+      audioClip: {fileID: 8300000, guid: abb7c4242d0702844a44f5ed833a4c6b, type: 3}
+    - name: 100020
+      audioClip: {fileID: 8300000, guid: 6fa4cf42ed76c2b46b5e3836b0320ed5, type: 3}
+    - name: 100021
+      audioClip: {fileID: 8300000, guid: 3b09a3f2ac9b20e47b77e8cfdc97b287, type: 3}
+    - name: 100022
+      audioClip: {fileID: 8300000, guid: 840bae46a1731074da0153144fd77248, type: 3}
+    - name: 100023
+      audioClip: {fileID: 8300000, guid: 628ea552c743e75409f79735ec155e9e, type: 3}
+    - name: 100024
+      audioClip: {fileID: 8300000, guid: 61e6d51fd4f9af0468cf2d2ec26a72db, type: 3}
+    - name: 100025
+      audioClip: {fileID: 8300000, guid: b0bac4552fe89bb4cb992f440ccdb50e, type: 3}
+    - name: 100026
+      audioClip: {fileID: 8300000, guid: 2a9f32016b7d1e7438dda75d3761b671, type: 3}
+    - name: 100027
+      audioClip: {fileID: 8300000, guid: c477ae21cfc53014a8a66b47d092190f, type: 3}
+    - name: 100028
+      audioClip: {fileID: 8300000, guid: 68df317711aa8c74ca40eabb8ce4c40b, type: 3}
+  - name: career_battle
+    audioSources:
+    - name: 110001
+      audioClip: {fileID: 8300000, guid: 3612d60afae150f4c8487a8eb4e2c068, type: 3}
+    - name: 110002
+      audioClip: {fileID: 8300000, guid: fc690de6bc43643429c87953ca887059, type: 3}
+    - name: 110003
+      audioClip: {fileID: 8300000, guid: 0ea3c6e455ba6c3489afc51e9219b6dd, type: 3}
+    - name: 110004
+      audioClip: {fileID: 8300000, guid: a376ab6347016344190375a103060b0e, type: 3}
+    - name: 110005
+      audioClip: {fileID: 8300000, guid: 5e3b57200f0e1c443b5585aa55a1dea8, type: 3}
+    - name: 110006
+      audioClip: {fileID: 8300000, guid: 24d39088fe453014492916220f8b2723, type: 3}
+    - name: 110007
+      audioClip: {fileID: 8300000, guid: 8ba9980e2ccf17a4c955b2f31bd4d8af, type: 3}
+    - name: 110008
+      audioClip: {fileID: 8300000, guid: 4df19efb0a9583d45bb28f2edf191175, type: 3}
+    - name: 110009
+      audioClip: {fileID: 8300000, guid: 92fe784099b73924b8a5d6ed1ede4ea0, type: 3}
+    - name: 110010
+      audioClip: {fileID: 8300000, guid: b10df21030db329489897575231645b3, type: 3}
+    - name: 110011
+      audioClip: {fileID: 8300000, guid: 6b8c020127ee19e4ea5bd8910e4f7064, type: 3}
+    - name: 110012
+      audioClip: {fileID: 8300000, guid: 2229fd48c17bcfe489c56ced098845c1, type: 3}
+    - name: 110013
+      audioClip: {fileID: 8300000, guid: 2affb38f5b5a4414796b108c774ab8b5, type: 3}
+    - name: 110014
+      audioClip: {fileID: 8300000, guid: 0ad572df11ad98141b91c894a94a7872, type: 3}
+    - name: 110015
+      audioClip: {fileID: 8300000, guid: 61325c7574e053b49b01b9e9776952ae, type: 3}
+    - name: 110016
+      audioClip: {fileID: 8300000, guid: 3bcf3dc271d52244482a76ac94d65cf8, type: 3}
+    - name: 110017
+      audioClip: {fileID: 8300000, guid: 8f074daeaf208aa4cb2b6984679a224c, type: 3}
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 105448}
+  m_IsPrefabParent: 1

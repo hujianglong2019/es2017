@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_SocialStore_02_02
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-3361.0,"y":-3909.0},"zoomFactor":0.7500044,"nodes":[{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_01.DIG_01.WORD_1001"},"_position":{"x":5510.0,"y":5217.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"2"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_01.DIG_01.WORD_1002"},"_position":{"x":5529.0,"y":5297.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"4"},{"availableChoices":[{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_01.DIG_01.WORD_1003"}},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_01.DIG_01.WORD_1004"}}],"_position":{"x":5557.0,"y":5418.0},"$type":"NodeCanvas.DialogueTrees.MultipleChoiceNode","$id":"6"},{"_condition":{"_gameRequirement":{"_type":"CharacterAbilityLevel","_requiredDate":{},"_characterAbilityLevel":"Intelligence","_quantity":2.0},"$type":"NodeCanvas.Tasks.Actions.CustomCondition"},"_position":{"x":5343.0,"y":5590.0},"$type":"NodeCanvas.DialogueTrees.ConditionNode","$id":"12"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_02.DIG_01.WORD_1008"},"_position":{"x":5079.0,"y":5794.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"16"},{"_action":{"_effect":{"_type":"OpenStore","_item":{},"_store":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_02.DIG_02.STORE_ID"},"$type":"NodeCanvas.Tasks.Actions.TakeAction"},"_position":{"x":5167.0,"y":5951.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"18"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_02.DIG_01.WORD_1006"},"_position":{"x":5452.0,"y":5802.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"22"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_02.DIG_02.WORD_1007"},"_position":{"x":5471.0,"y":5939.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"24"},{"statement":{"_text":"STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_01.DIG_01.WORD_1005"},"_position":{"x":5826.0,"y":5619.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"26"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"4"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"4"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"12"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"26"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"12"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"12"},"_targetNode":{"$ref":"22"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"22"},"_targetNode":{"$ref":"24"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences: []
+  _deserializationFailed: 0
+  _actorParameters: []

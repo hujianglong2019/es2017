@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c3f478ef69fbe04fa9ed3664a8a443e, type: 3}
+  m_Name: DT_SLD_P0001_D01_b
+  m_EditorClassIdentifier: 
+  _serializedGraph: '{"version":2.7,"type":"NodeCanvas.DialogueTrees.DialogueTree","translation":{"x":-5038.913,"y":-5632.906},"nodes":[{"_action":{"_effect":{"_type":"ChangeScene","_item":{},"_scene":6,"_sceneEffect":true},"$type":"NodeCanvas.Tasks.Actions.TakeAction"},"_position":{"x":5500.0,"y":5478.0},"$type":"NodeCanvas.DialogueTrees.ActionNode","$id":"2"},{"statement":{"_npc":16,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1045"},"_position":{"x":5469.0,"y":5612.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"6"},{"statement":{"_npc":13,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1046"},"_position":{"x":5390.0,"y":5718.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"8"},{"statement":{"_npc":16,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1047"},"_position":{"x":5411.0,"y":5810.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"10"},{"statement":{"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1048"},"_position":{"x":5412.0,"y":5907.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"12"},{"statement":{"_npc":16,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1049"},"_position":{"x":5393.0,"y":6005.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"14"},{"statement":{"_npc":16,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1050"},"_position":{"x":5385.0,"y":6098.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"16"},{"statement":{"_npc":16,"_text":"STRINGS.CAREER.STORYLINE_DIG.PARTY_0001.DIG_01.DAY_STORY_WORD_1051"},"_position":{"x":5387.0,"y":6192.0},"$type":"NodeCanvas.DialogueTrees.StatementNode","$id":"18"}],"connections":[{"_sourceNode":{"$ref":"2"},"_targetNode":{"$ref":"6"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"6"},"_targetNode":{"$ref":"8"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"8"},"_targetNode":{"$ref":"10"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"10"},"_targetNode":{"$ref":"12"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"12"},"_targetNode":{"$ref":"14"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"14"},"_targetNode":{"$ref":"16"},"$type":"NodeCanvas.DialogueTrees.DTConnection"},{"_sourceNode":{"$ref":"16"},"_targetNode":{"$ref":"18"},"$type":"NodeCanvas.DialogueTrees.DTConnection"}],"primeNode":{"$ref":"2"},"localBlackboard":{"_name":"Local
+    Blackboard","_variables":{}},"derivedData":{"actorParameters":[],"$type":"NodeCanvas.DialogueTrees.DialogueTree+DerivedSerializationData"}}'
+  _objectReferences: []
+  _deserializationFailed: 0
+  _actorParameters: []

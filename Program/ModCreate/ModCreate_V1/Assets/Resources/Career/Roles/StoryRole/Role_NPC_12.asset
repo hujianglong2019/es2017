@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8ef26b14e2560b4685713bcecdde63f, type: 3}
+  m_Name: Role_NPC_12
+  m_EditorClassIdentifier: 
+  ID: 9812
+  _name: STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.NAME
+  _nickName: STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.NAME
+  _tag: STRINGS.CAREER.ROLES.MOBA_EVENTS_MANAGER.RELATION_NAME
+  _desc: 
+  _imageHead: {fileID: 21300000, guid: 749aaa2abda025642becad5ba67eac84, type: 3}
+  _imageHalf: {fileID: 21300000, guid: 4940b067ca1057c47b3c21254f5c442a, type: 3}
+  _imageInteractionIcon: {fileID: 21300000, guid: edc002557b4971d4a932dc90380dd20a,
+    type: 3}
+  _prefab: {fileID: 0}
+  _position: 0
+  _level: 0
+  _baseAbility:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  _addAbilityPerLevel:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  _spirit:
+    _base: 50
+    _add: 1
+  _stress:
+    _base: 50
+    _add: 1
+  _skillLimit: 100
+  _skills: []
+  _talents: []

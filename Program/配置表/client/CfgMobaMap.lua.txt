@@ -1,0 +1,160 @@
+--[[
+	
+]]
+
+
+
+CfgMobaTower={
+	[OuterTowerTop]={
+		id=OuterTowerTop,
+		name=外塔,
+		posX1=1,
+		posY1=12,
+		posX2=5,
+		posY2=16,
+		baseHp=3500,
+		atkBase=152,
+		atkSpeed=0.83,
+		atk=184,
+		killGold=250,
+		teamGold=100
+
+	},
+	[OuterTowerMid]={
+		id=OuterTowerMid,
+		name=外塔,
+		posX1=7,
+		posY1=7,
+		posX2=10,
+		posY2=10,
+		baseHp=3500,
+		atkBase=152,
+		atkSpeed=0.83,
+		atk=184,
+		killGold=250,
+		teamGold=100
+
+	},
+	[OuterTowerBot]={
+		id=OuterTowerBot,
+		name=外塔,
+		posX1=12,
+		posY1=1,
+		posX2=16,
+		posY2=5,
+		baseHp=3500,
+		atkBase=152,
+		atkSpeed=0.83,
+		atk=184,
+		killGold=250,
+		teamGold=100
+
+	},
+	[InnerTowerTop]={
+		id=InnerTowerTop,
+		name=内塔,
+		posX1=1,
+		posY1=6,
+		posX2=11,
+		posY2=16,
+		baseHp=3300,
+		atkBase=170,
+		atkSpeed=0.83,
+		atk=205,
+		killGold=175,
+		teamGold=125
+
+	},
+	[InnerTowerMid]={
+		id=InnerTowerMid,
+		name=内塔,
+		posX1=5,
+		posY1=5,
+		posX2=12,
+		posY2=12,
+		baseHp=3300,
+		atkBase=170,
+		atkSpeed=0.83,
+		atk=205,
+		killGold=175,
+		teamGold=125
+
+	},
+	[InnerTowerBot]={
+		id=InnerTowerBot,
+		name=内塔,
+		posX1=6,
+		posY1=1,
+		posX2=16,
+		posY2=11,
+		baseHp=3300,
+		atkBase=170,
+		atkSpeed=0.83,
+		atk=205,
+		killGold=175,
+		teamGold=125
+
+	},
+	[InhibTowerTop]={
+		id=InhibTowerTop,
+		name=高地塔,
+		posX1=1,
+		posY1=3,
+		posX2=14,
+		posY2=16,
+		baseHp=3300,
+		atkBase=170,
+		atkSpeed=0.83,
+		atk=205,
+		killGold=50,
+		teamGold=150
+
+	},
+	[InhibTowerMid]={
+		id=InhibTowerMid,
+		name=高地塔,
+		posX1=3,
+		posY1=3,
+		posX2=14,
+		posY2=14,
+		baseHp=3300,
+		atkBase=170,
+		atkSpeed=0.83,
+		atk=205,
+		killGold=50,
+		teamGold=150
+
+	},
+	[InhibTowerBot]={
+		id=InhibTowerBot,
+		name=高地塔,
+		posX1=3,
+		posY1=1,
+		posX2=16,
+		posY2=14,
+		baseHp=3300,
+		atkBase=170,
+		atkSpeed=0.83,
+		atk=205,
+		killGold=50,
+		teamGold=150
+
+	},
+	[Nexus]={
+		id=Nexus,
+		name=基地,
+		posX1=1,
+		posY1=1,
+		posX2=16,
+		posY2=16,
+		baseHp=3300,
+		atkBase=0,
+		atkSpeed=1,
+		atk=0,
+		killGold=0,
+		teamGold=50
+
+	}
+}
+
+

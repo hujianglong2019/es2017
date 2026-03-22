@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8ef26b14e2560b4685713bcecdde63f, type: 3}
+  m_Name: Role_TeamOpponent_M007_adc
+  m_EditorClassIdentifier: 
+  ID: 1007004
+  _name: STRINGS.CAREER.ENEMYTEAM.MOBS.TEAM_007.NICKNAME04
+  _nickName: STRINGS.CAREER.ENEMYTEAM.MOBS.TEAM_007.NICKNAME04
+  _imageHead: {fileID: 21300000, guid: 6a47e8ad4726a804797152839644c4e5, type: 3}
+  _imageHalf: {fileID: 21300000, guid: 63a9a428d23e72445a2972dfbc200186, type: 3}
+  _imageInteractionIcon: {fileID: 0}
+  _position: 3
+  _level: 23
+  _baseAbility:
+  - 7.2
+  - 8.4
+  - 8.4
+  - 7.9999995
+  - 7.9999995
+  _addAbilityPerLevel:
+  - 0.54
+  - 0.63
+  - 0.63
+  - 0.6
+  - 0.6
+  _spirit:
+    _base: 50
+    _add: 0
+  _stress:
+    _base: 90
+    _add: 0
+  _skillLimit: 100
+  _skills:
+  - _isCommon: 0
+    _character: 1
+    _hero: 24
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 0b9c195e61cbc8a4eb525fa4b725d1a8, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 66030fa73ba9a2c4c8660ca339a7e795, type: 2}
+  - _isCommon: 0
+    _character: 1
+    _hero: 25
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 0b9c195e61cbc8a4eb525fa4b725d1a8, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 66030fa73ba9a2c4c8660ca339a7e795, type: 2}
+  - _isCommon: 0
+    _character: 1
+    _hero: 8
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 0b9c195e61cbc8a4eb525fa4b725d1a8, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 66030fa73ba9a2c4c8660ca339a7e795, type: 2}
+  - _isCommon: 0
+    _character: 1
+    _hero: 16
+    _level: 1
+    _skillBase: {fileID: 11400000, guid: 0b9c195e61cbc8a4eb525fa4b725d1a8, type: 2}
+    _skillEffect: {fileID: 11400000, guid: 66030fa73ba9a2c4c8660ca339a7e795, type: 2}
+  _talents:
+  - {fileID: 11400000, guid: 08a522efb1551e0488b46d20774f8656, type: 2}

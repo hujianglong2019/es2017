@@ -1,0 +1,23 @@
+--[[
+	随机队员配置表 
+]]
+
+
+
+CfgTeamMemberRandom={
+	[1]={
+		competitionLevel=1,
+		name="Tian Ye",
+		nickName="Meiko",
+		age={18,29},
+		nationality={USA,AC},
+		potential={50,80},
+		ability={65,65,65,65,65},
+		fans={2000,4000},
+		psychologicalStates=0,
+		physiologicalStatus=0
+
+	}
+}
+
+

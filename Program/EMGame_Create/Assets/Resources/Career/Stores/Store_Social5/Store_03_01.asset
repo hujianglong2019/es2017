@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0660f9b0b1f1774698aa0149f5a13e4, type: 3}
+  m_Name: Store_03_01
+  m_EditorClassIdentifier: 
+  _name: STRINGS.CAREER.FUNC_CONTENT.SOCIAL_STORE_03.DIG_01.STORE_ID
+  _refreshDay: 0
+  _goods:
+  - _good: {fileID: 11400000, guid: 297b9f6fea2ce024881aebf872f32b89, type: 2}
+    _maxCount: 1

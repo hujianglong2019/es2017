@@ -1,0 +1,98 @@
+--[[
+	
+]]
+
+
+
+CfgAchivements={
+	["achivement000"]={
+		AchiveName="achivement000",
+		StatControl=1,
+		StatName="stat_1",
+		StatParam=1,
+		Description="测试"
+
+	},
+	["achivement001"]={
+		AchiveName="achivement001",
+		StatControl=1,
+		StatName="stat_achivement001",
+		StatParam=9,
+		Description="大满贯(获取全部9座奖杯)"
+
+	},
+	["achivement002"]={
+		AchiveName="achivement002",
+		StatControl=1,
+		StatName="stat_achivement002",
+		StatParam=5,
+		Description="暴走(取得五连胜)"
+
+	},
+	["achivement003"]={
+		AchiveName="achivement003",
+		StatControl=1,
+		StatName="stat_achivement003",
+		StatParam=20,
+		Description="常胜将军(累计20胜)"
+
+	},
+	["achivement004"]={
+		AchiveName="achivement004",
+		StatControl=0,
+		StatName="stat_achivement004",
+		StatParam=0,
+		Description="经营不善(破产)"
+
+	},
+	["achivement005"]={
+		AchiveName="achivement005",
+		StatControl=0,
+		StatName="stat_achivement005",
+		StatParam=0,
+		Description="建筑大亨(建筑满级)"
+
+	},
+	["achivement006"]={
+		AchiveName="achivement006",
+		StatControl=1,
+		StatName="stat_achivement006",
+		StatParam=10,
+		Description="慧眼伯乐(招募10个自由选手)"
+
+	},
+	["achivement007"]={
+		AchiveName="achivement007",
+		StatControl=1,
+		StatName="stat_achivement007",
+		StatParam=10,
+		Description="推销大师(出售10个选手)"
+
+	},
+	["achivement008"]={
+		AchiveName="achivement008",
+		StatControl=0,
+		StatName="stat_achivement008",
+		StatParam=0,
+		Description="招牌明星(拥有一个5星选手)"
+
+	},
+	["achivement009"]={
+		AchiveName="achivement009",
+		StatControl=1,
+		StatName="stat_achivement009",
+		StatParam=2,
+		Description="双料冠军(Moba和Fps都拿到最高级联盟冠军)"
+
+	},
+	["achivement010"]={
+		AchiveName="achivement010",
+		StatControl=1,
+		StatName="stat_achivement010",
+		StatParam=100000000,
+		Description="陶朱之富(拥有1亿资产)"
+
+	}
+}
+
+

@@ -1,0 +1,17 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# http://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:41e29ad745a37719610ec2e28af0af86:db70cac9238b589fcb8830e4929e9d0e:045903503b1302df929244e46365952b$
+#
+:format=40300
+:texture=heroSkillSprite.png
+:size=128x512
+:pivotpoints=enabled
+:borders=disabled
+
+Dart;1;383;116;128; 0.5;0.5; 0;0;0;0; 9;116;100;116;28;66;0;52;0;47;1;0;26;0;102;52;128;66;128; 7;4;7;8;6;4;5;6;7;4;2;4;8;2;3;4;1;2;8;0;1;8
+MeleeAttack;1;253;116;128; 0.5;0.5; 0;0;0;0; 9;116;100;116;28;66;0;52;0;47;1;0;26;0;102;52;128;66;128; 7;4;7;8;6;4;5;6;7;4;2;4;8;2;3;4;1;2;8;0;1;8
+RemotePoke;1;123;116;128; 0.5;0.5; 0;0;0;0; 9;116;100;116;28;66;0;52;0;47;1;0;26;0;102;52;128;66;128; 7;4;7;8;6;4;5;6;7;4;2;4;8;2;3;4;1;2;8;0;1;8

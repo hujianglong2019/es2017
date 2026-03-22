@@ -1,0 +1,56 @@
+version: 2
+importPivots: 1
+tpsheetFileNames:
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.tpsheet
+- Assets/Resources/UI/common.tpsheet
+- Assets/Resources/UI/common2.tpsheet
+- Assets/Resources/UI/cup.tpsheet
+- Assets/Resources/UI/cuplogoBg.tpsheet
+- Assets/Resources/UI/fps.tpsheet
+- Assets/Resources/UI/head.tpsheet
+- Assets/Resources/UI/heroSkillSprite.tpsheet
+- Assets/Resources/UI/moba.tpsheet
+- Assets/Resources/UI/nation.tpsheet
+- Assets/Resources/UI/skill.tpsheet
+- Assets/Resources/UI/UICompetitionLogo/leaguelogo.tpsheet
+- Assets/Resources/UI/UIMediaLogo/UIMediaLogo.tpsheet
+- Assets/Resources/UI/UIPeripheralProduct/PeripheralProduct.tpsheet
+- Assets/Resources/UI/UISponsorLogo/SponsorLogo.tpsheet
+- Assets/Resources/UI/UITrainingLogo/TrainingLogo.tpsheet
+- Assets/Resources/UICompetitionLogo/leaguelogo.tpsheet
+textureFileNames:
+- Assets/codeandweb.com/Example/SpriteSheet/sprites.png
+- Assets/Resources/UI/common.png
+- Assets/Resources/UI/common2.png
+- Assets/Resources/UI/cup.png
+- Assets/Resources/UI/cuplogoBg.png
+- Assets/Resources/UI/fps.png
+- Assets/Resources/UI/head.png
+- Assets/Resources/UI/heroSkillSprite.png
+- Assets/Resources/UI/moba.png
+- Assets/Resources/UI/nation.png
+- Assets/Resources/UI/skill.png
+- Assets/Resources/UI/UICompetitionLogo/leaguelogo.png
+- Assets/Resources/UI/UIMediaLogo/UIMediaLogo.png
+- Assets/Resources/UI/UIPeripheralProduct/PeripheralProduct.png
+- Assets/Resources/UI/UISponsorLogo/SponsorLogo.png
+- Assets/Resources/UI/UITrainingLogo/TrainingLogo.png
+- Assets/Resources/UICompetitionLogo/leaguelogo.png
+normalmapFileNames:
+- Assets/codeandweb.com/Example/SpriteSheet/sprites_n.png
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 

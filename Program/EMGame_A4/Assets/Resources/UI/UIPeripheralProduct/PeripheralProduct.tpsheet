@@ -1,0 +1,17 @@
+#
+# Sprite sheet data for Unity.
+#
+# To import these sprites into your Unity project, download "TexturePackerImporter":
+# http://www.codeandweb.com/texturepacker/unity
+#
+# $TexturePacker:SmartUpdate:13e9d2c4b0f1826da0643d57ec177790:b782afe2066a29e33be180ff41f82438:bcfe9d90b04b0bd3899e1d40ea9e1c5d$
+#
+:format=40300
+:texture=PeripheralProduct.png
+:size=256x256
+:pivotpoints=enabled
+:borders=disabled
+
+1;0;128;128;128; 0.5;0.5; 0;0;0;0
+2;0;0;128;128; 0.5;0.5; 0;0;0;0
+3;128;128;128;128; 0.5;0.5; 0;0;0;0

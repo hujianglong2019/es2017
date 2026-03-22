@@ -1,0 +1,7 @@
+ManifestFileVersion: 0
+CRC: 3037603876
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: career_data
+      Dependencies: {}

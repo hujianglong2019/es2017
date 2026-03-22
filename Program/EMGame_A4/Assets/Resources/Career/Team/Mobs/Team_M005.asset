@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c835a621353186f44b5de0d9e656a4df, type: 3}
+  m_Name: Team_M005
+  m_EditorClassIdentifier: 
+  ID: 105
+  _name: STRINGS.CAREER.ENEMYTEAM.MOBS.TEAM_005.TEAMNAME
+  _imageIcon: {fileID: 21300000, guid: 203790ebfb31160499895cec1bf1a341, type: 3}
+  _members:
+  - {fileID: 11400000, guid: 13e2ce5ba722e8642a650b1571869205, type: 2}
+  - {fileID: 11400000, guid: b2739172f873ece4d9db59b7d612a15e, type: 2}
+  - {fileID: 11400000, guid: c96cf1fd210a43f42899974668fcf784, type: 2}
+  - {fileID: 11400000, guid: 64b37df98f7837341b72d3dfd1267afd, type: 2}
+  - {fileID: 11400000, guid: 6a6780874e509184da153f0a9a036e4b, type: 2}
+  _rewards:
+  - _type: 23
+    _npc: 0
+    _relationEffect: 0
+    _npcRelationLevel: 0
+    _relationLevelEffect: 0
+    _item: 0
+    _skill:
+      _isCommon: 0
+      _hero: 1
+      _level: 1
+      _skillBase: {fileID: 0}
+      _skillEffect: {fileID: 0}
+      _character: 1
+    _effect: {fileID: 0}
+    _skillType: 4
+    _skillCommon: 0
+    _skillLevel: 2
+    _understand:
+      _isCommon: 0
+      _character: 1
+      _hero: 1
+    _talent: {fileID: 0}
+    _battleAbility: 0
+    _characterAbility: 0
+    _buff:
+      _timeType: 0
+      _time: 1
+      _type: 0
+      _ability: 4
+      _param: 0
+    _practiceTeam: {fileID: 0}
+    _trainPlan: {fileID: 0}
+    _useLocalVariable: 0
+    _localVariable: 
+    _itemCount: 1
+  - _type: 23
+    _npc: 0
+    _relationEffect: 0
+    _npcRelationLevel: 0
+    _relationLevelEffect: 0
+    _item: 0
+    _skill:
+      _isCommon: 0
+      _hero: 1
+      _level: 1
+      _skillBase: {fileID: 0}
+      _skillEffect: {fileID: 0}
+      _character: 1
+    _effect: {fileID: 0}
+    _skillType: 3
+    _skillCommon: 0
+    _skillLevel: 2
+    _understand:
+      _isCommon: 0
+      _character: 1
+      _hero: 1
+    _talent: {fileID: 0}
+    _battleAbility: 0
+    _characterAbility: 0
+    _buff:
+      _timeType: 0
+      _time: 1
+      _type: 0
+      _ability: 4
+      _param: 0
+    _practiceTeam: {fileID: 0}
+    _trainPlan: {fileID: 0}
+    _useLocalVariable: 0
+    _localVariable: 
+    _itemCount: 1
