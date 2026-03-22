@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>电竞俱乐部 · 老游戏合集</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ======= Main Menu ======= -->
+  <div id="menu-screen">
+    <h1>⚡ 电竞俱乐部</h1>
+    <p class="subtitle">老游戏合集 · ES2017</p>
+    <div class="game-cards">
+      <div class="game-card" id="start-snake">
+        <div class="icon">🐍</div>
+        <h2>贪吃蛇</h2>
+        <p>Snake · 方向键控制</p>
+      </div>
+      <div class="game-card" id="start-tetris">
+        <div class="icon">🧩</div>
+        <h2>俄罗斯方块</h2>
+        <p>Tetris · WASD / 方向键</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= Snake Screen ======= -->
+  <div id="snake-screen" class="game-screen">
+    <div class="game-header" style="max-width:400px">
+      <button class="back-btn" id="snake-back">← 返回</button>
+      <h2>🐍 贪吃蛇</h2>
+      <button class="btn-primary" id="snake-pause" style="padding:6px 14px;font-size:0.85rem">暂停 P</button>
+    </div>
+    <div class="score-board">
+      <div class="score-item">
+        <div class="label">得分</div>
+        <div class="value" id="snake-score">0</div>
+      </div>
+      <div class="score-item">
+        <div class="label">最高分</div>
+        <div class="value" id="snake-hi">0</div>
+      </div>
+    </div>
+    <div class="game-container">
+      <canvas id="snake-canvas" width="400" height="400"></canvas>
+      <div class="overlay" id="snake-overlay" style="inset:0;position:absolute">
+        <div class="overlay-panel">
+          <h3 id="snake-overlay-title">贪吃蛇</h3>
+          <p id="snake-overlay-msg">吃到食物得 10 分，速度会加快。穿越边界，碰到自己则游戏结束。</p>
+          <button class="btn-primary" id="snake-start-btn">开始游戏</button>
+        </div>
+      </div>
+    </div>
+    <p class="controls-hint">方向键 / WASD 控制 · P 暂停</p>
+  </div>
+
+  <!-- ======= Tetris Screen ======= -->
+  <div id="tetris-screen" class="game-screen">
+    <div class="game-header" style="max-width:560px">
+      <button class="back-btn" id="tetris-back">← 返回</button>
+      <h2>🧩 俄罗斯方块</h2>
+      <button class="btn-primary" id="tetris-pause" style="padding:6px 14px;font-size:0.85rem">暂停 P</button>
+    </div>
+    <div style="display:flex;gap:20px;align-items:flex-start">
+      <div>
+        <div class="score-board" style="justify-content:flex-start;margin-bottom:8px">
+          <div class="score-item">
+            <div class="label">得分</div>
+            <div class="value" id="tetris-score">0</div>
+          </div>
+          <div class="score-item">
+            <div class="label">行数</div>
+            <div class="value" id="tetris-lines">0</div>
+          </div>
+          <div class="score-item">
+            <div class="label">等级</div>
+            <div class="value" id="tetris-level">1</div>
+          </div>
+        </div>
+        <div class="game-container">
+          <canvas id="tetris-canvas" width="200" height="400"></canvas>
+          <div class="overlay" id="tetris-overlay" style="inset:0;position:absolute">
+            <div class="overlay-panel">
+              <h3 id="tetris-overlay-title">俄罗斯方块</h3>
+              <p id="tetris-overlay-msg">消除行得分，连消更多分。方块堆到顶部则游戏结束。</p>
+              <button class="btn-primary" id="tetris-start-btn">开始游戏</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="score-item" style="margin-bottom:8px">
+          <div class="label">下一个</div>
+        </div>
+        <canvas id="tetris-preview" width="100" height="100" style="border:1px solid #0f3460;border-radius:4px;background:#0d0d1a"></canvas>
+        <div class="score-item" style="margin-top:16px">
+          <div class="label">最高分</div>
+          <div class="value" id="tetris-hi">0</div>
+        </div>
+        <div class="controls-hint" style="margin-top:20px;text-align:left;line-height:1.8">
+          ←→ / AD 移动<br>
+          ↑ / W 旋转<br>
+          ↓ / S 加速<br>
+          空格 硬降<br>
+          P 暂停
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module">
+    import { SnakeGame } from './snake.js';
+    import { TetrisGame } from './tetris.js';
+
+    // ── Utility ─────────────────────────────────────────────
+    function showScreen(id) {
+      document.querySelectorAll('#menu-screen, .game-screen').forEach(el => {
+        el.style.display = 'none';
+        el.classList.remove('active');
+      });
+      const target = document.getElementById(id);
+      target.style.display = 'flex';
+      target.classList.add('active');
+    }
+
+    function showOverlay(id, title, msg) {
+      const overlay = document.getElementById(id);
+      if (title) document.getElementById(id.replace('overlay', 'overlay-title')).textContent = title;
+      if (msg)   document.getElementById(id.replace('overlay', 'overlay-msg')).textContent = msg;
+      overlay.style.display = 'flex';
+    }
+
+    function hideOverlay(id) {
+      document.getElementById(id).style.display = 'none';
+    }
+
+    // ── Snake ────────────────────────────────────────────────
+    const snakeCanvas = document.getElementById('snake-canvas');
+    const snake = new SnakeGame(snakeCanvas, {
+      onScore: score => {
+        document.getElementById('snake-score').textContent = score;
+      },
+      onGameOver: score => {
+        document.getElementById('snake-hi').textContent = snake.highScore;
+        showOverlay(
+          'snake-overlay',
+          '游戏结束',
+          `本局得分：${score}　最高分：${snake.highScore}`
+        );
+        document.getElementById('snake-start-btn').textContent = '再来一局';
+      },
+    });
+
+    document.getElementById('start-snake').addEventListener('click', () => {
+      showScreen('snake-screen');
+      showOverlay('snake-overlay', '贪吃蛇', '吃到食物得 10 分，速度会加快。穿越边界，碰到自己则游戏结束。');
+      document.getElementById('snake-start-btn').textContent = '开始游戏';
+    });
+    document.getElementById('snake-back').addEventListener('click', () => {
+      snake.stop();
+      showScreen('menu-screen');
+    });
+    document.getElementById('snake-start-btn').addEventListener('click', () => {
+      hideOverlay('snake-overlay');
+      snake.start();
+    });
+    document.getElementById('snake-pause').addEventListener('click', () => {
+      snake.togglePause();
+      document.getElementById('snake-pause').textContent =
+        snake.isPaused ? '继续 P' : '暂停 P';
+    });
+
+    // ── Tetris ───────────────────────────────────────────────
+    const tetrisCanvas  = document.getElementById('tetris-canvas');
+    const tetrisPreview = document.getElementById('tetris-preview');
+    const tetris = new TetrisGame(tetrisCanvas, tetrisPreview, {
+      onScore: (score, lines, level) => {
+        document.getElementById('tetris-score').textContent = score;
+        document.getElementById('tetris-lines').textContent = lines;
+        document.getElementById('tetris-level').textContent = level;
+      },
+      onGameOver: score => {
+        document.getElementById('tetris-hi').textContent = tetris.highScore;
+        showOverlay(
+          'tetris-overlay',
+          '游戏结束',
+          `本局得分：${score}　最高分：${tetris.highScore}`
+        );
+        document.getElementById('tetris-start-btn').textContent = '再来一局';
+      },
+    });
+
+    document.getElementById('start-tetris').addEventListener('click', () => {
+      showScreen('tetris-screen');
+      showOverlay('tetris-overlay', '俄罗斯方块', '消除行得分，连消更多分。方块堆到顶部则游戏结束。');
+      document.getElementById('tetris-start-btn').textContent = '开始游戏';
+    });
+    document.getElementById('tetris-back').addEventListener('click', () => {
+      tetris.stop();
+      showScreen('menu-screen');
+    });
+    document.getElementById('tetris-start-btn').addEventListener('click', () => {
+      hideOverlay('tetris-overlay');
+      tetris.start();
+    });
+    document.getElementById('tetris-pause').addEventListener('click', () => {
+      tetris.togglePause();
+      document.getElementById('tetris-pause').textContent =
+        tetris.isPaused ? '继续 P' : '暂停 P';
+    });
+
+    // Initial screen
+    showScreen('menu-screen');
+  </script>
+</body>
+</html>
